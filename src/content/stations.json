@@ -1,0 +1,23 @@
+{
+  "stations": [
+    {
+      "id": "moskau",
+      "name": "Moskau",
+      "ru": "Москва́",
+      "theme": "Am Bahnhof",
+      "available": true,
+      "intro": "Willkommen am Jaroslawler Bahnhof! Dein Zug nach Wladiwostok fährt gleich. Aber erst: Wer die Schilder nicht lesen kann, steigt in den falschen Zug. Also los, Tourist!",
+      "lessons": [
+        { "id": "m1", "title": "Mama & Mohn", "letters": ["а", "м", "к"], "words": ["мама", "мак", "как"], "bear": "Drei Buchstaben, die du schon kennst. Das ist geschenkt!" },
+        { "id": "m2", "title": "Der Kater", "letters": ["о", "т"], "words": ["кот", "там", "так", "том", "кто"], "bear": "Zwei weitere Bekannte. Gleich liest du deine ersten Wörter." },
+        { "id": "m3", "title": "Lesetraining", "letters": [], "words": ["тот", "акт", "такт", "атом", "кома"], "bear": "Klingt vertraut, oder? Viele Wörter sind international." },
+        { "id": "m4", "title": "Falsche Freunde I", "letters": ["в", "н", "р"], "words": ["вот", "он", "она", "рот", "мотор", "нота"], "bear": "Vorsicht! Diese Buchstaben sehen aus wie Bekannte, sind aber Betrüger." },
+        { "id": "m5", "title": "Falsche Freunde II", "letters": ["с", "у", "х"], "words": ["сок", "мост", "тут", "касса", "рука", "утка", "хор", "москва"], "bear": "Noch drei Betrüger. Danach kannst du „Москва“ lesen!" },
+        { "id": "m6", "title": "Das tückische Е", "letters": ["е"], "words": ["нет", "метро", "море", "тема", "номер", "театр"], "bear": "Das letzte Gruppen-Mitglied. Danach liest du Schilder wie ein Profi." },
+        { "id": "m7", "title": "Schilder am Bahnhof", "letters": [], "words": ["ресторан", "сестра", "урок", "сумка"], "bear": "Letzte Prüfung vor der Abfahrt: echte Schilder!" }
+      ]
+    },
+    { "id": "nischni", "name": "Nischni Nowgorod", "ru": "Нижний Новгород", "theme": "Café", "available": false, "lessons": [] },
+    { "id": "perm", "name": "Perm", "ru": "Пермь", "theme": "Markt", "available": false, "lessons": [] }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "_info": "Wörter. 'ru' mit Betonungszeichen (U+0301 nach dem betonten Vokal), 'say' = Lautschrift fürs Deutsche mit Vokalreduktion, 'tts' = Text für die Sprachausgabe (ohne Betonungszeichen). 'schild': true = taugt als Schild/Speisekarte. 'geprueft': true = von Hand kontrolliert.",
+  "words": [
+    { "id": "мама", "ru": "ма́ма", "tts": "мама", "say": "má-ma", "de": "Mama", "geprueft": true },
+    { "id": "мак", "ru": "мак", "tts": "мак", "say": "mak", "de": "Mohn", "geprueft": true },
+    { "id": "как", "ru": "как", "tts": "как", "say": "kak", "de": "wie", "geprueft": true },
+
+    { "id": "кот", "ru": "кот", "tts": "кот", "say": "kot", "de": "Kater", "geprueft": true },
+    { "id": "там", "ru": "там", "tts": "там", "say": "tam", "de": "dort", "geprueft": true },
+    { "id": "так", "ru": "так", "tts": "так", "say": "tak", "de": "so", "geprueft": true },
+    { "id": "том", "ru": "том", "tts": "том", "say": "tom", "de": "Band (eines Buchs)", "geprueft": true },
+    { "id": "кто", "ru": "кто", "tts": "кто", "say": "kto", "de": "wer", "geprueft": true },
+
+    { "id": "атом", "ru": "а́том", "tts": "атом", "say": "á-tam", "de": "Atom", "geprueft": true },
+    { "id": "акт", "ru": "акт", "tts": "акт", "say": "akt", "de": "Akt", "geprueft": true },
+    { "id": "такт", "ru": "такт", "tts": "такт", "say": "takt", "de": "Takt", "geprueft": true },
+    { "id": "кома", "ru": "ко́ма", "tts": "кома", "say": "kó-ma", "de": "Koma", "geprueft": true },
+    { "id": "тот", "ru": "тот", "tts": "тот", "say": "tot", "de": "jener (der dort)", "geprueft": true },
+
+    { "id": "вот", "ru": "вот", "tts": "вот", "say": "wot", "de": "hier ist / da ist", "geprueft": true },
+    { "id": "он", "ru": "он", "tts": "он", "say": "on", "de": "er", "geprueft": true },
+    { "id": "она", "ru": "она́", "tts": "она", "say": "a-ná", "de": "sie", "geprueft": true },
+    { "id": "рот", "ru": "рот", "tts": "рот", "say": "rot", "de": "Mund", "geprueft": true },
+    { "id": "мотор", "ru": "мото́р", "tts": "мотор", "say": "ma-tór", "de": "Motor", "geprueft": true },
+    { "id": "нота", "ru": "но́та", "tts": "нота", "say": "nó-ta", "de": "Note (Musik)", "geprueft": true },
+
+    { "id": "сок", "ru": "сок", "tts": "сок", "say": "sok", "de": "Saft", "geprueft": true },
+    { "id": "мост", "ru": "мост", "tts": "мост", "say": "most", "de": "Brücke", "geprueft": true },
+    { "id": "тут", "ru": "тут", "tts": "тут", "say": "tut", "de": "hier", "geprueft": true },
+    { "id": "касса", "ru": "ка́сса", "tts": "касса", "say": "ká-ssa", "de": "Kasse, Fahrkartenschalter", "schild": true, "geprueft": true },
+    { "id": "рука", "ru": "рука́", "tts": "рука", "say": "ru-ká", "de": "Hand, Arm", "geprueft": true },
+    { "id": "утка", "ru": "у́тка", "tts": "утка", "say": "út-ka", "de": "Ente", "geprueft": true },
+    { "id": "хор", "ru": "хор", "tts": "хор", "say": "chor", "de": "Chor", "geprueft": true },
+    { "id": "москва", "ru": "Москва́", "tts": "Москва", "say": "ma-skwá", "de": "Moskau", "schild": true, "geprueft": true },
+
+    { "id": "нет", "ru": "нет", "tts": "нет", "say": "njet", "de": "nein", "geprueft": true },
+    { "id": "метро", "ru": "метро́", "tts": "метро", "say": "mji-tró", "de": "Metro, U-Bahn", "schild": true, "geprueft": true },
+    { "id": "море", "ru": "мо́ре", "tts": "море", "say": "mó-rje", "de": "Meer", "geprueft": true },
+    { "id": "тема", "ru": "те́ма", "tts": "тема", "say": "tjé-ma", "de": "Thema", "geprueft": true },
+    { "id": "номер", "ru": "но́мер", "tts": "номер", "say": "nó-mjir", "de": "Zimmer (im Hotel), Nummer", "schild": true, "geprueft": true },
+    { "id": "театр", "ru": "теа́тр", "tts": "театр", "say": "tji-átr", "de": "Theater", "schild": true, "geprueft": true },
+
+    { "id": "ресторан", "ru": "рестора́н", "tts": "ресторан", "say": "rji-sta-rán", "de": "Restaurant", "schild": true, "geprueft": true },
+    { "id": "сестра", "ru": "сестра́", "tts": "сестра", "say": "sji-strá", "de": "Schwester", "geprueft": true },
+    { "id": "урок", "ru": "уро́к", "tts": "урок", "say": "u-rók", "de": "Lektion, Unterrichtsstunde", "geprueft": true },
+    { "id": "сумка", "ru": "су́мка", "tts": "сумка", "say": "súm-ka", "de": "Tasche", "geprueft": true }
+  ]
+}

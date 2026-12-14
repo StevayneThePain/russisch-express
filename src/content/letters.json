@@ -1,0 +1,18 @@
+{
+  "_info": "Buchstaben. 'sound' ist die Lautschrift fürs Deutsche, 'hint' ein Merksatz. 'geprueft': true = von Hand kontrolliert.",
+  "letters": [
+    { "id": "а", "upper": "А", "lower": "а", "sound": "a", "kind": "vertraut", "hint": "klingt wie das a in „Vater“", "group": 1, "geprueft": true },
+    { "id": "к", "upper": "К", "lower": "к", "sound": "k", "kind": "vertraut", "hint": "wie das k in „Kater“", "group": 1, "geprueft": true },
+    { "id": "м", "upper": "М", "lower": "м", "sound": "m", "kind": "vertraut", "hint": "wie das m in „Mama“", "group": 1, "geprueft": true },
+    { "id": "о", "upper": "О", "lower": "о", "sound": "o", "kind": "vertraut", "hint": "wie das o in „Boot“ – nur betont! Unbetont klingt es wie ein kurzes a.", "group": 1, "geprueft": true },
+    { "id": "т", "upper": "Т", "lower": "т", "sound": "t", "kind": "vertraut", "hint": "wie das t in „Tag“.", "group": 1, "geprueft": true },
+
+    { "id": "в", "upper": "В", "lower": "в", "sound": "w", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie B, klingt wie dein deutsches W (Wasser).", "group": 2, "geprueft": true },
+    { "id": "н", "upper": "Н", "lower": "н", "sound": "n", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie H, klingt wie N (Nase).", "group": 2, "geprueft": true },
+    { "id": "р", "upper": "Р", "lower": "р", "sound": "r", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie P, klingt wie ein gerolltes R (Zungenspitze).", "group": 2, "geprueft": true },
+    { "id": "с", "upper": "С", "lower": "с", "sound": "s", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie C, klingt immer wie ein scharfes S (wie in „Hass“).", "group": 2, "geprueft": true },
+    { "id": "у", "upper": "У", "lower": "у", "sound": "u", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie Y, klingt wie U (Uhr).", "group": 2, "geprueft": true },
+    { "id": "х", "upper": "Х", "lower": "х", "sound": "ch", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie X, klingt wie das ch in „Bach“.", "group": 2, "geprueft": true },
+    { "id": "е", "upper": "Е", "lower": "е", "sound": "je", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie E, klingt betont wie „je“ in „jetzt“ (unbetont eher wie ein kurzes „ji“).", "group": 2, "geprueft": true }
+  ]
+}

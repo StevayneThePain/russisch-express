@@ -1,0 +1,44 @@
+{
+  "welcome": [
+    "Na endlich! Ich dachte schon, du hast den Zug verpasst.",
+    "Dawai, dawai! Der Zug wartet nicht.",
+    "Da bist du ja. Ich hab Hunger. Nach Wissen. Und Honig.",
+    "Eine Runde? Nur eine? Das sagst du immer."
+  ],
+  "correct": [
+    "Sauber!", "Genau so!", "Na, geht doch!", "Richtig. Ich bin beeindruckt.", "Bär-eit für mehr?", "Das saß!"
+  ],
+  "wrong": [
+    "Nicht schlimm. Kommt gleich nochmal dran.", "Hoppla! Wir probieren es gleich nochmal.", "Fehler sind Fahrkarten. Die brauchen wir.", "Autsch. Aber du lernst gerade!"
+  ],
+  "combo": [
+    "Combo! Du bist heiß!", "Der Zug nimmt Fahrt auf!", "Das läuft wie geschmiert!"
+  ],
+  "levelUp": [
+    "Level hoch! Ich muss mir das Taschentuch holen.", "Aufstieg! Der Schaffner salutiert."
+  ],
+  "roundGood": [
+    "Fast perfekt! Soll ich dich Zar nennen?", "Starke Runde! Der ganze Waggon klatscht.", "Wow. Ich muss aufpassen, dass du mich nicht überholst."
+  ],
+  "roundOk": [
+    "Solide Runde. Die Fehler kommen als Revanche wieder.", "Gut gemacht. Noch eine Runde und es sitzt."
+  ],
+  "roundBad": [
+    "Das war ein harter Abschnitt. Aber ohne Stolpern kein Lernen. Wir machen es gleich nochmal.", "Kopf hoch! Selbst Bären rutschen auf Eis aus."
+  ],
+  "streak": [
+    "Schon {n} Tage in Folge! Respekt.", "{n} Tage Streak. Ich hab zu Hause ein Foto von dir aufgehängt."
+  ],
+  "streakFreeze": [
+    "Du hast gestern gefehlt, aber ich hab dir einen Streak-Freeze unter den Sitz geschoben. Gern geschehen."
+  ],
+  "streakLost": [
+    "Dein Streak ist geschmolzen. Das Gute: Der nächste fängt heute an."
+  ],
+  "almost": [
+    "Nur noch {n} XP bis zum nächsten Level!", "Fast geschafft: noch {n} XP!"
+  ],
+  "muted": [
+    "Stumm-Modus an: Hörübungen machen Pause. Ich flüstere nur."
+  ]
+}
