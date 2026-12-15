@@ -16,7 +16,7 @@ import {
 } from '../src/content'
 
 /** Nur kyrillische Buchstaben, Betonungszeichen, Leerzeichen und Satzzeichen – keine lateinischen Doppelgänger. */
-const PURE_RU = /^[Ѐ-ӿ́ ,.!?–—'-]+$/
+const PURE_RU = /^[Ѐ-ӿ́ ,.!?:–—'-]+$/
 
 /** Alle Buchstaben, die bis einschließlich Lektion `upTo` eingeführt sind (über alle Stationen hinweg). */
 function knownBefore(): Map<string, Set<string>> {
@@ -111,7 +111,12 @@ describe('Inhalte', () => {
       expect(marks + yo, `${ru}: Betonung mehrfach`).toBeLessThanOrEqual(1)
       if (vowels >= 2) expect(marks + yo, `${ru} braucht ein Betonungszeichen`).toBe(1)
     }
-    for (const w of words) check(w.ru, w.tts)
+    for (const w of words) {
+      // Wörter mit Bindestrich (кто-то, где-то): jeder Teil einzeln
+      const ru = w.ru.split('-')
+      const tts = w.tts.split('-')
+      ru.forEach((part, i) => check(part, tts[i] ?? part))
+    }
   })
 
   it('Sätze: Betonung pro Wort, Mehrsilber betont', () => {
@@ -180,5 +185,30 @@ describe('Inhalte', () => {
     for (const k of ['welcome', 'correct', 'wrong', 'combo', 'levelUp', 'roundGood', 'roundOk', 'roundBad', 'streak', 'almost', 'chest']) {
       expect(bearLines[k]?.length, k).toBeGreaterThan(0)
     }
+  })
+})
+
+describe('Umfang des Kurses', () => {
+  it('jede Lektion hat höchstens 12 Lerneinheiten (damit eine Runde nicht ausufert)', () => {
+    for (const s of stations) {
+      for (const l of s.lessons) {
+        const n = l.words.length + (l.phrases?.length ?? 0) + l.letters.length
+        expect(n, `${l.id} (${l.title})`).toBeLessThanOrEqual(12)
+        expect(n, `${l.id} (${l.title}) ist leer`).toBeGreaterThan(0)
+      }
+    }
+  })
+
+  it('alle 14 Stationen sind verfügbar und haben Lektionen', () => {
+    expect(stations).toHaveLength(14)
+    for (const s of stations) {
+      expect(s.available, s.id).toBe(true)
+      expect(s.lessons.length, s.id).toBeGreaterThan(4)
+    }
+  })
+
+  it('der Kurs ist groß genug für A2: mindestens 1200 Wörter und 400 Sätze', () => {
+    expect(words.length).toBeGreaterThanOrEqual(1200)
+    expect(phrases.length).toBeGreaterThanOrEqual(400)
   })
 })

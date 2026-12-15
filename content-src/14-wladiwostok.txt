@@ -1,0 +1,276 @@
+# Station 14: Wladiwostok – Endstation: Meer, Briefe, Literatur, Geschichte, Gefühle, Abschluss
+@station wladiwostok | Wladiwostok | Владивосто'к | Endstation
+@intro Endstation Wladiwostok! Nach rund 9.300 Kilometern schaust du auf den Pazifik. Hier lernst du die Wörter, mit denen man Briefe schreibt, über Geschichte und Literatur spricht und seine Gedanken ausdrückt. Und dann bist du fertig.
+@boss Kapitän Smirnow | ⚓ | Kapitän Smirnow steht am Bug seines Schiffes: „Letzte Prüfung, Reisender. Alles, was du gelernt hast, nimm mit an Bord. Lies, höre, schreibe – dann darfst du ablegen.“ | Smirnow nimmt die Mütze ab und verneigt sich tief. „Ich kenne keinen, der es so weit gebracht hat. Willkommen, Kollege!“
+@card Das Goldene Horn | ⚓🌉🌅 | #0d6a8a | #f4b860 | Приве'т из Владивосто'ка! | Wladiwostok bedeutet etwa „Beherrsche den Osten“. Hier endet die Transsibirische Eisenbahn nach 9.289 Kilometern.
+
+@lesson v1 | Meer und Hafen | Der Pazifik rauscht. Zeit für Wörter, die nach Salzwasser schmecken.
+w океа'н | Ozean
+w зали'в | Bucht
+w ма'як | Leuchtturm
+w бу'хта | Bucht (kleiner)
+w па'рус | Segel
+w капита'н | Kapitän
+w матро'с | Matrose
+w флот | Flotte
+w при'лив | Flut
+
+@lesson v2 | Am Hafen | Ein Spaziergang am Wasser. Möwen, Wind und salzige Luft.
+d hafen
+A Како'й краси'вый порт! | Was für ein schöner Hafen!
+B Да, здесь мно'го корабле'й. | Ja, hier sind viele Schiffe.
+A А э'то ма'як? | Und das ist ein Leuchtturm?
+B Да, он стои'т на берегу' зали'ва. | Ja, er steht am Ufer der Bucht.
+A Мо'жно подойти' бли'же? | Kann man näher herangehen?
+B Да, но осторо'жно: ве'тер си'льный. | Ja, aber vorsichtig: Der Wind ist stark.
+A Како'й чи'стый во'здух! Па'хнет мо'рем! | Was für saubere Luft! Es riecht nach Meer!
+
+@lesson v3 | Briefe und E-Mails | Absender, Betreff, Gruß: Wörter, die du in jedem Brief brauchst.
+w отправи'тель | Absender
+w получа'тель | Empfänger
+w заголо'вок | Überschrift, Betreff
+w вложе'ние | Anhang
+w уваже'ние | Hochachtung, Respekt
+w пожела'ние | Wunsch
+w поздравле'ние | Glückwunsch
+w благода'рность | Dankbarkeit
+w и'скренне | aufrichtig
+g Briefe schreiben | Ein Brief beginnt mit Дорого́й (an einen Mann) oder Дорога́я (an eine Frau): Дорога́я ма́ма! Am Ende schreibst du С ува́жением (Hochachtungsvoll), До ско́рой встре́чи! (Bis bald!) oder Це́лую (Ich küsse dich) bei Vertrauten. Die Anrede ist ein Gruß: Приве́т! | Дорого'й друг! = Lieber Freund! ; С уваже'нием, Пётр. = Mit freundlichen Grüßen, Pjotr. ; До ско'рой встре'чи! = Bis bald! ; Це'лую! = Ich küsse dich!
+
+@lesson v4 | Eine Postkarte | Ein Text, wie du ihn auf einer Postkarte aus Wladiwostok schreiben würdest.
+p Дорога'я ма'ма! | Liebe Mama!
+p Я пишу' тебе' из Владивосто'ка. | Ich schreibe dir aus Wladiwostok.
+p Мы вы'ехали из Москвы' и прие'хали сюда' за семь дней. | Wir sind aus Moskau gefahren und in sieben Tagen hier angekommen.
+p Здесь мо'ре, ве'тер и чи'стый во'здух. | Hier gibt es Meer, Wind und saubere Luft.
+p Я встре'тил мно'го хоро'ших люде'й. | Ich habe viele gute Leute getroffen.
+p Я учу' ру'сский язы'к и уже' понима'ю мно'гое. | Ich lerne Russisch und verstehe schon vieles.
+p Це'лую тебя'! | Ich küsse dich!
+p Твой Пётр. | Dein Pjotr.
+
+@lesson v5 | Große Wörter | Leben, Liebe, Freiheit: die großen Begriffe, die in jedem Text auftauchen.
+w жизнь | Leben
+w любо'вь | Liebe
+w дру'жба | Freundschaft
+w сча'стье | Glück
+w свобо'да | Freiheit
+w мир | Frieden; Welt
+w на'дежда | Hoffnung
+w ра'дость | Freude
+w па'мять | Gedächtnis, Erinnerung
+
+@lesson v6 | Noch mehr Begriffe | Arbeit, Erfolg, Kunst: Wörter, die über das Alltägliche hinausgehen.
+w труд | Arbeit, Mühe
+w уси'лие | Anstrengung
+w успе'х | Erfolg
+w оши'бка | Fehler
+w тради'ция | Tradition
+w культу'ра | Kultur
+w иску'сство | Kunst
+w зна'ние | Wissen
+w интере'с | Interesse
+
+@lesson v7 | Ich lerne Russisch | Ein kleiner Rückblick: Wie war der Anfang? Wie geht es weiter?
+p Снача'ла бы'ло тру'дно чита'ть. | Anfangs war das Lesen schwierig.
+p Пото'м я вы'учил а'збуку. | Dann habe ich das Alphabet gelernt.
+p Тепе'рь я чита'ю вы'вески и меню'. | Jetzt lese ich Schilder und Speisekarten.
+p Я понима'ю не всё, но мно'гое. | Ich verstehe nicht alles, aber vieles.
+p Ка'ждый день я учу' но'вые слова'. | Jeden Tag lerne ich neue Wörter.
+p Оши'бки — э'то норма'льно. | Fehler sind normal.
+p Тру'дно то'лько нача'ть. | Schwer ist nur der Anfang.
+p Я горжу'сь собо'й. | Ich bin stolz auf mich.
+
+@lesson v8 | Tagesverben II | Aufstehen, waschen, anziehen: Verben mit -ся, die den Alltag bestimmen.
+w просыпа'ться | aufwachen
+w умыва'ться | sich waschen
+w одева'ться | sich anziehen
+w причёсываться | sich kämmen
+w бри'ться | sich rasieren
+w принима'ть | annehmen, nehmen
+w встреча'ть | treffen, abholen
+w провожа'ть | verabschieden, begleiten
+w возвраща'ться | zurückkehren
+
+@lesson v9 | Literatur | Dichter, Romane, Märchen: Wörter, die man in jedem Buchladen sieht.
+w литерату'ра | Literatur
+w писа'тель | Schriftsteller
+w поэ'т | Dichter
+w стихи' | Gedichte
+w рома'н | Roman
+w расска'з | Erzählung
+w геро'й | Held
+w ска'зка | Märchen
+w страни'ца | Seite
+
+@lesson v10 | Geschichte | Jahrhunderte, Epochen, Zaren: Wörter für Geschichtsfreunde.
+w век | Jahrhundert
+w эпо'ха | Epoche
+w импе'рия | Imperium
+w револю'ция | Revolution
+w царь | Zar
+w побе'да | Sieg
+w герб | Wappen
+w столе'тие | Jahrhundert
+w стро'йка | Baustelle, Bau
+
+@lesson v11 | Die Transsib | Ein Text über die Strecke, die du gerade zurückgelegt hast.
+p Транссиби'рская магистра'ль — са'мая дли'нная желе'зная доро'га в ми'ре. | Die Transsibirische Magistrale ist die längste Eisenbahnlinie der Welt.
+p Её на'чали стро'ить в ты'сяча восемьсо'т девяно'сто пе'рвом году'. | Man begann sie 1891 zu bauen.
+p Стро'йка продолжа'лась бо'льше двадцати' лет. | Der Bau dauerte mehr als zwanzig Jahre.
+p Она' соединя'ет Москву' и Владивосто'к. | Sie verbindet Moskau und Wladiwostok.
+p По'езд е'дет че'рез семь часовы'х поясо'в. | Der Zug fährt durch sieben Zeitzonen.
+p За окно'м ме'няется приро'да. | Hinter dem Fenster ändert sich die Natur.
+p Мно'гие тури'сты мечта'ют прое'хать по ней. | Viele Touristen träumen davon, die Strecke zu fahren.
+p А ты уже' прое'хал! | Und du bist sie schon gefahren!
+
+@lesson v12 | Weisheit | Sprichwörter, Rätsel, Legenden: Russen lieben alles, was klug klingt.
+w посло'вица | Sprichwort
+w погово'рка | Redensart
+w му'дрость | Weisheit
+w та'йна | Geheimnis
+w чу'до | Wunder
+w леге'нда | Legende
+w ве'ра | Glaube
+w судьба' | Schicksal
+w шу'тка | Scherz
+
+@lesson v13 | Sprichwörter | Russische Sprichwörter: kurz, klug, manchmal ein bisschen derb.
+p Семь раз отме'ряй, оди'н раз отре'жь. | Sieben Mal messen, einmal schneiden.
+p Не име'й сто рубле'й, а име'й сто друзе'й. | Habe nicht hundert Rubel, sondern hundert Freunde.
+p Ти'ше е'дешь — да'льше бу'дешь. | Wer langsamer fährt, kommt weiter.
+p Век живи', век учи'сь. | Man lernt nie aus.
+p Труд ко'рмит, а лень по'ртит. | Arbeit ernährt, Faulheit verdirbt.
+p В гостя'х хорошо', а до'ма лу'чше. | Zu Besuch ist es schön, aber zu Hause ist es besser.
+p У'тро ве'чера мудрене'е. | Der Morgen ist klüger als der Abend.
+p Без труда' не вы'тащишь и ры'бку из пруда'. | Ohne Mühe holt man nicht einmal ein Fischlein aus dem Teich.
+
+@lesson v14 | Gefühle II | Stolz, Scham, Wut: noch mehr Wörter, wenn es im Bauch kribbelt.
+w волне'ние | Aufregung
+w стыд | Scham
+w гнев | Zorn
+w страх | Angst
+w ску'ка | Langeweile
+w оби'да | Kränkung
+w го'рдость | Stolz
+w удивле'ние | Erstaunen
+w настрое'ние | Stimmung
+
+@lesson v15 | Wie fühlst du dich? | Ein Gespräch über Gefühle am Ende der Reise.
+d gefuehl
+A Как ты себя' чу'вствуешь? | Wie fühlst du dich?
+B Я счастли'в, но немно'го гру'стный. | Ich bin glücklich, aber ein bisschen traurig.
+A Почему'? | Warum?
+B Потому' что пое'здка ско'ро ко'нчится. | Weil die Reise bald zu Ende ist.
+A Не грусти'. Мы мно'гое уви'дели и узна'ли. | Sei nicht traurig. Wir haben vieles gesehen und gelernt.
+B Да, ты прав. Я не жале'ю ни о чём. | Ja, du hast recht. Ich bereue nichts.
+A Тепе'рь я го'рдый за нас. | Jetzt bin ich stolz auf uns.
+
+@lesson v16 | Werden und bleiben | Bleiben, werden, scheinen: Verben, die ganze Sätze tragen.
+w остава'ться | bleiben
+w станови'ться | werden
+w каза'ться | scheinen
+w получа'ться | gelingen, sich ergeben
+w происходи'ть | geschehen
+w нахо'диться | sich befinden
+w явля'ться | sein, darstellen
+w существова'ть | existieren
+w случи'ться | passieren
+g werden, bleiben, sein: der Instrumental | Nach станови́ться (werden), явля́ться (sein) und oft nach рабо́тать (arbeiten als) und быть (wenn es um eine Rolle geht) steht der Instrumental: Он стал врачо́м (Er wurde Arzt). Я хочу́ быть учи́телем (Ich möchte Lehrer sein). | Он стал врачо'м. = Er wurde Arzt. ; Я хочу' быть учи'телем. = Ich möchte Lehrer sein. ; Она' рабо'тает инжене'ром. = Sie arbeitet als Ingenieurin. ; Москва' явля'ется столи'цей. = Moskau ist die Hauptstadt.
+
+@lesson v17 | Gedanken | Ein Text über das Gelernte. Ein Buch über das eigene Lernen.
+p Когда' я нача'л, я не знал ни одно'й бу'квы. | Als ich anfing, kannte ich keinen einzigen Buchstaben.
+p Тепе'рь я чита'ю по-ру'сски. | Jetzt lese ich Russisch.
+p Я пишу' письма' и поздравле'ния. | Ich schreibe Briefe und Glückwünsche.
+p Я понима'ю, что говоря'т лю'ди вокру'г. | Ich verstehe, was die Leute ringsum sagen.
+p Э'то не бы'ло про'сто. | Das war nicht einfach.
+p Но э'то бы'ло интере'сно. | Aber es war interessant.
+p Я хочу' учи'ть ру'сский да'льше. | Ich will weiter Russisch lernen.
+p Мо'жет быть, я уви'жу э'ти места' сно'ва. | Vielleicht sehe ich diese Orte wieder.
+
+@lesson v18 | Große Zahlen | Eine Million, ein Drittel, ungefähr: Zahlen, die man in Texten oft liest.
+w миллио'н | Million
+w миллиа'рд | Milliarde
+w треть | Drittel
+w не'сколько | einige
+w мно'гие | viele
+w всего' | insgesamt
+w о'ба | beide
+w приме'рно | ungefähr
+w почти' | fast
+g Zahlen in Texten | Mit не́сколько und мно́гие beschreibst du ungenaue Mengen: не́сколько дней, мно́гие лю́ди. о́ба (männlich) / о́бе (weiblich) heißt „beide“. Genaue Zahlen: ты́сяча, миллио́н, миллиа́рд behandelst du wie Hauptwörter (две ты́сячи, пять миллио́нов). | не'сколько дней = einige Tage ; о'ба бра'та = beide Brüder ; две ты'сячи = zweitausend ; пять миллио'нов = fünf Millionen
+
+@lesson v19 | Füllwörter | Kleine Wörter, die jedem Satz Farbe geben: „eigentlich“, „sogar“, „einfach“.
+w пожа'луй | vielleicht, wohl
+w ну | nun, also
+w да'же | sogar
+w про'сто | einfach
+w совсе'м | ganz, völlig
+w дово'льно | ziemlich
+w опя'ть | wieder
+w сно'ва | erneut
+w лишь | nur
+
+@lesson v20 | Erinnerungen | Rückblick und Abschied: Anfang, Ende, Wiedersehen.
+w воспомина'ние | Erinnerung
+w впечатле'ние | Eindruck
+w ко'нец | Ende
+w нача'ло | Anfang
+w фина'л | Finale
+w оконча'ние | Abschluss, Ende
+w отъе'зд | Abreise
+w возвраще'ние | Rückkehr
+w прие'зд | Ankunft
+
+@lesson v21 | Abschied | Ein Gespräch am Ende der Fahrt. Man sagt ja nie Lebewohl.
+d abschied2
+A Ну вот, мы почти' на ме'сте. | Nun, wir sind fast da.
+B Да, коне'чная ста'нция — Владивосто'к. | Ja, Endstation – Wladiwostok.
+A Как бы'стро пролете'ла доро'га! | Wie schnell die Reise vergangen ist!
+B Тебе' бы'ло ску'чно? | Hast du dich gelangweilt?
+A Нет, ни одно'й мину'ты! | Nein, keine einzige Minute!
+B Тогда' до встре'чи! | Dann bis zum Wiedersehen!
+A До встре'чи! Я бу'ду ждать. | Bis bald! Ich werde warten.
+
+@lesson v22 | Die Endstation | Die Lektion für die letzte Haltestelle: Wörter, die dich hierher gebracht haben.
+w Владивосто'к | Wladiwostok
+w ти'хий | still, ruhig; Pazifik-
+w побере'жье | Küste
+w кре'пость | Festung
+w коне'чная | Endstation
+w восто'чный | östlich
+w дальневосто'чный | fernöstlich
+w ры'бный | Fisch-
+w порто'вый | Hafen-
+g Die sechs Fälle auf einen Blick | Nominativ (кто? что?): Wörterbuchform. Genitiv (кого́? чего́?): von, ohne, für, nach Mengen. Dativ (кому́? чему́?): mir, ihm, es gefällt. Akkusativ (кого́? что?): Objekt, Richtung. Instrumental (кем? чем?): mit wem, womit, Beruf. Präpositiv (о ком? о чём? где?): wo und worüber. Das Gerüst für jeden Satz. | Э'то дом. = Nominativ: Das ist ein Haus. ; У меня' нет до'ма. = Genitiv: Ich habe kein Haus. ; Я иду' к до'му. = Dativ: Ich gehe zum Haus. ; Я ви'жу дом. = Akkusativ: Ich sehe ein Haus. ; Я с дру'гом. = Instrumental: Ich bin mit einem Freund. ; Я в до'ме. = Präpositiv: Ich bin im Haus.
+
+@lesson v23 | Endstation | Das Ende der Reise. Der Bär hält eine kleine Rede, aber er weint nicht. Er hat nur was im Auge.
+p Мы прие'хали во Владивосто'к. | Wir sind in Wladiwostok angekommen.
+p Э'то коне'чная ста'нция Транссиби'рской магистра'ли. | Das ist die Endstation der Transsib.
+p Здесь ко'нчаются ре'льсы и начина'ется мо'ре. | Hier enden die Schienen und das Meer beginnt.
+p Над бу'хтой крича'т ча'йки. | Über der Bucht schreien die Möwen.
+p Ве'тер па'хнет со'лью и ры'бой. | Der Wind riecht nach Salz und Fisch.
+p Мы стои'м на берегу' Ти'хого океа'на. | Wir stehen am Ufer des Pazifiks.
+p Мы сде'лали э'то! | Wir haben es geschafft!
+p Ура'! | Hurra!
+
+@lesson v24 | Freies Gespräch | Das große Abschlussgespräch: ein Dialog ganz ohne Hilfe.
+d abschluss
+A Здра'вствуйте! Как вас зову'т? | Guten Tag! Wie heißen Sie?
+B Меня' зову'т Ири'на. А вас? | Ich heiße Irina. Und Sie?
+A Меня' зову'т Пётр. Я прие'хал из Герма'нии. | Ich heiße Pjotr. Ich bin aus Deutschland gekommen.
+B Вы хорошо' говори'те по-ру'сски! | Sie sprechen gut Russisch!
+A Спаси'бо! Я учи'л язы'к о'чень до'лго. | Danke! Ich habe die Sprache sehr lange gelernt.
+B Ско'лько вре'мени вы здесь? | Wie lange sind Sie schon hier?
+A Три дня. Мне здесь о'чень нра'вится. | Drei Tage. Mir gefällt es hier sehr.
+B Приходи'те к нам в го'сти на у'жин! | Kommen Sie zum Abendessen zu uns zu Besuch!
+A С удово'льствием! Спаси'бо за приглаше'ние. | Sehr gern! Danke für die Einladung.
+B Тогда' до за'втра. До свида'ния! | Dann bis morgen. Auf Wiedersehen!
+
+@lesson v25 | Ich kann Russisch | Ein letzter Text. Lies ihn laut und sei stolz.
+p Я чита'ю ру'сские слова' и те'ксты. | Ich lese russische Wörter und Texte.
+p Я пишу' ру'сские слова' и предложе'ния. | Ich schreibe russische Wörter und Sätze.
+p Я понима'ю, что говоря'т по-ру'сски. | Ich verstehe, was man auf Russisch sagt.
+p Я могу' чита'ть вы'вески, меню' и письма'. | Ich kann Schilder, Speisekarten und Briefe lesen.
+p Я зна'ю бо'лее ты'сячи слов. | Ich kenne mehr als tausend Wörter.
+p Я зна'ю шесть паде'жей. | Ich kenne die sechs Fälle.
+p Я не бою'сь ошиба'ться. | Ich habe keine Angst vor Fehlern.
+p Спаси'бо за путеше'ствие! | Danke für die Reise!

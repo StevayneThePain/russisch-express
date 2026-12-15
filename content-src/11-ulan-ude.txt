@@ -1,0 +1,241 @@
+# Station 11: Ulan-Ude – Gespräche: Hobbys, Gefühle, Gesundheit, Telefon, Verabredungen, Meinungen
+@station ulan-ude | Ulan-Ude | Улан-Удэ' | Gespräche & Gesundheit
+@intro Ulan-Ude ist die Hauptstadt Burjatiens, ein Treffpunkt von Russen, Burjaten und buddhistischen Mönchen. Hier lernst du Gespräche zu führen: über Hobbys, Gefühle, Gesundheit, das Telefon, Verabredungen und Meinungen.
+@boss Teemeister Dorschi | 🍵 | Teemeister Dorschi schenkt dir eine Schale Tee ein: „Ein Gespräch ist wie diese Schale: Man nimmt sie mit Ruhe und beiden Händen. Zeig, wie du redest!“ | Dorschi verbeugt sich lächelnd. „Du hast Ruhe und Wörter. Der Tee geht aufs Haus.“
+@card Der große Lenin-Kopf | ☸️🏔️🍵 | #8a3b6f | #f0c987 | Приве'т из Улан-Удэ'! | In Ulan-Ude steht der größte Lenin-Kopf der Welt, und in der Nähe liegt der buddhistische Iwolginsker Datsan.
+
+@lesson u1 | Hobbys | Wer nur arbeitet, spricht nur über Arbeit. Hier hast du Stoff für Gespräche.
+w хо'бби | Hobby
+w му'зыка | Musik
+w спорт | Sport
+w кино' | Kino
+w те'ннис | Tennis
+w рисова'ть | zeichnen, malen
+w танцева'ть | tanzen
+w петь | singen
+w шахма'ты | Schach
+
+@lesson u2 | Interessen | Mögen, sich interessieren, sammeln: Wie du über deine Leidenschaften sprichst.
+w увлече'ние | Leidenschaft, Hobby
+w интересова'ться | sich interessieren
+w занима'ться | sich beschäftigen
+w собира'ть | sammeln
+w путеше'ствовать | reisen
+w уме'ть | können, beherrschen
+w развлече'ние | Unterhaltung
+w колле'кция | Sammlung
+w фотогра'фия | Fotografie, Foto
+g Gern tun: люби́ть + Infinitiv | Mit люби́ть („gern tun“) und Infinitiv sagst du, was du magst: Я люблю́ чита́ть (Ich lese gern). Für „sich interessieren für“ und „sich beschäftigen mit“ brauchst du den Instrumental: Я интересу́юсь му́зыкой, Я занима́юсь спо́ртом. Die Endung -ой/-ом wird später ausführlich erklärt. | Я люблю' чита'ть. = Ich lese gern. ; Я интересу'юсь му'зыкой. = Ich interessiere mich für Musik. ; Он занима'ется спо'ртом. = Er treibt Sport.
+
+@lesson u3 | Was machst du gern? | Ein Gespräch über Freizeit und Vorlieben.
+d freizeit
+A Что ты лю'бишь де'лать в свобо'дное вре'мя? | Was machst du gern in deiner Freizeit?
+B Я люблю' му'зыку и танцева'ть. А ты? | Ich mag Musik und tanzen. Und du?
+A Я занима'юсь спо'ртом и чита'ю. | Ich treibe Sport und lese.
+B Ты ча'сто хо'дишь в кино'? | Gehst du oft ins Kino?
+A Да, ка'ждую неде'лю. | Ja, jede Woche.
+B Я то'же люблю' кино'. Пойдём вме'сте! | Ich mag Kino auch. Lass uns zusammen gehen!
+
+@lesson u4 | Gefühle | Fröhlich, wütend, nervös: Wie ist deine Stimmung?
+w счастли'вый | glücklich
+w гру'стный | traurig
+w серди'тый | wütend
+w удивлённый | überrascht
+w волнова'ться | aufgeregt sein
+w боя'ться | sich fürchten
+w скуча'ть | sich langweilen; vermissen
+w ра'доваться | sich freuen
+w чу'вствовать | fühlen | ~tschús-twa-wat’
+
+@lesson u5 | Gesundheit | Kopf, Bauch, Hals: Wenn der Körper protestiert.
+w боле'ть | wehtun; krank sein
+w боль | Schmerz
+w го'рло | Hals, Kehle
+w живо'т | Bauch
+w зуб | Zahn
+w температу'ра | Temperatur, Fieber
+w на'сморк | Schnupfen
+w ка'шель | Husten
+w больно'й | krank; Patient
+g Es tut weh: у меня́ боли́т … | Für Schmerzen sagst du у меня́ боли́т und den schmerzenden Körperteil: У меня́ боли́т голова́ („bei mir schmerzt der Kopf“). Bei Mehrzahl: У меня́ боля́т глаза́. Die Frage lautet Что у вас боли́т? | У меня' боли'т голова'. = Ich habe Kopfschmerzen. ; У меня' боли'т живо'т. = Ich habe Bauchschmerzen. ; У меня' боля'т глаза'. = Mir tun die Augen weh.
+
+@lesson u6 | Beim Arzt | Krankenhaus, Medizin, Rezept: Was du im Notfall brauchst.
+w больни'ца | Krankenhaus
+w поликли'ника | Poliklinik
+w лека'рство | Medikament
+w табле'тка | Tablette
+w здоро'вье | Gesundheit
+w лечи'ть | behandeln
+w ка'пли | Tropfen
+w мазь | Salbe
+w боле'знь | Krankheit
+
+@lesson u7 | Beim Arzt | Ein Termin bei der Ärztin. Der Bär hält die Daumen.
+d arzt
+A Здра'вствуйте, до'ктор. У меня' боли'т голова'. | Guten Tag, Doktor. Ich habe Kopfschmerzen.
+B Как давно' у вас боли'т голова'? | Seit wann haben Sie Kopfschmerzen?
+A Уже' два дня. И у меня' температу'ра. | Schon seit zwei Tagen. Und ich habe Fieber.
+B Откро'йте рот, пожа'луйста. У вас просту'да. | Öffnen Sie bitte den Mund. Sie haben eine Erkältung.
+A Что мне де'лать? | Was soll ich tun?
+B Пе'йте чай и принима'йте табле'тки. | Trinken Sie Tee und nehmen Sie Tabletten.
+B Не рабо'тайте три дня. | Arbeiten Sie drei Tage nicht.
+A Спаси'бо, до свида'ния! | Danke, auf Wiedersehen!
+
+@lesson u8 | Telefon | Hallo, wer spricht? Alles, was am Handy gebraucht wird.
+w телефо'н | Telefon
+w позвони'ть | anrufen
+w тру'бка | Hörer
+w сообще'ние | Nachricht
+w отве'тить | antworten
+w алло' | hallo (am Telefon)
+w слы'шно | man hört
+w моби'льный | mobil, Handy
+w заря'дка | Ladegerät
+
+@lesson u9 | Am Telefon | Ein Telefongespräch über viele Kilometer.
+d telefon
+A Алло'! Э'то А'нна? | Hallo! Ist das Anna?
+B Да, э'то я. Кто говори'т? | Ja, am Apparat. Wer spricht?
+A Э'то Пётр. Я звоню' из Ирку'тска. | Hier ist Pjotr. Ich rufe aus Irkutsk an.
+B Приве'т, Пётр! Тебя' пло'хо слы'шно. | Hallo, Pjotr! Ich höre dich schlecht.
+A Подожди' мину'ту. Сейча'с лу'чше? | Warte eine Minute. Ist es jetzt besser?
+B Да, тепе'рь хорошо'. Как дела'? | Ja, jetzt gut. Wie geht's?
+A Спаси'бо, хорошо'. Я позвоню' тебе' за'втра. | Danke, gut. Ich rufe dich morgen an.
+B Хорошо', пока'! | Gut, tschüss!
+
+@lesson u10 | Computer und Netz | Ohne Netz geht heute nichts. Auch nicht in Sibirien.
+w компью'тер | Computer
+w интерне'т | Internet
+w сайт | Website
+w па'роль | Passwort
+w ноутбу'к | Laptop
+w програ'мма | Programm
+w файл | Datei
+w приложе'ние | App; Anhang
+w ссы'лка | Link
+
+@lesson u11 | Zusammen | Mit wem? Mit dir, mit ihr, mit uns. Der Instrumental macht's.
+w вме'сте | zusammen
+w сам | selbst
+w вдвоём | zu zweit
+w компа'ния | Gesellschaft, Gruppe
+w встреча'ться | sich treffen
+w знако'мый | bekannt; Bekannter
+w прия'тель | Kumpel
+w обща'ться | sich unterhalten
+w дружи'ть | befreundet sein
+g Der Instrumental: mit wem? | Nach с („mit“) und bei Fahrzeugen und Berufen steht der Instrumental: männlich/sächlich -ом/-ем (с дру́гом, с бра́том), weiblich -ой/-ей (с подру́гой, с ма́мой), Mehrzahl -ами/-ями. Pronomen: со мной, с тобой, с ним, с ней, с на́ми, с ва́ми, с ни́ми. | с дру'гом = mit einem Freund ; с подру'гой = mit einer Freundin ; со мной, с тобо'й = mit mir, mit dir ; с ни'ми = mit ihnen
+
+@lesson u12 | Verabredung | Am Samstag treffen wir uns. Alles zum Verabreden.
+d treffen
+A Что ты де'лаешь в суббо'ту? | Was machst du am Samstag?
+B Я иду' в кино' с подру'гой. | Ich gehe mit einer Freundin ins Kino.
+A Како'й фильм? | Welcher Film?
+B Но'вый ру'сский фильм. | Ein neuer russischer Film.
+A А мо'жно мне с ва'ми? | Darf ich mit euch kommen?
+B Коне'чно! Встре'тимся в шесть часо'в у кинотеа'тра. | Natürlich! Wir treffen uns um sechs Uhr vor dem Kino.
+A Договори'лись! | Abgemacht!
+
+@lesson u13 | Kultur | Oper, Ballett, Ausstellung: ein Abend für Kulturliebhaber.
+w конце'рт | Konzert
+w бале'т | Ballett
+w о'пера | Oper
+w вы'ставка | Ausstellung
+w карти'на | Bild, Gemälde
+w худо'жник | Maler, Künstler
+w спекта'кль | Aufführung
+w арти'ст | Künstler, Schauspieler
+w фестива'ль | Festival
+
+@lesson u14 | Verabreden und absagen | Zusagen, absagen, verschieben: wie man höflich bleibt. Und die Sache mit dem Aspekt.
+w предложи'ть | vorschlagen
+w согласи'ться | zustimmen
+w отказа'ться | ablehnen
+w договори'ться | sich verabreden
+w встре'титься | sich treffen
+w опозда'ть | zu spät kommen
+w перенести' | verschieben
+w пойти' | losgehen
+w прийти' | ankommen, kommen
+g Zwei Verben für eins: der Aspekt | Viele russische Verben gibt es doppelt: das unvollendete (де́лать, чита́ть) für Dauer und Wiederholung und das vollendete (сде́лать, прочита́ть) für ein Ergebnis. Я чита́л кни́гу = Ich las das Buch (Dauer). Я прочита́л кни́гу = Ich habe es zu Ende gelesen. Beim Lernen sammelst du beide Formen als Paar. | чита'ть, прочита'ть = lesen, durchlesen ; де'лать, сде'лать = machen, fertigmachen ; Я чита'л кни'гу. = Ich las ein Buch. ; Я прочита'л кни'гу. = Ich habe das Buch gelesen.
+
+@lesson u15 | Wir gehen aus | Ein Abend im Theater. Ein Text, der dich zum Mitgehen einlädt.
+p В суббо'ту мы идём в теа'тр. | Am Samstag gehen wir ins Theater.
+p Мы смо'трим бале'т. | Wir sehen uns ein Ballett an.
+p Биле'ты сто'ят две ты'сячи рубле'й. | Die Karten kosten zweitausend Rubel.
+p Мы встреча'емся у вхо'да в шесть часо'в. | Wir treffen uns um sechs Uhr am Eingang.
+p По'сле спекта'кля мы идём в кафе'. | Nach der Vorstellung gehen wir ins Café.
+p Я о'чень рад, что мы вме'сте. | Ich freue mich sehr, dass wir zusammen sind.
+
+@lesson u16 | Verwandtschaft | Onkel, Neffen, Enkel: die Familie wird größer.
+w дя'дя | Onkel
+w племя'нник | Neffe
+w внук | Enkel
+w вну'чка | Enkelin
+w ро'дственник | Verwandter
+w жени'х | Bräutigam
+w неве'ста | Braut
+w сва'дьба | Hochzeit
+w ю'билей | Jubiläum
+
+@lesson u17 | Meine Familie | Ein Gespräch über Familie. In Russland ein Dauerthema.
+d familie
+A У тебя' больша'я семья'? | Hast du eine große Familie?
+B Да, у меня' есть брат, сестра' и два племя'нника. | Ja, ich habe einen Bruder, eine Schwester und zwei Neffen.
+A А где живу'т твои' роди'тели? | Und wo wohnen deine Eltern?
+B Они' живу'т в дере'вне. Мой де'душка то'же там. | Sie wohnen auf dem Dorf. Mein Opa auch.
+A Ты ча'сто их ви'дишь? | Siehst du sie oft?
+B Раз в ме'сяц. Ле'том я е'зжу к ним на неде'лю. | Einmal im Monat. Im Sommer fahre ich für eine Woche zu ihnen.
+A Как здо'рово! | Wie toll!
+
+@lesson u18 | Lernen | Schule und Studium: Wörter für alle, die gern Fragen stellen.
+w учёба | Studium, Lernen
+w учени'к | Schüler
+w шко'льник | Schüler
+w предме'т | Fach; Gegenstand
+w оце'нка | Note
+w зада'ние | Aufgabe
+w объясни'ть | erklären
+w повтори'ть | wiederholen
+w запо'мнить | sich merken
+
+@lesson u19 | Wenn und weil | Wenn, weil, obwohl: die kleinen Wörter, die Sätze zusammenhalten.
+w е'сли | wenn, falls
+w потому' | deshalb (потому́ что = weil)
+w поэ'тому | deshalb
+w хотя' | obwohl
+w пока' | während; bis; tschüss
+w что'бы | damit, um zu
+w тогда' | dann
+w зате'м | danach
+w одна'ко | jedoch
+g Weil, wenn, damit | Gründe gibst du mit потому́ что („weil“): Я до́ма, потому́ что бо́лен. Mit поэ́тому („deshalb“) beschreibst du die Folge. е́сли heißt „wenn/falls“, что́бы „damit“ oder „um zu“: Я учу́ ру́сский, что́бы чита́ть. | Я до'ма, потому' что я бо'лен. = Ich bin zu Hause, weil ich krank bin. ; Е'сли хо'лодно, я до'ма. = Wenn es kalt ist, bin ich zu Hause. ; Я учу' ру'сский, что'бы чита'ть. = Ich lerne Russisch, um zu lesen.
+
+@lesson u20 | Meinungen | Wer hat recht? Argumente mit Wenn und Weil.
+d meinung
+A Тебе' нра'вится жить в го'роде? | Gefällt es dir, in der Stadt zu wohnen?
+B Да, потому' что здесь мно'го возмо'жностей. | Ja, weil es hier viele Möglichkeiten gibt.
+A А я люблю' дере'вню, хотя' там ску'чно. | Und ich liebe das Dorf, obwohl es dort langweilig ist.
+B Е'сли хо'чешь, поезжа'й туда' ле'том. | Wenn du willst, fahr im Sommer dorthin.
+A Наве'рное, ты прав. | Wahrscheinlich hast du recht.
+B По-мо'ему, да. | Meiner Meinung nach, ja.
+
+@lesson u21 | Meinung sagen | Ja, nein, vielleicht: wie du eine Meinung äußerst.
+w мне'ние | Meinung
+w согла'сен | einverstanden (Mann)
+w прав | im Recht
+w пра'вда | Wahrheit
+w непра'вда | Unwahrheit
+w по-мо'ему | meiner Meinung nach
+w наве'рное | wahrscheinlich
+w коне'чно | natürlich
+w разуме'ется | selbstverständlich
+
+@lesson u22 | Abschied von Ulan-Ude | Ein Text zum Abschied. Die Taiga wartet, und der Tee ist leer.
+p Ули'ца Ле'нина здесь са'мая краси'вая. | Die Leninstraße ist hier die schönste.
+p Ула'н-Удэ' — столи'ца Буря'тии. | Ulan-Ude ist die Hauptstadt Burjatiens.
+p Здесь живу'т ру'сские и буря'ты. | Hier leben Russen und Burjaten.
+p В будди'йском хра'ме о'чень споко'йно. | Im buddhistischen Tempel ist es sehr ruhig.
+p Я пью горя'чий чай с молоко'м. | Ich trinke heißen Tee mit Milch.
+p Мне о'чень нра'вится Ула'н-Удэ'. | Mir gefällt Ulan-Ude sehr.
+p До свида'ния, Ула'н-Удэ'! | Auf Wiedersehen, Ulan-Ude!

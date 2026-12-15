@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { postcardByStation, stations } from '../content'
 import { clearStreakEvent, useApp } from '../db/store'
-import { bossBeaten, bossReady, journeyFraction, lessonDone, lessonTotals, lessonUnlocked, stationDone, stationUnlocked } from '../logic/journey'
+import { bossBeaten, bossReady, journeyFraction, lessonDone, lessonTotals, lessonUnlocked, nextLesson, stationDone, stationProgress, stationUnlocked } from '../logic/journey'
 import { dueCount } from '../logic/session'
 import { currentStreak, streakStatus } from '../logic/streak'
 import { DAILY_GOAL_XP, levelFor, rankFor } from '../logic/xp'
@@ -25,6 +25,11 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
   const due = dueCount(app.cards, new Set(profile.revanche), Date.now())
   const frac = journeyFraction(profile)
   const totals = lessonTotals(profile)
+  const next = nextLesson(profile)
+  const lastOpenIndex = stations.reduce((acc, _s, i) => (stationUnlocked(profile, i) ? i : acc), 0)
+  const currentId = (next ? next.station : stations[lastOpenIndex]).id
+  // Fertige Stationen sind eingeklappt; die aktuelle ist offen. Ein Tipp auf den Kopf klappt um.
+  const [toggled, setToggled] = useState<Record<string, boolean>>({})
 
   const [talk, setTalk] = useState<{ mood: Mood; text: string }>({ mood: 'happy', text: '' })
   useEffect(() => {
@@ -106,6 +111,15 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
         </button>
       )}
 
+      {next && (
+        <button className="continue-card" onClick={() => onStart({ type: 'lesson', lessonId: next.station.lessons[next.lessonIndex].id })}>
+          <span className="continue-text">
+            <b>▶ Weiter lernen</b>
+            <span className="small block">{next.station.name} · Lektion {next.lessonIndex + 1}: {next.station.lessons[next.lessonIndex].title}</span>
+          </span>
+        </button>
+      )}
+
       <section className="journey" aria-label="Deine Reise">
         <div className="journey-top">
           <b>Moskau → Wladiwostok</b>
@@ -129,19 +143,30 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
         const done = stationDone(profile, s)
         const card = postcardByStation.get(s.id)
         const prevName = si > 0 ? stations[si - 1].name : ''
+        const expanded = open && (toggled[s.id] ?? s.id === currentId)
+        const doneCount = stationProgress(profile, s)
         return (
           <section key={s.id} className={`station ${open ? '' : 'locked'}`}>
-            <div className="station-head">
-              <div>
-                <div className="station-name">{s.name} <span className="ru-inline">{s.ru}</span></div>
-                <div className="muted small">{s.theme}{!s.available ? ' · folgt später' : ''}</div>
+            {open ? (
+              <button className="station-head toggle" aria-expanded={expanded} onClick={() => setToggled((t) => ({ ...t, [s.id]: !expanded }))}>
+                <div>
+                  <div className="station-name">{s.name} <span className="ru-inline">{s.ru}</span></div>
+                  <div className="muted small">{s.theme} · {doneCount}/{s.lessons.length} Lektionen</div>
+                </div>
+                <span className="lock" aria-label={done ? 'Station geschafft' : undefined}>{done ? '✅' : ''}<span className="chev" aria-hidden="true">{expanded ? '▾' : '▸'}</span></span>
+              </button>
+            ) : (
+              <div className="station-head">
+                <div>
+                  <div className="station-name">{s.name} <span className="ru-inline">{s.ru}</span></div>
+                  <div className="muted small">{s.theme}{!s.available ? ' · folgt später' : ''}</div>
+                </div>
+                <span className="lock">🔒</span>
               </div>
-              {!open && <span className="lock">🔒</span>}
-              {open && done && <span className="lock" aria-label="Station geschafft">✅</span>}
-            </div>
-            {open && s.intro && <p className="muted small station-intro">{s.intro}</p>}
-            {s.available && !open && <p className="muted small">Schließe zuerst alle Lektionen von {prevName} ab.</p>}
-            {open && (
+            )}
+            {expanded && s.intro && <p className="muted small station-intro">{s.intro}</p>}
+            {s.available && !open && si === lastOpenIndex + 1 && <p className="muted small">Schließe zuerst alle Lektionen von {prevName} ab.</p>}
+            {expanded && (
               <ol className="lessons">
                 {s.lessons.map((l, i) => {
                   const prog = profile.lessons[l.id]
@@ -169,7 +194,7 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
                 })}
               </ol>
             )}
-            {open && s.boss && (
+            {expanded && s.boss && (
               <button className={`boss-card ${bossReady(profile, s) ? '' : 'locked'}`} disabled={!bossReady(profile, s)} onClick={() => onStart({ type: 'boss', stationId: s.id })}>
                 <span className="boss-emoji small" aria-hidden="true">{s.boss.emoji}</span>
                 <span className="lesson-text">

@@ -1,0 +1,257 @@
+# Station 9: Krasnojarsk – Essen, Restaurant, Wohnung, Gäste
+@station krasnojarsk | Krasnojarsk | Красноя'рск | Essen & Zuhause
+@after nowosibirsk
+@intro Krasnojarsk liegt am Jenissei, mitten in der Taiga. Hier wirst du von russischen Gastgebern verwöhnt: Du lernst Speisen, Restaurantbesuche, die Wohnung und wie man Gäste empfängt.
+@boss Koch Sergej | 🍳 | Koch Sergej schwingt seinen Kochlöffel: „Was auf den Tisch kommt, muss man beim Namen nennen können! Bestelle richtig, Reisender!“ | Sergej drückt dir einen Teller Pelmeni in die Hand. „Gut gemacht. Setz dich, iss, lerne weiter.“
+@card Die Felsen von Stolby | 🪨🌲🦅 | #4a7c59 | #d9c27a | Приве'т из Красноя'рска! | Am Jenissei bei Krasnojarsk ragen die Felsen des Naturparks Stolby auf, ein beliebtes Ausflugsziel.
+
+@lesson kr1 | Kleine Ortswörter | Wo, womit, wofür? Kleine Wörter mit großer Wirkung auf jedes Hauptwort.
+w о'коло | neben, nahe bei
+w ря'дом | nebenan, neben
+w с | mit
+w без | ohne
+w для | für
+w ме'жду | zwischen
+w пе'ред | vor
+w на | auf, an
+w под | unter
+g Präpositionen bestimmen den Fall | Nach diesen Wörtern ändert sich das Hauptwort. с (mit) und ме́жду, пе́ред, под (zwischen, vor, unter) brauchen den Instrumental (-ом/-ой). без (ohne), для (für) und о́коло (nahe) brauchen den Genitiv (-а/-я, -ы/-и). на (auf) braucht den Präpositiv bei „wo?“. | чай с лимо'ном = Tee mit Zitrone ; ко'фе без са'хара = Kaffee ohne Zucker ; пода'рок для ма'мы = ein Geschenk für Mama ; о'коло вокза'ла = in der Nähe des Bahnhofs
+
+@lesson kr2 | Frühstück | Was in Russland morgens auf den Tisch kommt – und warum man es mag.
+w бутербро'д | belegtes Brot
+w соси'ски | Würstchen
+w омле'т | Omelett
+w йо'гурт | Joghurt
+w блины' | Pfannkuchen, Blini
+w варе'нье | Marmelade
+w ка'ша | Brei
+w тво'рог | Quark
+w мю'сли | Müsli
+
+@lesson kr3 | Getränke | Tee, Kwas, Kompott: Hier trinkt man vielseitig.
+w компо'т | Kompott
+w квас | Kwas (Brottrunk)
+w лимона'д | Limonade
+w во'дка | Wodka
+w конья'к | Weinbrand
+w моро'женое | Eis
+w лимо'н | Zitrone
+w стака'н | Glas
+w ча'шка | Tasse
+
+@lesson kr4 | Fleisch und Beilagen | Fleisch, Pelmeni und ein bisschen Kaviar.
+w свини'на | Schweinefleisch
+w говя'дина | Rindfleisch
+w котле'та | Frikadelle, Kotelett
+w пельме'ни | Pelmeni (gefüllte Teigtaschen)
+w пирожки' | Piroschki
+w гре'чка | Buchweizen
+w пюре' | Püree
+w карто'фель | Kartoffeln
+w икра' | Kaviar
+
+@lesson kr5 | Obst und Pilze | Obst, Beeren, Pilze: die Beute jedes sibirischen Sommers.
+w анана'с | Ananas
+w апельси'н | Orange
+w гру'ша | Birne
+w виногра'д | Weintrauben
+w арбу'з | Wassermelone
+w клубни'ка | Erdbeere
+w ви'шня | Kirsche
+w грибы' | Pilze
+w свёкла | Rote Bete
+
+@lesson kr6 | Geschmack | Süß, sauer, scharf: Wie schmeckt es?
+w вку'сный | lecker
+w сла'дкий | süß
+w солёный | salzig
+w ки'слый | sauer
+w го'рький | bitter
+w о'стрый | scharf
+w пе'рец | Pfeffer
+w вкус | Geschmack
+w аппети'т | Appetit
+g Wie schmeckt's? | Mit вку́сно! sagst du, dass etwas lecker ist. Mit Adjektiv: вку́сный суп (männlich), вку́сная ры́ба (weiblich), вку́сное мя́со (sächlich). Zum Essen wünscht man Прия́тного аппети́та! | Вку'сно! = Lecker! ; Э'то о'чень вку'сный суп. = Das ist eine sehr leckere Suppe. ; Прия'тного аппети'та! = Guten Appetit!
+
+@lesson kr7 | Im Restaurant | Ein Tisch, eine Karte, ein Kellner: die ersten Sätze im Restaurant.
+d restaurant1
+A Здра'вствуйте! У вас есть сво'бодный сто'лик? | Guten Tag! Haben Sie einen freien Tisch?
+B Да, коне'чно. Для ско'льких челове'к? | Ja, natürlich. Für wie viele Personen?
+A Нас дво'е. | Wir sind zu zweit.
+B Пожа'луйста, вот сто'лик у окна'. | Bitte, hier ist ein Tisch am Fenster.
+A Мо'жно меню'? | Kann ich die Speisekarte haben?
+B Вот меню'. Что вы бу'дете пить? | Hier die Karte. Was möchten Sie trinken?
+A Две ча'шки ча'я, пожа'луйста. | Zwei Tassen Tee, bitte.
+B Хорошо'. Сейча'с принесу'. | Gut. Ich bringe sie gleich.
+
+@lesson kr8 | Am Tisch | Alles, was auf einem gedeckten Tisch liegt – und wer bedient.
+w официа'нт | Kellner
+w официа'нтка | Kellnerin
+w столи'к | Tisch (im Lokal)
+w зака'з | Bestellung
+w чаевы'е | Trinkgeld
+w ви'лка | Gabel
+w ло'жка | Löffel
+w нож | Messer
+w таре'лка | Teller
+
+@lesson kr9 | Essen und trinken | Wichtige Verben: essen, trinken, bestellen, probieren.
+w пить | trinken
+w ку'шать | essen (höflich)
+w гото'вить | kochen, zubereiten
+w заказа'ть | bestellen
+w попро'бовать | probieren
+w предпочита'ть | bevorzugen
+w нра'виться | gefallen
+w принести' | bringen
+w ждать | warten auf
+g есть und пить: unregelmäßig | Zwei wichtige Verben ändern sich stark. пить: я пью, ты пьёшь, он пьёт, мы пьём, вы пьёте, они́ пьют. есть („essen“): я ем, ты ешь, он ест, мы еди́м, вы еди́те, они́ едя́т. Du erkennst есть am Zusammenhang: Мы едим суп (essen), У меня есть суп (da ist). | я пью чай = ich trinke Tee ; ты пьёшь ко'фе = du trinkst Kaffee ; мы еди'м суп = wir essen Suppe ; они' едя'т ры'бу = sie essen Fisch
+
+@lesson kr10 | Bestellen | Eine Bestellung im Restaurant. Mit Appetit lesen!
+d restaurant2
+A Что вы мо'жете посове'товать? | Was können Sie empfehlen?
+B У нас о'чень вку'сный борщ. | Wir haben einen sehr leckeren Borschtsch.
+A Хорошо', мне борщ и пельме'ни. | Gut, für mich Borschtsch und Pelmeni.
+B Что-нибу'дь на сла'дкое? | Etwas Süßes?
+A Да, блины' с варе'ньем, пожа'луйста. | Ja, Blini mit Marmelade, bitte.
+B Хорошо'. Прия'тного аппети'та! | Gut. Guten Appetit!
+A Спаси'бо! О'чень вку'сно! | Danke! Sehr lecker!
+A Счёт, пожа'луйста. | Die Rechnung, bitte.
+
+@lesson kr11 | Küche | In der Küche beginnt jeder Abend. Hier ist alles drin.
+w ку'хня | Küche
+w холоди'льник | Kühlschrank
+w плита' | Herd
+w ча'йник | Teekessel
+w кастрю'ля | Topf
+w сковорода' | Pfanne
+w духо'вка | Backofen
+w посу'да | Geschirr
+w ми'ска | Schüssel
+
+@lesson kr12 | Die Wohnung | Zimmer, Etagen, Türen: Wie man seine Wohnung beschreibt.
+w кварти'ра | Wohnung
+w ко'мната | Zimmer
+w спа'льня | Schlafzimmer
+w ва'нная | Badezimmer
+w коридо'р | Flur
+w балко'н | Balkon
+w эта'ж | Stockwerk
+w дверь | Tür
+w окно' | Fenster
+
+@lesson kr13 | Möbel | Sofa, Sessel, Regal: Möbel, die man auf jedem Fotoalbum sieht.
+w ме'бель | Möbel
+w крова'ть | Bett
+w дива'н | Sofa
+w кре'сло | Sessel
+w стул | Stuhl
+w по'лка | Regal
+w зе'ркало | Spiegel
+w ковёр | Teppich
+w телеви'зор | Fernseher
+
+@lesson kr14 | Meine Wohnung | Ein Text über eine russische Wohnung. Lies ihn laut.
+p Я живу' в большо'й кварти'ре. | Ich wohne in einer großen Wohnung.
+p В кварти'ре три ко'мнаты и ку'хня. | In der Wohnung gibt es drei Zimmer und eine Küche.
+p Моя' спа'льня небольша'я. | Mein Schlafzimmer ist nicht groß.
+p В ко'мнате есть дива'н и телеви'зор. | Im Zimmer gibt es ein Sofa und einen Fernseher.
+p На ку'хне стои'т но'вый холоди'льник. | In der Küche steht ein neuer Kühlschrank.
+p Балко'н о'чень све'тлый. | Der Balkon ist sehr hell.
+p Я люблю' свой дом. | Ich liebe mein Zuhause.
+
+@lesson kr15 | Im Haushalt | Aufräumen, öffnen, schließen, einschalten: der ganz normale Alltag.
+w убира'ть | aufräumen
+w мыть | waschen
+w стира'ть | Wäsche waschen
+w откры'ть | öffnen
+w закры'ть | schließen
+w включи'ть | einschalten
+w выключи'ть | ausschalten
+w ста'вить | stellen
+w класть | legen
+g Befehle: der Imperativ | Für Befehle und Bitten streichst du die Endung und hängst -й/-и an: Открой! Закрой! Включи! (zu einer Person). Zu mehreren oder höflich kommt -те dazu: Откройте! Закройте! Включите! Mit пожалуйста wird es freundlich. | Откро'йте, пожа'луйста, окно'. = Öffnen Sie bitte das Fenster. ; Включи' телеви'зор! = Schalte den Fernseher ein! ; Закро'йте дверь! = Schließen Sie die Tür!
+
+@lesson kr16 | Beschreibungen | Hell, dunkel, sauber, gemütlich: Wie sieht es in der Wohnung aus?
+w чи'стый | sauber
+w гря'зный | schmutzig
+w ую'тный | gemütlich
+w све'тлый | hell
+w тёмный | dunkel
+w просто'рный | geräumig
+w те'сный | eng
+w высо'кий | hoch
+w ни'зкий | niedrig
+g Adjektive im Akkusativ | Wenn ein weibliches Adjektiv das Objekt ist, endet es auf -ую (hart) oder -юю (weich): Я хочу́ большу́ю ко́мнату. Männliche Gegenstände bleiben unverändert: Я хочу́ но́вый дом. | Я хочу' большу'ю ко'мнату. = Ich möchte ein großes Zimmer. ; Он ку'пит но'вую кварти'ру. = Er wird eine neue Wohnung kaufen. ; Я люблю' све'тлые ко'мнаты. = Ich liebe helle Zimmer.
+
+@lesson kr17 | Zu Gast | Gastgeber, Einladung, Schuhe aus: so geht es bei Russen zu Hause zu.
+w хозя'ин | Gastgeber, Hausherr
+w хозя'йка | Gastgeberin
+w приглаше'ние | Einladung
+w входи'ть | eintreten
+w сади'ться | sich setzen
+w уго'щать | bewirten
+w угоще'ние | Bewirtung, Speisen
+w ту'фли | Schuhe, Hausschuhe
+w полоте'нце | Handtuch
+
+@lesson kr18 | Bei Freunden | Ein Besuch bei der Familie. Ein bisschen Gastfreundschaft schadet nie.
+d gast
+A Добро' пожа'ловать! Входи'те, пожа'луйста. | Willkommen! Treten Sie bitte ein.
+B Спаси'бо за приглаше'ние! Вот цветы'. | Danke für die Einladung! Hier sind Blumen.
+A Каки'е краси'вые цветы'! Снима'йте ту'фли. | Was für schöne Blumen! Ziehen Sie die Schuhe aus.
+B Хорошо'. У вас о'чень ую'тная кварти'ра. | Gut. Sie haben eine sehr gemütliche Wohnung.
+A Сади'тесь за стол! | Setzen Sie sich an den Tisch!
+B Как вку'сно па'хнет! | Wie lecker es riecht!
+A Угоща'йтесь! | Greifen Sie zu!
+B Спаси'бо, всё о'чень вку'сно. | Danke, alles ist sehr lecker.
+
+@lesson kr19 | Zubereiten | Schneiden, braten, kochen: ein Rezept in neun Wörtern.
+w реце'пт | Rezept
+w ва'рить | kochen (im Wasser)
+w жа'рить | braten
+w печь | backen
+w ре'зать | schneiden
+w смеша'ть | mischen
+w доба'вить | hinzufügen
+w гото'вый | fertig
+w сыро'й | roh
+
+@lesson kr20 | Ein Rezept | Wie man einen Borschtsch kocht: das Rezept als kleiner Text.
+p Сего'дня я гото'влю борщ. | Heute koche ich Borschtsch.
+p Снача'ла я ре'жу капу'сту и морко'вь. | Zuerst schneide ich Kohl und Karotten.
+p Пото'м я ва'рю мя'со. | Dann koche ich das Fleisch.
+p Пото'м я добавля'ю све'клу. | Dann gebe ich die Rote Bete dazu.
+p Борщ гото'в че'рез час. | Der Borschtsch ist in einer Stunde fertig.
+p Подаю' его' со смета'ной. | Ich serviere ihn mit saurer Sahne.
+p Прия'тного аппети'та! | Guten Appetit!
+
+@lesson kr21 | Wem? Dativ | Dem Menschen, dem etwas gefällt, gibt man den Dativ.
+w тебе' | dir
+w ему' | ihm
+w ей | ihr
+w нам | uns
+w им | ihnen
+w кому' | wem
+w лет | Jahre (Alter)
+w нра'вится | gefällt
+w интере'сно | interessant
+g Der Dativ: wem? | Beim Dativ („wem?“) lautet die Pronomen-Reihe: мне, тебе́, ему́, ей, нам, вам, им. Mit ihm bildest du viele Sätze: Мне нра́вится го́род (Mir gefällt die Stadt), Мне хо́лодно (Mir ist kalt), Мне два́дцать пять лет (Ich bin 25). Du sagst nie „ich bin 25“, sondern „mir 25 Jahre“. | Мне нра'вится чай. = Mir gefällt der Tee. ; Ему' хо'лодно. = Ihm ist kalt. ; Ей два'дцать лет. = Sie ist zwanzig. ; Нам интере'сно. = Wir finden es interessant.
+
+@lesson kr22 | Gefällt es dir? | Über Geschmack lässt sich streiten. Auf Russisch ganz leicht.
+d geschmack
+A Тебе' нра'вится э'тот го'род? | Gefällt dir diese Stadt?
+B Да, мне о'чень нра'вится. Он краси'вый. | Ja, sehr. Sie ist schön.
+A А что тебе' нра'вится бо'льше всего'? | Und was gefällt dir am meisten?
+B Мне нра'вятся лю'ди и еда'. | Mir gefallen die Leute und das Essen.
+A Мне то'же. Ему' то'же нра'вится. | Mir auch. Ihm gefällt es auch.
+B А ей? | Und ihr?
+A Ей не о'чень. Ей хо'лодно. | Ihr nicht so sehr. Ihr ist kalt.
+
+@lesson kr23 | Im Speisewagen | Ansagen im Speisewagen. Und dann ab zum Essen.
+p Внима'ние! Рестора'н-ваго'н открыва'ется. | Achtung! Der Speisewagen öffnet.
+p Сего'дня в меню' борщ, пельме'ни и блины'. | Heute gibt es auf der Karte Borschtsch, Pelmeni und Blini.
+p Горя'чий чай беспла'тно. | Heißer Tee kostenlos.
+p Зака'з принима'ет официа'нтка. | Die Kellnerin nimmt die Bestellung auf.
+p Опла'та нали'чными и'ли ка'ртой. | Bezahlung bar oder mit Karte.
+p Прия'тного аппети'та! | Guten Appetit!

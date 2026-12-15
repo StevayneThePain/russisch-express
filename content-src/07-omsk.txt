@@ -1,0 +1,248 @@
+# Station 7: Omsk – Zahlen, Preise, Einkaufen
+@station omsk | Omsk | О'мск | Zahlen & Einkaufen
+@intro In Omsk wird gehandelt! Du lernst bis tausend zu zählen, nach Preisen zu fragen und im Laden, auf der Post und in der Bank zurechtzukommen.
+@boss Kassiererin Soja | 🧾 | Kassiererin Soja klopft auf ihre Rechenmaschine: „Preis nennen, Menge nennen, zahlen – und zwar richtig, Reisender!“ | Soja stempelt deinen Bon und lächelt zum ersten Mal. „Stimmt auf den Rubel genau.“
+@card An der Irtysch | 🌉🌊🏛️ | #8a5a44 | #f2c777 | Приве'т из О'мска! | Omsk liegt am Fluss Irtysch. Der Schriftsteller Fjodor Dostojewski verbrachte hier vier Jahre in Verbannung.
+
+@lesson o1 | Zahlen 11–19 | Elf bis neunzehn: Fast alle enden auf -надцать, das ist praktisch.
+w оди'ннадцать | elf
+w двена'дцать | zwölf
+w трина'дцать | dreizehn
+w четы'рнадцать | vierzehn
+w пятна'дцать | fünfzehn
+w шестна'дцать | sechzehn
+w семна'дцать | siebzehn
+w восемна'дцать | achtzehn
+w девятна'дцать | neunzehn
+g Die Zahlen von 11 bis 19 | Bis auf elf (оди́ннадцать) bildest du alle aus der Grundzahl plus -надцать: три → трина́дцать, пять → пятна́дцать, де́вять → девятна́дцать. Das weiche Zeichen der Grundzahl fällt weg. | три, трина'дцать = drei, dreizehn ; пять, пятна'дцать = fünf, fünfzehn ; де'вять, девятна'дцать = neun, neunzehn
+
+@lesson o2 | Die Zehner | Zwanzig, dreißig, … hundert. Bei vierzig, neunzig und hundert wird es eigenwillig.
+w два'дцать | zwanzig
+w три'дцать | dreißig
+w со'рок | vierzig
+w пятьдеся'т | fünfzig
+w шестьдеся'т | sechzig
+w се'мьдесят | siebzig
+w во'семьдесят | achtzig
+w девяно'сто | neunzig
+w сто | hundert
+g Zusammengesetzte Zahlen | Ab 20 sagst du erst die Zehner, dann die Einer, einfach hintereinander: два́дцать оди́н = 21, три́дцать пять = 35. Auch die Hunderter hängen so an: сто со́рок два = 142. | два'дцать оди'н = 21 ; три'дцать пять = 35 ; сто со'рок два = 142
+
+@lesson o3 | Hunderter und Tausend | Der Rest der Zahlenreihe. Danach bezahlst du alles.
+w две'сти | zweihundert
+w три'ста | dreihundert
+w четы'реста | vierhundert
+w пятьсо'т | fünfhundert
+w шестьсо'т | sechshundert
+w семьсо'т | siebenhundert
+w восемьсо'т | achthundert
+w девятьсо'т | neunhundert
+w ты'сяча | tausend
+
+@lesson o4 | Geld | Rubel, Kopeken, Karten: alles, was in den Taschen klimpert.
+w де'ньги | Geld
+w копе'йка | Kopeke
+w ка'рта | Karte
+w нали'чные | Bargeld
+w ско'лько | wie viel
+w сто'ить | kosten
+w до'рого | teuer
+w дёшево | billig
+w сда'ча | Wechselgeld
+g Rubel zählen | Nach Zahlen ändert sich das Hauptwort: Bei 1 bleibt es wie im Wörterbuch (оди́н рубль), bei 2, 3, 4 hängt man -я an (два рубля́), ab 5 wird es -ей (пять рубле́й). Bei копе́йка: одна́ копе́йка, две копе́йки, пять копе́ек. | оди'н рубль = 1 Rubel ; два рубля', три рубля' = 2, 3 Rubel ; пять рубле'й, два'дцать рубле'й = 5, 20 Rubel
+
+@lesson o5 | Auf dem Markt | Preise verhandeln lernt man nur durch Zuhören. Los geht's.
+d markt
+A Ско'лько сто'ит ры'ба? | Wie viel kostet der Fisch?
+B Три'ста рубле'й. | Dreihundert Rubel.
+A О'чень до'рого! | Sehr teuer!
+B Нет, э'то хоро'шая ры'ба. | Nein, das ist guter Fisch.
+A А ско'лько сто'ит хлеб? | Und wie viel kostet das Brot?
+B Хлеб сто'ит со'рок рубле'й. | Das Brot kostet vierzig Rubel.
+A Хорошо', оди'н хлеб, пожа'луйста. | Gut, ein Brot, bitte.
+B Пожа'луйста. Спаси'бо! | Bitte sehr. Danke!
+
+@lesson o6 | Geschäfte | Wo gibt es was? Die wichtigsten Läden auf einen Blick.
+w магази'н | Geschäft
+w апте'ка | Apotheke
+w суперма'ркет | Supermarkt
+w парикма'херская | Friseur
+w бу'лочная | Bäckerei
+w универма'г | Kaufhaus
+w кио'ск | Kiosk
+w о'чередь | Warteschlange
+g Wo kaufst du? – в und на | Bei Geschäften sagt man в: в магази́не, в апте́ке, в ба́нке. Bei Märkten, Plätzen und Veranstaltungen sagt man на: на ры́нке, на по́чте, на вокза́ле. Das musst du lernen wie die Gleisnummern. | в магази'не = im Geschäft ; в апте'ке = in der Apotheke ; на ры'нке = auf dem Markt ; на вокза'ле = am Bahnhof
+
+@lesson o7 | Kaufen und müssen | Verben fürs Einkaufen und die vier kleinen Wörter für „muss, darf, kann nicht“.
+w купи'ть | kaufen (einmal)
+w покупа'ть | kaufen (regelmäßig)
+w плати'ть | bezahlen
+w продава'ть | verkaufen
+w брать | nehmen
+w ну'жно | man braucht, nötig
+w на'до | man muss
+w мо'жно | man darf, es ist möglich
+w не'льзя | man darf nicht
+g Dürfen und müssen | Diese vier Wörter stehen mit dem Infinitiv, ohne Endungen: Мо́жно купи́ть? (Darf man kaufen?), Нельзя́ кури́ть (Rauchen verboten). Wer etwas muss, kommt in den Dativ: Мне на́до идти́. брать heißt я беру́, ты берёшь. | Мо'жно купи'ть биле'т? = Kann man eine Fahrkarte kaufen? ; Нельзя' здесь пла'тить. = Man darf hier nicht zahlen. ; Мне на'до рабо'тать. = Ich muss arbeiten.
+
+@lesson o8 | Dinge zum Kaufen | Alles Mögliche, das in deinen Korb wandert.
+w газе'та | Zeitung
+w ру'чка | Kugelschreiber
+w тетра'дь | Heft
+w бума'га | Papier
+w ма'рка | Briefmarke
+w откры'тка | Postkarte
+w сувени'р | Souvenir
+w пода'рок | Geschenk
+w цветы' | Blumen
+g Das Objekt: der Akkusativ | Wen oder was kaufst du? Bei weiblichen Wörtern ändert sich die Endung: -а wird -у, -я wird -ю. Männliche und sächliche Wörter ohne Lebewesen bleiben gleich. | Я покупа'ю газе'ту. = Ich kaufe eine Zeitung. ; Я хочу' откры'тку. = Ich möchte eine Postkarte. ; Он чита'ет кни'гу. = Er liest ein Buch.
+
+@lesson o9 | Im Laden | Ein kurzer Einkauf. Wer höflich ist, bekommt oft mehr.
+p Я хочу' купи'ть хлеб. | Ich möchte Brot kaufen.
+p Да'йте, пожа'луйста, во'ду. | Geben Sie mir bitte Wasser.
+p Ско'лько э'то сто'ит? | Wie viel kostet das?
+p Два'дцать рубле'й. | Zwanzig Rubel.
+p Мо'жно плати'ть ка'ртой? | Kann man mit Karte zahlen?
+p Нет, то'лько нали'чные. | Nein, nur bar.
+p Вот ваш хлеб и сда'ча. | Hier ist Ihr Brot und das Wechselgeld.
+p Спаси'бо, до свида'ния! | Danke, auf Wiedersehen!
+
+@lesson o10 | Kleidung | Es wird kalt in Sibirien. Zeit für Jacken, Stiefel und Mützen.
+w оде'жда | Kleidung
+w ку'ртка | Jacke
+w пальто' | Mantel
+w перча'тки | Handschuhe
+w боти'нки | Schuhe, Halbstiefel
+w са'поги | Stiefel
+w брю'ки | Hose
+w руба'шка | Hemd
+w пла'тье | Kleid
+
+@lesson o11 | Anprobieren | Passt, sitzt, wackelt: Alles, was du in der Umkleide brauchst.
+w разме'р | Größe
+w приме'рить | anprobieren
+w подходи'ть | passen
+w носи'ть | tragen
+w футбо'лка | T-Shirt
+w носки' | Socken
+w дже'нсы | Jeans
+w сви'тер | Pullover
+w костю'м | Anzug
+
+@lesson o12 | In der Umkleide | Ein Gespräch zwischen Kunde und Verkäuferin. Du bist der Kunde.
+d umkleide
+A Мо'жно приме'рить э'ту ку'ртку? | Kann ich diese Jacke anprobieren?
+B Да, коне'чно. Како'й у вас разме'р? | Ja, natürlich. Welche Größe haben Sie?
+A Пятьдеся'т. | Fünfzig.
+B Вот ку'ртка. | Hier ist die Jacke.
+A Она' мне не подхо'дит. | Sie passt mir nicht.
+B У нас есть большо'й разме'р. | Wir haben eine große Größe.
+A Хорошо'. Я беру' её. | Gut. Ich nehme sie.
+B Плати'те в ка'ссе. | Zahlen Sie an der Kasse.
+
+@lesson o13 | Im Supermarkt | Lebensmittel, die auf jedem russischen Einkaufszettel stehen.
+w колбаса' | Wurst
+w ку'рица | Huhn
+w рис | Reis
+w макаро'ны | Nudeln
+w о'вощи | Gemüse
+w морко'вь | Karotte
+w лук | Zwiebel
+w чесно'к | Knoblauch
+w капу'ста | Kohl
+
+@lesson o14 | Mengen | Eine Flasche, eine Packung, ein Kilo: Ohne Mengen wird nichts eingekauft.
+w килогра'мм | Kilogramm
+w литр | Liter
+w буты'лка | Flasche
+w па'чка | Packung
+w ба'нка | Dose, Glas
+w коро'бка | Schachtel
+w кусо'к | Stück
+w шту'ка | Stück (Einzelstück)
+w паке'т | Tüte
+g Mengen und der Genitiv | Nach Mengenangaben steht das Hauptwort im Genitiv. Weibliche Wörter bekommen -ы/-и: буты́лка воды́, па́чка ча́я. Männliche Wörter bekommen -а/-я: килогра́мм са́хара, литр молока́. Das ist derselbe Fall wie nach нет und у. | буты'лка воды' = eine Flasche Wasser ; килогра'мм са'хара = ein Kilo Zucker ; па'чка ча'я = eine Packung Tee ; литр молока' = ein Liter Milch
+
+@lesson o15 | Einkaufsliste | Eine Einkaufsliste, wie sie jede Babuschka schreibt.
+p Мне нужны' хлеб и молоко'. | Ich brauche Brot und Milch.
+p Да'йте килогра'мм ку'рицы. | Geben Sie mir ein Kilo Hähnchen.
+p Ещё па'чку ча'я, пожа'луйста. | Noch eine Packung Tee, bitte.
+p Одну' буты'лку воды'. | Eine Flasche Wasser.
+p Два килогра'мма карто'шки. | Zwei Kilo Kartoffeln.
+p Э'то всё? | Ist das alles?
+p Да, э'то всё. Спаси'бо! | Ja, das ist alles. Danke!
+p Ско'лько с меня'? | Wie viel macht das?
+
+@lesson o16 | Post und Bank | Briefe, Pakete und Geld wechseln. Hier gibt es viele Stempel.
+w конве'рт | Umschlag
+w посы'лка | Päckchen
+w а'дрес | Adresse
+w и'ндекс | Postleitzahl
+w счёт | Rechnung; Konto
+w обме'н | Umtausch
+w получи'ть | bekommen
+w отпра'вить | abschicken
+w ба'нкомат | Geldautomat
+
+@lesson o17 | Auf der Post | Ein Päckchen nach Deutschland. Mit Stempel und Geduld.
+d post
+A Здра'вствуйте! Я хочу' отпра'вить посы'лку. | Guten Tag! Ich möchte ein Päckchen abschicken.
+B Куда'? | Wohin?
+A В Герма'нию. Вот а'дрес. | Nach Deutschland. Hier ist die Adresse.
+B Ско'лько она' ве'сит? | Wie viel wiegt es?
+A Два килогра'мма. | Zwei Kilogramm.
+B Э'то сто'ит три'ста рубле'й. | Das kostet dreihundert Rubel.
+A Хорошо'. Вот де'ньги. | Gut. Hier ist das Geld.
+
+@lesson o18 | Eigenschaften | Teuer, billig, frei, besetzt: alles, was an Türen und Preisschildern klebt.
+w дорого'й | teuer
+w дешёвый | billig
+w свобо'дный | frei
+w за'нятый | besetzt
+w откры'тый | geöffnet
+w закры'тый | geschlossen
+w горя'чий | heiß
+w холо'дный | kalt
+w све'жий | frisch
+g Adjektive mit weichem Stamm | Nach г, к, х, ж, ч, ш, щ endet das Adjektiv auf -ий statt -ый: хоро́ший, све́жий, горя́чий. Weiblich -ая, sächlich -ее/-ое: горя́чая вода́, све́жее молоко́. Die Mehrzahl: -ие: све́жие о́вощи. | горя'чий чай = heißer Tee ; све'жая ры'ба = frischer Fisch ; холо'дное молоко' = kalte Milch ; све'жие о'вощи = frisches Gemüse
+
+@lesson o19 | Schilder lesen | Ein Rundgang durch Omsk: Schilder, Aushänge und Preisschilder.
+p Магази'н откры'т. | Das Geschäft ist geöffnet.
+p Магази'н закры'т. | Das Geschäft ist geschlossen.
+p Свобо'дных мест нет. | Es gibt keine freien Plätze.
+p Ка'сса не рабо'тает. | Die Kasse ist außer Betrieb.
+p Не кури'ть! | Nicht rauchen!
+p Ско'ро открыва'емся. | Wir öffnen bald.
+p Све'жий хлеб ка'ждый день. | Frisches Brot jeden Tag.
+p Ски'дка пятьдеся'т проце'нтов. | Fünfzig Prozent Rabatt.
+
+@lesson o20 | Hilfe und Wünsche | Höfliche Bitten sind das Schmiermittel jeder Reise.
+w мочь | können
+w помо'чь | helfen
+w показа'ть | zeigen
+w дать | geben
+w подожда'ть | warten
+w ну'жен | gebraucht (männlich)
+w нужна' | gebraucht (weiblich)
+w нужны' | gebraucht (Mehrzahl)
+w бы | würde (Höflichkeitswort)
+g Höflich bitten | Mit dem Imperativ bittest du: Покажи́те, пожа́луйста! Помоги́те мне! Подожди́те! Mit ну́жен/нужна́/нужны́ sagst du, was du brauchst: Мне нужна́ ка́рта. Höflich mit бы: Я хоте́л бы … (Mann), Я хоте́ла бы … (Frau). | Мне нужна' ка'рта. = Ich brauche eine Karte. ; Помоги'те, пожа'луйста! = Helfen Sie bitte! ; Я хоте'л бы чай. = Ich hätte gern einen Tee.
+
+@lesson o21 | Beim Einkaufen | Das Wichtigste auf einen Blick: ein langer Einkauf in der Stadt.
+d einkauf
+A Извини'те, мне нужна' апте'ка. | Entschuldigung, ich brauche eine Apotheke.
+B Апте'ка там, в универма'ге. | Die Apotheke ist dort, im Kaufhaus.
+A Спаси'бо! Она' откры'та? | Danke! Ist sie geöffnet?
+B Да, она' рабо'тает ка'ждый день. | Ja, sie hat jeden Tag geöffnet.
+A А где банк? | Und wo ist die Bank?
+B Банк о'коло по'чты. | Die Bank ist neben der Post.
+A Помоги'те, пожа'луйста, найти' его'. | Helfen Sie mir bitte, sie zu finden.
+
+@lesson o22 | Eine kleine Geschichte | Ein Text zum Lesen: Wie Anna in Omsk einkauft.
+p А'нна живёт в О'мске. | Anna wohnt in Omsk.
+p Сего'дня она' идёт в магази'н. | Heute geht sie in den Laden.
+p Ей нужны' хлеб, молоко' и сыр. | Sie braucht Brot, Milch und Käse.
+p Хлеб сто'ит со'рок рубле'й. | Das Brot kostet vierzig Rubel.
+p Молоко' сто'ит се'мьдесят рубле'й. | Die Milch kostet siebzig Rubel.
+p Она' плати'т ка'ртой. | Sie zahlt mit Karte.
+p Всё хорошо'! | Alles gut!

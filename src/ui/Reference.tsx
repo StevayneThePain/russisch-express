@@ -10,6 +10,7 @@ export function Reference({ onBack }: { onBack: () => void }) {
   const { profile, settings } = app
   const voiceOk = voice === 'ok' && !settings.muted
   const [q, setQ] = useState('')
+  const [shown, setShown] = useState(100)
   const known = useMemo(() => new Set(profile.introduced), [profile.introduced])
 
   const grammar = stations.flatMap((s) =>
@@ -57,31 +58,34 @@ export function Reference({ onBack }: { onBack: () => void }) {
         {grammar.length === 0 ? (
           <p className="muted small">Sobald du eine Lektion mit Grammatik spielst (📘 auf der Reise), steht sie hier.</p>
         ) : (
-          grammar.map(({ id, station, g }) => (
-            <article key={id} className="grammar-card">
-              <div className="grammar-title">{g.title} <span className="muted small">· {station}</span></div>
-              <p>{g.text}</p>
-              <ul className="grammar-ex">
-                {g.examples.map((e) => (
-                  <li key={e.ru}>
-                    <span className="ru">{e.ru}</span>
-                    <span className="muted small">{e.de}</span>
-                  </li>
-                ))}
-              </ul>
-            </article>
-          ))
+          <>
+            <p className="muted small">{grammar.length} Grammatik-Karten. Tippe auf einen Titel zum Aufklappen.</p>
+            {grammar.map(({ id, station, g }) => (
+              <details key={id} className="grammar-card">
+                <summary className="grammar-title">{g.title}<span className="muted small block">{station}</span></summary>
+                <p>{g.text}</p>
+                <ul className="grammar-ex">
+                  {g.examples.map((e) => (
+                    <li key={e.ru}>
+                      <span className="ru">{e.ru}</span>
+                      <span className="muted small">{e.de}</span>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ))}
+          </>
         )}
       </section>
 
       <section>
         <h3 className="section-h">Meine Wörter ({entries.length})</h3>
-        <input className="search" type="search" placeholder="Suchen (Russisch oder Deutsch)" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Wörter suchen" />
+        <input className="search" type="search" placeholder="Suchen (Russisch oder Deutsch)" value={q} onChange={(e) => { setQ(e.target.value); setShown(100) }} aria-label="Wörter suchen" />
         {entries.length === 0 ? (
           <p className="muted small">{q ? 'Nichts gefunden.' : 'Noch keine Wörter gelernt.'}</p>
         ) : (
           <ul className="intro-words">
-            {entries.map((e) => (
+            {entries.slice(0, shown).map((e) => (
               <li key={e.id}>
                 <div>
                   <div className="ru">{e.ru}</div>
@@ -91,6 +95,9 @@ export function Reference({ onBack }: { onBack: () => void }) {
               </li>
             ))}
           </ul>
+        )}
+        {entries.length > shown && (
+          <button className="btn ghost" onClick={() => setShown((n) => n + 200)}>Mehr anzeigen ({entries.length - shown} weitere)</button>
         )}
       </section>
     </div>

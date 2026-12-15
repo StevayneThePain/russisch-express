@@ -5,7 +5,10 @@
       "stationId": "moskau",
       "title": "Roter Platz",
       "scene": "⛪🏰⛪",
-      "colors": ["#b3262d", "#f0a04b"],
+      "colors": [
+        "#b3262d",
+        "#f0a04b"
+      ],
       "ru": "Приве́т из Москвы́!",
       "fact": "Die bunte Basilius-Kathedrale am Roten Platz wurde im 16. Jahrhundert gebaut."
     },
@@ -13,7 +16,10 @@
       "stationId": "nischni",
       "title": "Zusammenfluss von Oka und Wolga",
       "scene": "🏰🌊⛵",
-      "colors": ["#1b6ca8", "#7fd1ae"],
+      "colors": [
+        "#1b6ca8",
+        "#7fd1ae"
+      ],
       "ru": "Приве́т из Ни́жнего Но́вгорода!",
       "fact": "Hoch über dem Zusammenfluss von Oka und Wolga steht der Kreml von Nischni Nowgorod."
     },
@@ -21,7 +27,10 @@
       "stationId": "kasan",
       "title": "Kasaner Kreml",
       "scene": "🕌⛪🌙",
-      "colors": ["#0f8b8d", "#e9c46a"],
+      "colors": [
+        "#0f8b8d",
+        "#e9c46a"
+      ],
       "ru": "Приве́т из Казани́!",
       "fact": "Im Kasaner Kreml stehen die Kul-Scharif-Moschee und eine orthodoxe Kathedrale ganz nah beieinander."
     },
@@ -29,7 +38,10 @@
       "stationId": "perm",
       "title": "An der Kama",
       "scene": "🌲🍯🌾",
-      "colors": ["#2d6a4f", "#f4a261"],
+      "colors": [
+        "#2d6a4f",
+        "#f4a261"
+      ],
       "ru": "Приве́т из Перми́!",
       "fact": "Perm liegt an der Kama, nicht weit vom Uralgebirge."
     },
@@ -37,9 +49,120 @@
       "stationId": "jekat",
       "title": "Grenze Europa/Asien",
       "scene": "🏔️🚂🌍",
-      "colors": ["#5a4fcf", "#f08cae"],
+      "colors": [
+        "#5a4fcf",
+        "#f08cae"
+      ],
       "ru": "Приве́т из Екатеринбу́рга!",
       "fact": "In der Nähe von Jekaterinburg steht ein Obelisk genau an der Grenze zwischen Europa und Asien."
+    },
+    {
+      "stationId": "tjumen",
+      "title": "Älteste Stadt Sibiriens",
+      "scene": "🏙️❄️🛢️",
+      "colors": [
+        "#3a5a8c",
+        "#8fd3c8"
+      ],
+      "ru": "Приве́т из Тюме́ни!",
+      "fact": "Tjumen wurde 1586 gegründet und gilt als die älteste russische Stadt in Sibirien.",
+      "gen": 1
+    },
+    {
+      "stationId": "omsk",
+      "title": "An der Irtysch",
+      "scene": "🌉🌊🏛️",
+      "colors": [
+        "#8a5a44",
+        "#f2c777"
+      ],
+      "ru": "Приве́т из О́мска!",
+      "fact": "Omsk liegt am Fluss Irtysch. Der Schriftsteller Fjodor Dostojewski verbrachte hier vier Jahre in Verbannung.",
+      "gen": 1
+    },
+    {
+      "stationId": "nowosibirsk",
+      "title": "Größte Stadt Sibiriens",
+      "scene": "🏙️🎭🚂",
+      "colors": [
+        "#2a9d8f",
+        "#264653"
+      ],
+      "ru": "Приве́т из Новосиби́рска!",
+      "fact": "Nowosibirsk ist die größte Stadt Sibiriens und entstand erst 1893 mit dem Bau der Eisenbahnbrücke über den Ob.",
+      "gen": 1
+    },
+    {
+      "stationId": "krasnojarsk",
+      "title": "Die Felsen von Stolby",
+      "scene": "🪨🌲🦅",
+      "colors": [
+        "#4a7c59",
+        "#d9c27a"
+      ],
+      "ru": "Приве́т из Красноя́рска!",
+      "fact": "Am Jenissei bei Krasnojarsk ragen die Felsen des Naturparks Stolby auf, ein beliebtes Ausflugsziel.",
+      "gen": 1
+    },
+    {
+      "stationId": "irkutsk",
+      "title": "Der Baikalsee",
+      "scene": "🌊❄️🐟",
+      "colors": [
+        "#1d6fa5",
+        "#bfe3f0"
+      ],
+      "ru": "Приве́т из Ирку́тска!",
+      "fact": "Der Baikalsee ist der tiefste See der Erde: Er ist bis zu 1642 Meter tief und enthält etwa ein Fünftel des Süßwassers der Erde.",
+      "gen": 1
+    },
+    {
+      "stationId": "ulan-ude",
+      "title": "Der große Lenin-Kopf",
+      "scene": "☸️🏔️🍵",
+      "colors": [
+        "#8a3b6f",
+        "#f0c987"
+      ],
+      "ru": "Приве́т из Улан-Удэ́!",
+      "fact": "In Ulan-Ude steht der größte Lenin-Kopf der Welt, und in der Nähe liegt der buddhistische Iwolginsker Datsan.",
+      "gen": 1
+    },
+    {
+      "stationId": "tschita",
+      "title": "Stadt der Dekabristen",
+      "scene": "🌌🏚️🌲",
+      "colors": [
+        "#3c4a6b",
+        "#c9a66b"
+      ],
+      "ru": "Приве́т из Читы́!",
+      "fact": "In Tschita lebten im 19. Jahrhundert verbannte Dekabristen. Heute gibt es dort ein Museum, das an sie erinnert.",
+      "gen": 1
+    },
+    {
+      "stationId": "chabarowsk",
+      "title": "Die Amurbrücke",
+      "scene": "🌉🐟🌅",
+      "colors": [
+        "#1f6f8b",
+        "#f0b27a"
+      ],
+      "ru": "Приве́т из Хаба́ровска!",
+      "fact": "Die Amurbrücke bei Chabarowsk ist mit etwa 2,6 Kilometern eine der längsten Brücken Russlands.",
+      "gen": 1
+    },
+    {
+      "stationId": "wladiwostok",
+      "title": "Das Goldene Horn",
+      "scene": "⚓🌉🌅",
+      "colors": [
+        "#0d6a8a",
+        "#f4b860"
+      ],
+      "ru": "Приве́т из Владивосто́ка!",
+      "fact": "Wladiwostok bedeutet etwa „Beherrsche den Osten“. Hier endet die Transsibirische Eisenbahn nach 9.289 Kilometern.",
+      "gen": 1
     }
   ]
 }

@@ -1,0 +1,257 @@
+# Station 6: Tjumen – Leute kennenlernen. Betonung: Apostroph hinter dem betonten Vokal.
+@station tjumen | Tjumen | Тюме'нь | Leute kennenlernen
+@after jekat
+@intro Tjumen ist die älteste Stadt Sibiriens. Hier steigen neue Mitreisende zu, und du willst sie kennenlernen: Familie, Namen, Länder, Berufe und die ersten Verben.
+@boss Pelzhändler Fjodor | 🧥 | Pelzhändler Fjodor blockiert den Gang: „Wer mit mir reden will, muss sich vorstellen können. Zeig, was du kannst, Reisender!“ | Fjodor lacht in seinen Bart und schenkt dir einen Handschuh. „Gut gesprochen, Genosse!“
+@card Älteste Stadt Sibiriens | 🏙️❄️🛢️ | #3a5a8c | #8fd3c8 | Приве'т из Тюме'ни! | Tjumen wurde 1586 gegründet und gilt als die älteste russische Stadt in Sibirien.
+
+@lesson t1 | Familie | Familie ist das Wichtigste. Besonders, wenn sie das Essen mitbringt.
+w па'па | Papa
+w брат | Bruder
+w сын | Sohn
+w ба'бушка | Oma
+w де'душка | Opa
+w муж | Ehemann
+w ребёнок | Kind (einzelnes)
+w роди'тели | Eltern
+w де'ти | Kinder
+
+@lesson t2 | Menschen | Männer, Frauen, Kinder – und überall Leute.
+w мужчи'на | Mann
+w же'нщина | Frau
+w ма'льчик | Junge
+w де'вочка | Mädchen
+w челове'к | Mensch
+w лю'ди | Leute, Menschen
+w подру'га | Freundin
+w друзья' | Freunde
+w сосе'д | Nachbar
+
+@lesson t3 | Wie heißt du? | Namen sind Schall und Rauch. Aber sie zu verstehen, ist Gold wert.
+w и'мя | Vorname, Name
+w фами'лия | Familienname
+w меня' | mich, meiner
+w тебя' | dich, deiner
+w мне | mir
+w вас | Sie, euch
+w зову'т | man nennt, sie nennen
+w прия'тно | angenehm, erfreut
+w о'чень | sehr
+g „Ich heiße …“ auf Russisch | Wörtlich heißt es „mich nennen sie Anna“: Меня зовут … Und die Frage: Как тебя зовут? („Wie dich nennen sie?“). Das sind Formen von я und ты: я → меня, ты → тебя, вы → вас. | Как тебя' зову'т? = Wie heißt du? ; Меня' зову'т А'нна. = Ich heiße Anna. ; О'чень прия'тно. = Sehr angenehm.
+
+@lesson t4 | Kennenlernen | Dein erstes echtes Gespräch! Lies es laut, auch wenn der Bär zuhört.
+w приве'т | hallo (unter Freunden)
+w здра'вствуйте | guten Tag (höflich)
+w спаси'бо | danke
+d kennenlernen
+A Приве'т! Как тебя' зову'т? | Hallo! Wie heißt du?
+B Меня' зову'т А'нна. А тебя'? | Ich heiße Anna. Und du?
+A Меня' зову'т Пётр. О'чень прия'тно. | Ich heiße Pjotr. Sehr angenehm.
+B Мне то'же. Ты не'мец? | Mir auch. Bist du Deutscher?
+A Да, я из Герма'нии. А ты? | Ja, ich komme aus Deutschland. Und du?
+B Я из Росси'и. Я ру'сская. | Ich komme aus Russland. Ich bin Russin.
+A Здо'рово! | Toll!
+
+@lesson t4a | Höflichkeit und kleine Wörter | Bitte, Entschuldigung, natürlich: Wörter, die du in jedem zweiten Satz brauchst.
+w пожа'луйста | bitte
+w извини'те | Entschuldigung
+w свида'ние | Wiedersehen, Treffen
+w за | für; hinter
+w к | zu (Richtung)
+w о | über (Thema)
+w по | entlang; nach (Plan); je
+w ни | weder; nicht einmal
+g Kleine Präpositionen und ihr Fall | Jede Präposition verlangt einen Fall. к („zu“) und по („entlang, nach“) brauchen den Dativ: к дому, по у́лице. о („über“) braucht den Präpositiv: о бра́те. за („für, hinter“) nimmt meist den Akkusativ: за мину́ту, спаси́бо за помощь. Gewöhn dich daran: Das Wort entscheidet die Endung. | к дру'гу = zu einem Freund ; по у'лице = die Straße entlang ; о бра'те = über den Bruder ; спаси'бо за по'мощь = danke für die Hilfe
+
+@lesson t5 | Länder | Wo kommst du her? Die wichtigsten Länder – meist leicht zu erkennen.
+w Росси'я | Russland
+w Герма'ния | Deutschland
+w Австри'я | Österreich
+w Швейца'рия | Schweiz
+w Украи'на | Ukraine
+w Евро'па | Europa
+w Аме'рика | Amerika
+w Ки'тай | China
+w из | aus, von
+g Woher? – из + Genitiv | Nach из („aus“) ändert sich die Endung: -я wird zu -и. Росси́я → из Росси́и, Герма́ния → из Герма́нии. Dasselbe Prinzip nennt man Genitiv, du triffst ihn noch oft. | из Росси'и = aus Russland ; из Герма'нии = aus Deutschland ; Я из Австри'и. = Ich komme aus Österreich.
+
+@lesson t6 | Städte | Große Städte, bekannte Namen. Und ein Wort für „Land“.
+w Берли'н | Berlin
+w Ве'на | Wien
+w Мю'нхен | München
+w Цю'рих | Zürich
+w Га'мбург | Hamburg
+w Пари'ж | Paris
+w Ло'ндон | London
+w в | in | ~w
+w страна' | Land
+g Wo? – в + Präpositiv | Auf die Frage „Wo?“ sagst du в („in“) und hängst -е an das Wort: Берли́н → в Берли́не, Москва́ → в Москве́. Wörter auf -я, -ия bekommen -и: в Герма́нии, в Росси́и. Dieser Fall heißt Präpositiv. | в Берли'не = in Berlin ; в Москве' = in Moskau ; в Герма'нии = in Deutschland ; в Росси'и = in Russland
+
+@lesson t7 | Sprachen | Wer wo wohnt, spricht meist die Sprache dazu.
+w не'мец | Deutscher
+w не'мка | Deutsche
+w ру'сский | russisch; Russe
+w англи'йский | englisch
+w неме'цкий | deutsch
+w язы'к | Sprache; Zunge
+w по-ру'сски | auf Russisch
+w по-неме'цки | auf Deutsch
+w по-англи'йски | auf Englisch
+g Männlich, weiblich: -ский und -ская | Bei Menschen gibt es oft eine männliche und eine weibliche Form: не́мец – не́мка, ру́сский – ру́сская. Sprachen sind männlich: ру́сский язы́к, неме́цкий язы́к. „Auf Russisch“ heißt по-ру́сски – das Wort bleibt immer so. | ру'сский язы'к = die russische Sprache ; Я говорю' по-ру'сски. = Ich spreche Russisch. ; Он не'мец, она' не'мка. = Er ist Deutscher, sie ist Deutsche.
+
+@lesson t8 | Kleine Wörter | Kleine Wörter, große Wirkung. Ohne sie bleibt jeder Satz ein Telegramm.
+w и | und
+w а | und, aber (leichter Gegensatz)
+w но | aber
+w и'ли | oder
+w что | dass; was
+w не | nicht
+w ещё | noch, außerdem
+w уже' | schon, bereits
+w они' | sie (mehrere)
+g и, а, но | и verbindet („und“). но ist ein echtes „aber“. а ist dazwischen: ein leichter Gegensatz oder ein Themenwechsel, etwa bei Gegenfragen: Я Пётр. А ты? („Ich bin Pjotr. Und du?“) | Я Пётр, а ты? = Ich bin Pjotr, und du? ; Я понима'ю, но говорю' ма'ло. = Ich verstehe, aber ich spreche wenig. ; Чай и'ли ко'фе? = Tee oder Kaffee?
+
+@lesson t9 | Wie? Viel? Wenig? | Ein paar Wörter, die jeden Satz lebendiger machen.
+w хорошо' | gut
+w пло'хо | schlecht
+w мно'го | viel
+w ма'ло | wenig
+w бы'стро | schnell
+w ме'дленно | langsam
+w то'лько | nur
+w то'же | auch
+w здесь | hier
+
+@lesson t10 | Verben I | Endlich Verben! Der Bär sagt: ohne Verben bist du nur ein Museum für Hauptwörter.
+w чита'ть | lesen
+w де'лать | machen, tun
+w знать | wissen, kennen
+w понима'ть | verstehen
+w рабо'тать | arbeiten
+w ду'мать | denken
+w игра'ть | spielen
+w отдыха'ть | sich erholen, Pause machen
+w гуля'ть | spazieren gehen
+g Verben im Präsens (Typ чита́ть) | Russische Verben enden im Infinitiv meist auf -ть. Streich -ть weg und hänge Endungen an: я чита́ю, ты чита́ешь, он/она́ чита́ет, мы чита́ем, вы чита́ете, они́ чита́ют. Das Prinzip gilt für alle Verben auf -ать/-ять wie де́лать oder рабо́тать. | я чита'ю, ты чита'ешь, он чита'ет = ich lese, du liest, er liest ; мы чита'ем, вы чита'ете, они' чита'ют = wir lesen, ihr lest, sie lesen ; Я рабо'таю. = Ich arbeite.
+
+@lesson t11 | Verben II | Noch neun Verben. Manche sind eigensinnig – wie jeder gute Russe.
+w говори'ть | sprechen, sagen
+w смотре'ть | schauen, ansehen
+w слу'шать | hören, zuhören
+w жить | leben, wohnen
+w люби'ть | lieben, mögen
+w хоте'ть | wollen
+w ви'деть | sehen
+w учи'ть | lernen, beibringen
+w звони'ть | anrufen
+g Die zweite Verbgruppe (говори́ть) | Verben auf -ить/-еть haben andere Endungen: я говорю́, ты говори́шь, он говори́т, мы говори́м, вы говори́те, они́ говоря́т. Bei жить und хоте́ть sind einzelne Formen unregelmäßig: я живу́, ты живёшь; я хочу́, ты хо́чешь. | я говорю', ты говори'шь, он говори'т = ich spreche, du sprichst, er spricht ; я живу', ты живёшь = ich wohne, du wohnst ; Я хочу' = Ich will
+
+@lesson t12 | Was machst du? | Zeig, was du mit den neuen Verben anfangen kannst.
+p Что ты де'лаешь? | Was machst du?
+p Я чита'ю. | Ich lese.
+p Он рабо'тает. | Er arbeitet.
+p Мы смо'трим фильм. | Wir sehen einen Film.
+p Ты говори'шь по-ру'сски? | Sprichst du Russisch?
+p Да, но то'лько ма'ло. | Ja, aber nur wenig.
+p Я понима'ю хорошо', а говорю' пло'хо. | Ich verstehe gut, aber ich spreche schlecht.
+p Они' живу'т здесь. | Sie wohnen hier.
+
+@lesson t13 | Beschreiben | Die ersten Adjektive. Sie passen sich im Geschlecht dem Hauptwort an.
+w большо'й | groß
+w ма'ленький | klein
+w но'вый | neu
+w ста'рый | alt
+w хоро'ший | gut
+w плохо'й | schlecht
+w молодо'й | jung
+w краси'вый | schön
+w до'брый | gut, freundlich
+g Adjektive: m, w, s | Das Adjektiv richtet sich nach dem Hauptwort. Männlich: но́вый дом. Weiblich: но́вая маши́на (-ая). Sächlich: но́вое окно́ (-ое). Bei betonter Endung heißt es -ой: большо́й дом, молода́я же́нщина. Die Mehrzahl endet auf -ые: но́вые лю́ди. | но'вый дом = ein neues Haus ; но'вая кни'га = ein neues Buch ; но'вое ме'сто = ein neuer Platz ; но'вые лю'ди = neue Leute
+
+@lesson t14 | Mein, dein, euer | Wem gehört was? Auch das sagt dir der Bär: alles ihm!
+w мой | mein
+w твой | dein
+w наш | unser
+w ваш | euer, Ihr
+w его' | sein; ihn
+w её | ihr (einer Frau); sie
+w их | ihr (mehrerer); sie
+w э'тот | dieser
+w како'й | welcher; was für ein
+g Besitz: мой, твой, наш … | Wie die Adjektive ändern sich auch diese Wörter nach dem Geschlecht: мой брат, моя́ сестра́, моё ме́сто, мои́ роди́тели. Genauso твой/твоя́/твоё, наш/на́ша/на́ше, ваш/ва́ша/ва́ше. Unverändert bleiben его́, её und их. | мой брат, моя' сестра', моё ме'сто = mein Bruder, meine Schwester, mein Platz ; наш дом, на'ша семья' = unser Haus, unsere Familie ; его' сестра' = seine Schwester
+
+@lesson t15 | Haben | Auf Russisch „hat“ man nichts – bei einem ist etwas da. Das ist raffiniert.
+w у | bei
+w есть | es gibt, ist da
+w нас | uns, unser
+w них | sie, ihrer
+w неё | sie, ihrer
+w него' | ihn, seiner
+w соба'ка | Hund
+w ко'шка | Katze
+w кни'га | Buch
+g „Haben“: у меня́ есть … | Für „haben“ sagt man у („bei“) und die Person: У меня́ есть брат, wörtlich „Bei mir ist ein Bruder“. Die Formen: у меня́, у тебя́, у него́, у неё, у нас, у вас, у них. Für „nicht haben“ nimmt man нет mit einer Endung: У меня́ нет соба́ки. | У меня' есть брат. = Ich habe einen Bruder. ; У нас есть кни'га. = Wir haben ein Buch. ; У меня' нет соба'ки. = Ich habe keinen Hund.
+
+@lesson t16 | Haben und nicht haben | Was ist bei wem? Eine Runde Besitzverhältnisse.
+p У меня' есть брат. | Ich habe einen Bruder.
+p У тебя' есть сестра'? | Hast du eine Schwester?
+p Да, у меня' есть сестра'. | Ja, ich habe eine Schwester.
+p У нас есть соба'ка. | Wir haben einen Hund.
+p У неё есть ко'шка. | Sie hat eine Katze.
+p У него' есть де'ти? | Hat er Kinder?
+p Нет, у него' нет соба'ки. | Nein, er hat keinen Hund.
+p У них есть кни'ги. | Sie haben Bücher.
+
+@lesson t17 | Berufe | Was machst du beruflich? Hier die gängigsten Berufe.
+w врач | Arzt, Ärztin
+w учи'тель | Lehrer
+w студе'нт | Student
+w студе'нтка | Studentin
+w инжене'р | Ingenieur
+w води'тель | Fahrer
+w продаве'ц | Verkäufer
+w по'вар | Koch
+w журнали'ст | Journalist
+
+@lesson t18 | Arbeit und Studium | Büro, Schule, Uni: wo sich die Reisenden die Zeit vertreiben.
+w рабо'та | Arbeit
+w шко'ла | Schule
+w университе'т | Universität
+w о'фис | Büro
+w фи'рма | Firma
+w курс | Kurs
+w ле'кция | Vorlesung
+w экза'мен | Prüfung
+w колле'га | Kollege, Kollegin
+
+@lesson t19 | Wie geht's? | Eine Frage, die man ständig hört. Und die man ehrlich beantworten darf.
+w дела' | Angelegenheiten; Lage
+w норма'льно | normal, in Ordnung
+w отли'чно | ausgezeichnet
+w ужа'сно | schrecklich
+w рад | froh, gern
+w уста'л | müde
+w здоро'в | gesund
+w ве'село | lustig
+w гру'стно | traurig
+g Wie geht's? – Как дела́? | Die gängige Frage heißt Как дела́? („Wie sind die Dinge?“). Du antwortest mit einem Wort wie хорошо́, норма́льно oder отли́чно. Ein Mann sagt я уста́л, eine Frau я уста́ла – das Verb in der Vergangenheit passt sich dem Geschlecht an. | Как дела'? = Wie geht's? ; Спаси'бо, хорошо'. = Danke, gut. ; Я уста'л. = Ich bin müde. (Mann) ; Я уста'ла. = Ich bin müde. (Frau)
+
+@lesson t20 | Small Talk | Ein Gespräch im Speisewagen. Gespräche wie dieses führst du bald selbst.
+d speisewagen
+A Здра'вствуйте! Как дела'? | Guten Tag! Wie geht's?
+B Спаси'бо, норма'льно. А у вас? | Danke, normal. Und bei Ihnen?
+A Отли'чно! Вы рабо'таете здесь? | Ausgezeichnet! Arbeiten Sie hier?
+B Да, я по'вар. А вы кто? | Ja, ich bin Koch. Und wer sind Sie?
+A Я студе'нт. Я учу' ру'сский язы'к. | Ich bin Student. Ich lerne Russisch.
+B Вы хорошо' говори'те по-ру'сски! | Sie sprechen gut Russisch!
+A Спаси'бо, но я то'лько учу'сь. | Danke, aber ich lerne erst.
+
+@lesson t21 | Über mich | Ein kleiner Text über dich – schreib später gern deinen eigenen.
+p Меня' зову'т Пётр. | Ich heiße Pjotr.
+p Я не'мец и живу' в Берли'не. | Ich bin Deutscher und wohne in Berlin.
+p Я студе'нт и ма'ло рабо'таю. | Ich bin Student und arbeite wenig.
+p У меня' есть брат и сестра'. | Ich habe einen Bruder und eine Schwester.
+p Мои' роди'тели живу'т в Мю'нхене. | Meine Eltern wohnen in München.
+p Я люблю' чита'ть и гуля'ть. | Ich lese und gehe gern spazieren.
+p Я учу' ру'сский язы'к. | Ich lerne Russisch.
+p Я хочу' говори'ть по-ру'сски хорошо'. | Ich will gut Russisch sprechen.

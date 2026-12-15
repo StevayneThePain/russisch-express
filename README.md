@@ -2,7 +2,7 @@
 
 Lern-App für Deutschsprachige: Russisch **lesen, schreiben und hören verstehen** – als Spiel auf einer Reise mit der Transsibirischen Eisenbahn von Moskau nach Wladiwostok. Installierbare Web-App (PWA), nach dem ersten Laden komplett offline, ohne Konto und ohne Server.
 
-**Stand: Etappe 1–4** – Moskau bis Jekaterinburg (5 Stationen, 31 Lektionen, alle 33 Buchstaben, 162 Wörter, 43 Sätze/Mini-Dialoge). Lesen, Schreiben (Wörter bauen, Tippen mit eingebauter Tastatur, Diktat) und Hören, Wiederholung nach FSRS, kleine Grammatik-Häppchen, Spickzettel. Spiel-Schicht: XP/Level/Ränge, Combo, Streak mit Freeze, Revanche, Tages- und Wochenaufgaben, Rubel, Laden (Kleidung, Farben, Wagen), Truhen (nur als Belohnung), Bosse je Station mit Postkarten-Album, Erfolge. Omsk bis Wladiwostok sind als gesperrte Stationen angedeutet und folgen später.
+**Stand: ganze Reise** – alle 14 Stationen von Moskau bis Wladiwostok (235 Lektionen, alle 33 Buchstaben, rund 1.380 Wörter, rund 560 Sätze und Mini-Dialoge, über 70 Grammatik-Karten). Lesen, Schreiben (Wörter bauen, Tippen mit eingebauter Tastatur, Diktat) und Hören, Wiederholung nach FSRS, Spickzettel. Spiel-Schicht: XP/Level/Ränge, Combo, Streak mit Freeze, Revanche, Tages- und Wochenaufgaben, Rubel, Laden (Kleidung, Farben, Wagen), Truhen (nur als Belohnung), Bosse je Station mit Postkarten-Album, Erfolge. Das Ziel ist solides A2 bis frühes B1 beim Lesen und Hörverstehen; Sprechen wird nicht trainiert.
 
 ## Entwickeln
 
@@ -15,6 +15,7 @@ npm run build      # Produktions-Build nach dist/
 
 Weitere Skripte:
 
+- `node scripts/build-content.mjs [--report]` – erzeugt Wörter, Sätze, Lektionen und Postkarten ab Station 6 aus den Textdateien in `content-src/` (siehe unten). `--report` listet Wortformen in Sätzen, die noch kein eigenes Wort sind.
 - `node scripts/make-icons.mjs` – erzeugt die PNG-Icons aus `public/favicon.svg`.
 - `node scripts/offline-check.mjs <url>` – prüft im installierten Edge: Service Worker, Flugmodus, Runde spielen, Fortschritt bleibt.
 - `node scripts/shots.mjs <url> <ordner>` – Screenshots in iPhone-Größe, hell und dunkel.
@@ -33,7 +34,23 @@ Alle Lerninhalte liegen als JSON in `src/content/`:
 | `shop.json` | Laden: Kleidung, Farben, Wagen mit Preisen |
 | `bear-lines.json` | Sprüche des Bären |
 
-`npm test` prüft u. a., dass jedes Wort nur Buchstaben enthält, die bis zu seiner Lektion eingeführt sind, und dass mehrsilbige Wörter ein Betonungszeichen haben. Außerdem: rein kyrillische Schreibweise (keine lateinischen Doppelgänger wie ó), Hörübungen mit gültigen Verwechslungen, Bosse und Postkarten für jede freigeschaltete Station. Unsichere Einträge bekommen `"geprueft": false` (in der App mit ⚠️). **Alle neuen Wörter und Sätze wurden von der KI erstellt – bitte stichprobenartig in einem Wörterbuch gegenprüfen.**
+### Inhalte schreiben (`content-src/`)
+
+Stationen ab Tjumen entstehen aus einfachen Textdateien `content-src/NN-station.txt`. `node scripts/build-content.mjs` prüft sie und schreibt sie in die JSON-Dateien. Einträge mit `"gen": 1` werden dabei jedes Mal neu erzeugt, von Hand gepflegte Einträge (Moskau bis Jekaterinburg) bleiben unangetastet.
+
+| Zeile | Bedeutung |
+| --- | --- |
+| `@station id \| Name \| ru' \| Thema` | Station anlegen oder füllen; neue Stationen brauchen `@after <id>` |
+| `@intro …`, `@boss Name \| Emoji \| Intro \| Sieg`, `@card Titel \| Szene \| #Farbe1 \| #Farbe2 \| ru' \| Fakt` | Einleitung, Boss, Postkarte |
+| `@lesson id \| Titel \| Satz vom Bären` | neue Lektion (höchstens 10 Einheiten) |
+| `w ru' \| de [\| S] [\| ~Lautschrift]` | Wort (`S` = kommt auf Schildern vor) |
+| `p ru' \| de [\| ~Lautschrift]` | Satz |
+| `d name` … `A ru' \| de` / `B ru' \| de` … `d -` | Dialog mit Sprechern A und B |
+| `g Titel \| Text \| ru' = de ; ru' = de` | Grammatik-Karte mit Beispielen (rein kyrillisch) |
+
+Betonung schreibst du als Apostroph hinter den betonten Vokal (`ма'ма`), das Skript macht daraus das Betonungszeichen. Die deutsche Lautschrift (`say`) erzeugt `scripts/say.ts` automatisch (Regeln: Vokalreduktion, Auslautverhärtung, -ого → -wo, weiche Konsonanten …); mit `~…` lässt sie sich im Einzelfall überschreiben. Fehler wie fehlende Betonung, einsilbige Wörter mit Zeichen, doppelte Wörter oder zu lange Lektionen stoppen den Lauf mit Zeile und Datei.
+
+`npm test` prüft u. a., dass jedes Wort nur Buchstaben enthält, die bis zu seiner Lektion eingeführt sind, und dass mehrsilbige Wörter ein Betonungszeichen haben. Außerdem: rein kyrillische Schreibweise (keine lateinischen Doppelgänger wie ó), Hörübungen mit gültigen Verwechslungen, Bosse und Postkarten für jede freigeschaltete Station. Unsichere Einträge bekommen `"geprueft": false` (in der App mit ⚠️). **Alle neuen Wörter und Sätze (Station 6 bis 14 und alles Spätere) wurden von der KI erstellt und nicht von einem Menschen geprüft – bitte stichprobenartig in einem Wörterbuch gegenprüfen und Fehler melden.**
 
 ## Schreiben
 

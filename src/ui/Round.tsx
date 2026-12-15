@@ -210,7 +210,7 @@ function Intro(props: {
                 <li key={w.id}>
                   <div>
                     <div className="ru">{w.ru}</div>
-                    <div className="muted small">[{w.say}] · {w.de}{w.geprueft ? '' : ' ⚠️'}</div>
+                    <div className="muted small">[{w.say}] · {w.de}</div>
                   </div>
                   {props.voiceOk && (
                     <div className="row-gap">
@@ -228,6 +228,9 @@ function Intro(props: {
             <h3 className="section-h">{plan.newPhrases.some((p) => p.dialog) ? 'Neue Sätze und Gespräche' : 'Neue Sätze'}</h3>
             <PhraseList phrases={plan.newPhrases} voiceOk={props.voiceOk} slowRate={app.settings.slowRate} />
           </section>
+        )}
+        {(plan.newWords.some((w) => !w.geprueft) || plan.newPhrases.some((p) => !p.geprueft)) && (
+          <p className="muted small">⚠️ Diese Inhalte sind KI-erstellt und noch nicht von einem Menschen geprüft. Bei Zweifeln im Wörterbuch nachsehen.</p>
         )}
         {props.muted && <p className="note">🔇 Stumm-Modus: Hörübungen werden übersprungen.</p>}
         {!props.muted && props.voiceStatus === 'missing' && (

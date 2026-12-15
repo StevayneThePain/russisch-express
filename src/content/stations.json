@@ -1,245 +1,5796 @@
 {
-  "stations": [
+ "stations": [
+  {
+   "id": "moskau",
+   "name": "Moskau",
+   "ru": "Москва́",
+   "theme": "Am Bahnhof",
+   "available": true,
+   "intro": "Willkommen am Jaroslawler Bahnhof! Dein Zug nach Wladiwostok fährt gleich. Aber erst: Wer die Schilder nicht lesen kann, steigt in den falschen Zug. Also los, Tourist!",
+   "lessons": [
     {
-      "id": "moskau",
-      "name": "Moskau",
-      "ru": "Москва́",
-      "theme": "Am Bahnhof",
-      "available": true,
-      "intro": "Willkommen am Jaroslawler Bahnhof! Dein Zug nach Wladiwostok fährt gleich. Aber erst: Wer die Schilder nicht lesen kann, steigt in den falschen Zug. Also los, Tourist!",
-      "lessons": [
-        { "id": "m1", "title": "Mama & Mohn", "letters": ["а", "м", "к"], "words": ["мама", "мак", "как"], "bear": "Drei Buchstaben, die du schon kennst. Das ist geschenkt!" },
-        { "id": "m2", "title": "Der Kater", "letters": ["о", "т"], "words": ["кот", "там", "так", "том", "кто"], "bear": "Zwei weitere Bekannte. Gleich liest du deine ersten Wörter." },
-        { "id": "m3", "title": "Lesetraining", "letters": [], "words": ["тот", "акт", "такт", "атом", "кома"], "bear": "Klingt vertraut, oder? Viele Wörter sind international." },
-        { "id": "m4", "title": "Falsche Freunde I", "letters": ["в", "н", "р"], "words": ["вот", "он", "она", "рот", "мотор", "нота"], "bear": "Vorsicht! Diese Buchstaben sehen aus wie Bekannte, sind aber Betrüger." },
-        { "id": "m5", "title": "Falsche Freunde II", "letters": ["с", "у", "х"], "words": ["сок", "мост", "тут", "касса", "рука", "утка", "хор", "москва"], "bear": "Noch drei Betrüger. Danach kannst du „Москва“ lesen!" },
-        { "id": "m6", "title": "Das tückische Е", "letters": ["е"], "words": ["нет", "метро", "море", "тема", "номер", "театр"], "bear": "Das letzte Gruppen-Mitglied. Danach liest du Schilder wie ein Profi." },
-        { "id": "m7", "title": "Schilder am Bahnhof", "letters": [], "words": ["ресторан", "сестра", "урок", "сумка"], "bear": "Letzte Prüfung vor der Abfahrt: echte Schilder!" },
-        {
-          "id": "m8",
-          "title": "Erste Sätze",
-          "letters": [],
-          "words": [],
-          "phrases": ["wot-mama", "tam-kot", "on-tut", "ona-tam", "kto-tam", "wot-kassa", "tut-metro", "net-tam-teatr"],
-          "bear": "Wörter kannst du. Jetzt bauen wir Sätze – und das geht in Russisch erstaunlich schnell.",
-          "grammar": {
-            "title": "Kein „ist“, kein „der/die/das“",
-            "text": "Im Russischen gibt es keine Artikel (der, die, das, ein). Und im Präsens lässt man „ist/sind“ einfach weg. Zwei Wörter reichen für einen ganzen Satz.",
-            "examples": [
-              { "ru": "Он тут.", "de": "Er (ist) hier." },
-              { "ru": "Там кот.", "de": "Dort (ist ein) Kater." }
-            ]
-          }
-        }
-      ],
-      "boss": {
-        "name": "Schaffner Iwan",
-        "emoji": "🎩",
-        "intro": "Schaffner Iwan versperrt die Zugtür: „Ohne Lesen keine Fahrt, Genosse!“ Drei Fehler, und er schickt dich zurück an den Bahnsteig.",
-        "win": "Iwan tippt an die Mütze und knipst deine Fahrkarte. „Gute Reise, Tourist!“"
-      }
+     "id": "m1",
+     "title": "Mama & Mohn",
+     "letters": [
+      "а",
+      "м",
+      "к"
+     ],
+     "words": [
+      "мама",
+      "мак",
+      "как"
+     ],
+     "bear": "Drei Buchstaben, die du schon kennst. Das ist geschenkt!"
     },
     {
-      "id": "nischni",
-      "name": "Nischni Nowgorod",
-      "ru": "Нижний Новгород",
-      "theme": "Im Café",
-      "available": true,
-      "intro": "Nischni Nowgorod: Hier fließen Oka und Wolga zusammen. Der Zug hat Aufenthalt – genug Zeit für ein Café. Du lernst acht neue Buchstaben und liest Speisekarten.",
-      "lessons": [
-        {
-          "id": "n1",
-          "title": "Б und Г",
-          "letters": ["б", "г"],
-          "words": ["бар", "банк", "банан", "гора", "вагон", "грамм"],
-          "bear": "Zwei neue Formen, aber vertraute Laute. B und G kennst du ja aus dem Deutschen.",
-          "grammar": {
-            "title": "Betonung entscheidet",
-            "text": "Im Russischen zählt die betonte Silbe: Unbetontes О klingt wie ein kurzes A, unbetontes Е wie ein kurzes I. Darum lernst du jedes Wort mit Betonungszeichen (´). Es steht über dem betonten Vokal, und die Lautschrift hilft dir dabei.",
-            "examples": [
-              { "ru": "гора́", "de": "Berg – gesprochen „ga-rá“" },
-              { "ru": "ваго́н", "de": "Waggon – gesprochen „wa-gón“" }
-            ]
-          }
-        },
-        { "id": "n2", "title": "Д und П", "letters": ["д", "п"], "words": ["дом", "да", "два", "друг", "город", "парк", "паспорт", "порт"], "bear": "Das Д sieht aus wie ein Häuschen – und „дом“ heißt Haus. Merk dir das!" },
-        { "id": "n3", "title": "Л und Ф", "letters": ["л", "ф"], "words": ["лампа", "фото", "флаг", "план", "клуб", "стол", "слон", "футбол"], "bear": "Zwei weitere Laute, die du kennst. Viele dieser Wörter sind Gäste aus dem Deutschen." },
-        { "id": "n4", "title": "З und И", "letters": ["з", "и"], "words": ["поезд", "билет", "виза", "такси", "лифт", "зима", "вода", "вино"], "bear": "Achtung beim З: Es summt wie ein deutsches S in „Sonne“, nicht wie „ts“." },
-        {
-          "id": "n5",
-          "title": "Das Café",
-          "letters": [],
-          "words": ["кафе", "кофе", "торт", "суп", "салат", "молоко", "пиво", "сахар"],
-          "bear": "Jetzt wird bestellt! Mit diesen Wörtern kommst du durch jede Speisekarte.",
-          "grammar": {
-            "title": "Männlich, weiblich, sächlich",
-            "text": "Das Geschlecht erkennst du meist an der Endung: Konsonant = männlich, -а/-я = weiblich, -о/-е = sächlich. Achtung: Es gibt Ausnahmen, z. B. ist „кофе“ (Kaffee) männlich.",
-            "examples": [
-              { "ru": "суп", "de": "männlich (Konsonant am Ende)" },
-              { "ru": "вода́", "de": "weiblich (-а)" },
-              { "ru": "молоко́", "de": "sächlich (-о)" }
-            ]
-          }
-        },
-        {
-          "id": "n6",
-          "title": "Wo ist …?",
-          "letters": [],
-          "words": [],
-          "phrases": ["gde-bar", "gde-bank", "gde-tualet", "gde-metro", "wot-kafe", "wot-bilet", "da-wot-poezd", "net-tam-park"],
-          "bear": "Fragen können ist Gold wert. „Где“ ist dein neues Lieblingswort.",
-          "grammar": {
-            "title": "Fragewörter",
-            "text": "„Где?“ heißt „wo?“, „кто?“ heißt „wer?“, „что?“ heißt „was?“. Auch hier fällt „ist“ weg: „Где банк?“ heißt wörtlich „Wo Bank?“.",
-            "examples": [
-              { "ru": "Где банк?", "de": "Wo ist die Bank?" },
-              { "ru": "Кто там?", "de": "Wer ist da?" }
-            ]
-          }
-        }
-      ],
-      "boss": {
-        "name": "Kellner Boris",
-        "emoji": "🍽️",
-        "intro": "Kellner Boris reicht dir die Speisekarte und verschränkt die Arme: „Bestellen darf nur, wer sie auch lesen kann!“ Drei Fehler, und er serviert dir nur Wasser.",
-        "win": "Boris verbeugt sich: „Die Rechnung geht aufs Haus. Und ein Honigkuchen für den Bären!“"
-      }
+     "id": "m2",
+     "title": "Der Kater",
+     "letters": [
+      "о",
+      "т"
+     ],
+     "words": [
+      "кот",
+      "там",
+      "так",
+      "том",
+      "кто"
+     ],
+     "bear": "Zwei weitere Bekannte. Gleich liest du deine ersten Wörter."
     },
     {
-      "id": "kasan",
-      "name": "Kasan",
-      "ru": "Казань",
-      "theme": "Hotel & Höflichkeit",
-      "available": true,
-      "intro": "Kasan, die Hauptstadt von Tatarstan. Heute Nacht bleibst du im Hotel. Du lernst die schwierigen Zischlaute und die wichtigsten Höflichkeitswörter.",
-      "lessons": [
-        { "id": "k1", "title": "Ш und Ж", "letters": ["ш", "ж"], "words": ["шарф", "шапка", "душ", "шкаф", "жена", "журнал", "багаж", "гараж"], "bear": "Zischlaute! Ш ist hart und dick, Ж summt wie das G in „Garage“." },
-        { "id": "k2", "title": "Ч und Щ", "letters": ["ч", "щ"], "words": ["час", "чек", "чемодан", "борщ", "щи", "плащ", "шоколад", "почта"], "bear": "Ч wie „Tschüss“, Щ wie ein langes weiches „sch“. Das Щ hat ein Schwänzchen – merk dir das." },
-        { "id": "k3", "title": "Kurzes Й", "letters": ["й"], "words": ["чай", "май", "музей", "трамвай", "чайка", "стой"], "bear": "Das Й ist ein И mit Häkchen und klingt wie das „i“ in „Mai“." },
-        { "id": "k4", "title": "Höflichkeiten", "letters": [], "words": [], "phrases": ["privet", "poka", "zdravstvuyte", "spasibo", "pozhaluysta", "izvinite"], "bear": "Mit diesen sechs Wörtern öffnest du in Russland jede Tür." },
-        {
-          "id": "k5",
-          "title": "Im Hotel",
-          "letters": [],
-          "words": [],
-          "phrases": ["odin-chay", "odin-kofe", "gde-moy-nomer", "wot-moy-chemodan", "gde-dush", "mne-nuzhen-nomer"],
-          "bear": "Koffer abstellen, Zimmer finden, Tee bestellen – das Hotel gehört dir.",
-          "grammar": {
-            "title": "Höflich bitten",
-            "text": "Mit „пожалуйста“ (bitte) wird jede Bitte höflich. Das Wort „один“ (ein/eins) ändert sich mit dem Geschlecht: один чай (männlich), одна вода (weiblich), одно яблоко (sächlich).",
-            "examples": [
-              { "ru": "Оди́н чай, пожа́луйста.", "de": "Einen Tee, bitte." },
-              { "ru": "Мне ну́жен но́мер.", "de": "Ich brauche ein Zimmer." }
-            ]
-          }
-        }
-      ],
-      "boss": {
-        "name": "Rezeptionistin Galina",
-        "emoji": "🗝️",
-        "intro": "Galina hält deinen Zimmerschlüssel hoch: „Erst den Anmeldezettel lesen, dann schlafen.“ Drei Fehler, und du schläfst im Flur.",
-        "win": "Galina schiebt dir den Schlüssel hin und flüstert: „Zimmer 7. Und der Bär bekommt eine Extra-Decke.“"
-      }
+     "id": "m3",
+     "title": "Lesetraining",
+     "letters": [],
+     "words": [
+      "тот",
+      "акт",
+      "такт",
+      "атом",
+      "кома"
+     ],
+     "bear": "Klingt vertraut, oder? Viele Wörter sind international."
     },
     {
-      "id": "perm",
-      "name": "Perm",
-      "ru": "Пермь",
-      "theme": "Auf dem Markt",
-      "available": true,
-      "intro": "Perm liegt an der Kama, einem Nebenfluss der Wolga. Auf dem Markt duftet es nach Brot und Honig – dem Bären läuft das Wasser im Mund zusammen. Hier lernst du die letzten Buchstaben mit eigenem Laut.",
-      "lessons": [
-        { "id": "p1", "title": "Ц und Ы", "letters": ["ц", "ы"], "words": ["цена", "центр", "цирк", "цветок", "сыр", "рыба", "рынок", "фрукты"], "bear": "Ц klingt wie das deutsche Z. Das Ы ist ein dunkles i – am besten, du hörst es dir mehrmals an." },
-        { "id": "p2", "title": "Э und Ю", "letters": ["э", "ю"], "words": ["это", "эхо", "экран", "юг", "меню", "ключ", "юбка", "блюдо"], "bear": "Э ist das gespiegelte E – und „это“ heißt „das ist“. Ein Wort, das du ständig brauchst!" },
-        { "id": "p3", "title": "Я und Ё", "letters": ["я", "ё"], "words": ["я", "моя", "яблоко", "ягода", "мёд", "ёлка", "тётя", "всё"], "bear": "Я heißt „ich“, und Ё ist das Jo. „Мёд“ – Honig! Das Wort lernst du bestimmt als Erstes." },
-        {
-          "id": "p4",
-          "title": "Ich, du, wir",
-          "letters": [],
-          "words": ["ты", "мы", "вы"],
-          "bear": "Mit „ты“ und „вы“ unterscheidest du Freunde von Fremden. Wie praktisch.",
-          "grammar": {
-            "title": "Wer? – Die Pronomen",
-            "text": "я = ich, ты = du, он = er, она = sie, мы = wir, вы = ihr / Sie (höflich), они = sie (Mehrzahl). Zu Freunden sagt man „ты“, zu Fremden und aus Höflichkeit „вы“.",
-            "examples": [
-              { "ru": "Я тут.", "de": "Ich bin hier." },
-              { "ru": "Вы там.", "de": "Sie sind dort." }
-            ]
-          }
-        },
-        { "id": "p5", "title": "Marktstand", "letters": [], "words": ["пирог", "мясо", "масло", "яйцо", "хлеб", "помидор", "картошка", "огурец"], "bear": "Brot, Butter, Eier, Gurken. Der Bär hat schon einen Einkaufswagen." },
-        {
-          "id": "p6",
-          "title": "Auf dem Markt",
-          "letters": [],
-          "words": [],
-          "phrases": ["eto-rynok", "eto-myod", "eto-ne-syr", "ya-lyublyu-myod", "vot-menyu", "gde-rynok", "eto-moya-sumka", "my-lyubim-hleb"],
-          "bear": "Jetzt bildest du richtige Sätze, mit „это“, „не“ und sogar einem Verb: „люблю“ (ich liebe).",
-          "grammar": {
-            "title": "Verneinen: не und нет",
-            "text": "„не“ steht direkt vor dem Wort, das verneint wird: Это не сыр. „нет“ bedeutet „nein“ (und „es gibt nicht“).",
-            "examples": [
-              { "ru": "Э́то не сыр.", "de": "Das ist kein Käse." },
-              { "ru": "Нет, э́то ма́сло.", "de": "Nein, das ist Butter." }
-            ]
-          }
-        }
-      ],
-      "boss": {
-        "name": "Babuschka Nina",
-        "emoji": "👵",
-        "intro": "Babuschka Nina verkauft den besten Honig in Perm – aber nur an Leute, die das Preisschild lesen können. Drei Fehler, und sie behält den Honig!",
-        "win": "Nina drückt dem Bären ein Honigglas in die Pfoten: „Für den Weg. Und für dich ein Piroschok!“"
-      }
+     "id": "m4",
+     "title": "Falsche Freunde I",
+     "letters": [
+      "в",
+      "н",
+      "р"
+     ],
+     "words": [
+      "вот",
+      "он",
+      "она",
+      "рот",
+      "мотор",
+      "нота"
+     ],
+     "bear": "Vorsicht! Diese Buchstaben sehen aus wie Bekannte, sind aber Betrüger."
     },
     {
-      "id": "jekat",
-      "name": "Jekaterinburg",
-      "ru": "Екатеринбург",
-      "theme": "Bahn & Zahlen",
-      "available": true,
-      "intro": "Jekaterinburg: In der Nähe steht ein Obelisk an der Grenze zwischen Europa und Asien. Dein Zug fährt gleich weiter. Zeit für die letzten beiden Zeichen, die Zahlen und alles rund um den Bahnhof.",
-      "lessons": [
-        {
-          "id": "e1",
-          "title": "Das Zeichen Ь",
-          "letters": ["ь"],
-          "words": ["мать", "дочь", "день", "соль", "рубль", "фильм", "письмо", "семья"],
-          "bear": "Das Ь hat keinen Laut. Es macht nur den Buchstaben davor weich. Ein stiller Helfer.",
-          "grammar": {
-            "title": "Ь und das Geschlecht",
-            "text": "Bei Wörtern auf -ь musst du das Geschlecht einzeln lernen. Weiblich sind z. B. мать, дочь und соль. Männlich sind z. B. день und рубль.",
-            "examples": [
-              { "ru": "мать, дочь, соль", "de": "weiblich" },
-              { "ru": "день, рубль", "de": "männlich" }
-            ]
-          }
-        },
-        { "id": "e2", "title": "Das Zeichen Ъ", "letters": ["ъ"], "words": ["подъезд", "въезд", "объект", "объявление"], "bear": "Das Ъ ist superselten – aber auf Bahnhöfen liest du es ständig, zum Beispiel in „объявление“." },
-        { "id": "e3", "title": "Zahlen 1–5", "letters": [], "words": ["один", "три", "четыре", "пять", "шесть"], "bear": "Zahlen sind Gold wert: für Fahrkarten, Preise und Gleise." },
-        { "id": "e4", "title": "Zahlen 6–10", "letters": [], "words": ["семь", "восемь", "девять", "десять", "ноль"], "bear": "Noch fünf Zahlen, dann kannst du bis zehn zählen – und bezahlen!" },
-        { "id": "e5", "title": "Am Bahnhof", "letters": [], "words": ["вокзал", "платформа", "место", "путь", "время", "расписание", "отправление", "прибытие"], "bear": "Fahrplan, Abfahrt, Ankunft: Die wichtigsten Bahnhofsschilder, bevor es weitergeht." },
-        {
-          "id": "e6",
-          "title": "Fahrkarte kaufen",
-          "letters": [],
-          "words": [],
-          "phrases": ["kasse-1", "kasse-2", "kasse-3", "kasse-4", "durchsage-1", "durchsage-2", "durchsage-3"],
-          "bear": "Ein Dialog am Schalter und drei Durchsagen. Hör genau hin: Das ist echtes Russisch."
-        }
-      ],
-      "boss": {
-        "name": "Bahnhofsvorsteher Pjotr",
-        "emoji": "🚉",
-        "intro": "Pjotr hebt die Kelle: „Der Zug fährt nur ab, wenn jemand den Fahrplan versteht!“ Drei Fehler, und er pfeift Abfahrt – ohne dich.",
-        "win": "Pjotr pfeift dreimal und salutiert: „Frei Fahrt bis Sibirien!“"
-      }
+     "id": "m5",
+     "title": "Falsche Freunde II",
+     "letters": [
+      "с",
+      "у",
+      "х"
+     ],
+     "words": [
+      "сок",
+      "мост",
+      "тут",
+      "касса",
+      "рука",
+      "утка",
+      "хор",
+      "москва"
+     ],
+     "bear": "Noch drei Betrüger. Danach kannst du „Москва“ lesen!"
     },
-    { "id": "omsk", "name": "Omsk", "ru": "Омск", "theme": "Zahlen & Preise", "available": false, "lessons": [] },
-    { "id": "nowosibirsk", "name": "Nowosibirsk", "ru": "Новосибирск", "theme": "Zeit & Uhr", "available": false, "lessons": [] },
-    { "id": "irkutsk", "name": "Irkutsk", "ru": "Иркутск", "theme": "Am Baikalsee", "available": false, "lessons": [] },
-    { "id": "ulan-ude", "name": "Ulan-Ude", "ru": "Улан-Удэ", "theme": "Gespräche", "available": false, "lessons": [] },
-    { "id": "chabarowsk", "name": "Chabarowsk", "ru": "Хабаровск", "theme": "Unterwegs", "available": false, "lessons": [] },
-    { "id": "wladiwostok", "name": "Wladiwostok", "ru": "Владивосток", "theme": "Endstation", "available": false, "lessons": [] }
-  ]
+    {
+     "id": "m6",
+     "title": "Das tückische Е",
+     "letters": [
+      "е"
+     ],
+     "words": [
+      "нет",
+      "метро",
+      "море",
+      "тема",
+      "номер",
+      "театр"
+     ],
+     "bear": "Das letzte Gruppen-Mitglied. Danach liest du Schilder wie ein Profi."
+    },
+    {
+     "id": "m7",
+     "title": "Schilder am Bahnhof",
+     "letters": [],
+     "words": [
+      "ресторан",
+      "сестра",
+      "урок",
+      "сумка"
+     ],
+     "bear": "Letzte Prüfung vor der Abfahrt: echte Schilder!"
+    },
+    {
+     "id": "m8",
+     "title": "Erste Sätze",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "wot-mama",
+      "tam-kot",
+      "on-tut",
+      "ona-tam",
+      "kto-tam",
+      "wot-kassa",
+      "tut-metro",
+      "net-tam-teatr"
+     ],
+     "bear": "Wörter kannst du. Jetzt bauen wir Sätze – und das geht in Russisch erstaunlich schnell.",
+     "grammar": {
+      "title": "Kein „ist“, kein „der/die/das“",
+      "text": "Im Russischen gibt es keine Artikel (der, die, das, ein). Und im Präsens lässt man „ist/sind“ einfach weg. Zwei Wörter reichen für einen ganzen Satz.",
+      "examples": [
+       {
+        "ru": "Он тут.",
+        "de": "Er (ist) hier."
+       },
+       {
+        "ru": "Там кот.",
+        "de": "Dort (ist ein) Kater."
+       }
+      ]
+     }
+    }
+   ],
+   "boss": {
+    "name": "Schaffner Iwan",
+    "emoji": "🎩",
+    "intro": "Schaffner Iwan versperrt die Zugtür: „Ohne Lesen keine Fahrt, Genosse!“ Drei Fehler, und er schickt dich zurück an den Bahnsteig.",
+    "win": "Iwan tippt an die Mütze und knipst deine Fahrkarte. „Gute Reise, Tourist!“"
+   }
+  },
+  {
+   "id": "nischni",
+   "name": "Nischni Nowgorod",
+   "ru": "Нижний Новгород",
+   "theme": "Im Café",
+   "available": true,
+   "intro": "Nischni Nowgorod: Hier fließen Oka und Wolga zusammen. Der Zug hat Aufenthalt – genug Zeit für ein Café. Du lernst acht neue Buchstaben und liest Speisekarten.",
+   "lessons": [
+    {
+     "id": "n1",
+     "title": "Б und Г",
+     "letters": [
+      "б",
+      "г"
+     ],
+     "words": [
+      "бар",
+      "банк",
+      "банан",
+      "гора",
+      "вагон",
+      "грамм"
+     ],
+     "bear": "Zwei neue Formen, aber vertraute Laute. B und G kennst du ja aus dem Deutschen.",
+     "grammar": {
+      "title": "Betonung entscheidet",
+      "text": "Im Russischen zählt die betonte Silbe: Unbetontes О klingt wie ein kurzes A, unbetontes Е wie ein kurzes I. Darum lernst du jedes Wort mit Betonungszeichen (´). Es steht über dem betonten Vokal, und die Lautschrift hilft dir dabei.",
+      "examples": [
+       {
+        "ru": "гора́",
+        "de": "Berg – gesprochen „ga-rá“"
+       },
+       {
+        "ru": "ваго́н",
+        "de": "Waggon – gesprochen „wa-gón“"
+       }
+      ]
+     }
+    },
+    {
+     "id": "n2",
+     "title": "Д und П",
+     "letters": [
+      "д",
+      "п"
+     ],
+     "words": [
+      "дом",
+      "да",
+      "два",
+      "друг",
+      "город",
+      "парк",
+      "паспорт",
+      "порт"
+     ],
+     "bear": "Das Д sieht aus wie ein Häuschen – und „дом“ heißt Haus. Merk dir das!"
+    },
+    {
+     "id": "n3",
+     "title": "Л und Ф",
+     "letters": [
+      "л",
+      "ф"
+     ],
+     "words": [
+      "лампа",
+      "фото",
+      "флаг",
+      "план",
+      "клуб",
+      "стол",
+      "слон",
+      "футбол"
+     ],
+     "bear": "Zwei weitere Laute, die du kennst. Viele dieser Wörter sind Gäste aus dem Deutschen."
+    },
+    {
+     "id": "n4",
+     "title": "З und И",
+     "letters": [
+      "з",
+      "и"
+     ],
+     "words": [
+      "поезд",
+      "билет",
+      "виза",
+      "такси",
+      "лифт",
+      "зима",
+      "вода",
+      "вино"
+     ],
+     "bear": "Achtung beim З: Es summt wie ein deutsches S in „Sonne“, nicht wie „ts“."
+    },
+    {
+     "id": "n5",
+     "title": "Das Café",
+     "letters": [],
+     "words": [
+      "кафе",
+      "кофе",
+      "торт",
+      "суп",
+      "салат",
+      "молоко",
+      "пиво",
+      "сахар"
+     ],
+     "bear": "Jetzt wird bestellt! Mit diesen Wörtern kommst du durch jede Speisekarte.",
+     "grammar": {
+      "title": "Männlich, weiblich, sächlich",
+      "text": "Das Geschlecht erkennst du meist an der Endung: Konsonant = männlich, -а/-я = weiblich, -о/-е = sächlich. Achtung: Es gibt Ausnahmen, z. B. ist „кофе“ (Kaffee) männlich.",
+      "examples": [
+       {
+        "ru": "суп",
+        "de": "männlich (Konsonant am Ende)"
+       },
+       {
+        "ru": "вода́",
+        "de": "weiblich (-а)"
+       },
+       {
+        "ru": "молоко́",
+        "de": "sächlich (-о)"
+       }
+      ]
+     }
+    },
+    {
+     "id": "n6",
+     "title": "Wo ist …?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "gde-bar",
+      "gde-bank",
+      "gde-tualet",
+      "gde-metro",
+      "wot-kafe",
+      "wot-bilet",
+      "da-wot-poezd",
+      "net-tam-park"
+     ],
+     "bear": "Fragen können ist Gold wert. „Где“ ist dein neues Lieblingswort.",
+     "grammar": {
+      "title": "Fragewörter",
+      "text": "„Где?“ heißt „wo?“, „кто?“ heißt „wer?“, „что?“ heißt „was?“. Auch hier fällt „ist“ weg: „Где банк?“ heißt wörtlich „Wo Bank?“.",
+      "examples": [
+       {
+        "ru": "Где банк?",
+        "de": "Wo ist die Bank?"
+       },
+       {
+        "ru": "Кто там?",
+        "de": "Wer ist da?"
+       }
+      ]
+     }
+    }
+   ],
+   "boss": {
+    "name": "Kellner Boris",
+    "emoji": "🍽️",
+    "intro": "Kellner Boris reicht dir die Speisekarte und verschränkt die Arme: „Bestellen darf nur, wer sie auch lesen kann!“ Drei Fehler, und er serviert dir nur Wasser.",
+    "win": "Boris verbeugt sich: „Die Rechnung geht aufs Haus. Und ein Honigkuchen für den Bären!“"
+   }
+  },
+  {
+   "id": "kasan",
+   "name": "Kasan",
+   "ru": "Казань",
+   "theme": "Hotel & Höflichkeit",
+   "available": true,
+   "intro": "Kasan, die Hauptstadt von Tatarstan. Heute Nacht bleibst du im Hotel. Du lernst die schwierigen Zischlaute und die wichtigsten Höflichkeitswörter.",
+   "lessons": [
+    {
+     "id": "k1",
+     "title": "Ш und Ж",
+     "letters": [
+      "ш",
+      "ж"
+     ],
+     "words": [
+      "шарф",
+      "шапка",
+      "душ",
+      "шкаф",
+      "жена",
+      "журнал",
+      "багаж",
+      "гараж"
+     ],
+     "bear": "Zischlaute! Ш ist hart und dick, Ж summt wie das G in „Garage“."
+    },
+    {
+     "id": "k2",
+     "title": "Ч und Щ",
+     "letters": [
+      "ч",
+      "щ"
+     ],
+     "words": [
+      "час",
+      "чек",
+      "чемодан",
+      "борщ",
+      "щи",
+      "плащ",
+      "шоколад",
+      "почта"
+     ],
+     "bear": "Ч wie „Tschüss“, Щ wie ein langes weiches „sch“. Das Щ hat ein Schwänzchen – merk dir das."
+    },
+    {
+     "id": "k3",
+     "title": "Kurzes Й",
+     "letters": [
+      "й"
+     ],
+     "words": [
+      "чай",
+      "май",
+      "музей",
+      "трамвай",
+      "чайка",
+      "стой"
+     ],
+     "bear": "Das Й ist ein И mit Häkchen und klingt wie das „i“ in „Mai“."
+    },
+    {
+     "id": "k4",
+     "title": "Höflichkeiten",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "privet",
+      "poka",
+      "zdravstvuyte",
+      "spasibo",
+      "pozhaluysta",
+      "izvinite"
+     ],
+     "bear": "Mit diesen sechs Wörtern öffnest du in Russland jede Tür."
+    },
+    {
+     "id": "k5",
+     "title": "Im Hotel",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "odin-chay",
+      "odin-kofe",
+      "gde-moy-nomer",
+      "wot-moy-chemodan",
+      "gde-dush",
+      "mne-nuzhen-nomer"
+     ],
+     "bear": "Koffer abstellen, Zimmer finden, Tee bestellen – das Hotel gehört dir.",
+     "grammar": {
+      "title": "Höflich bitten",
+      "text": "Mit „пожалуйста“ (bitte) wird jede Bitte höflich. Das Wort „один“ (ein/eins) ändert sich mit dem Geschlecht: один чай (männlich), одна вода (weiblich), одно яблоко (sächlich).",
+      "examples": [
+       {
+        "ru": "Оди́н чай, пожа́луйста.",
+        "de": "Einen Tee, bitte."
+       },
+       {
+        "ru": "Мне ну́жен но́мер.",
+        "de": "Ich brauche ein Zimmer."
+       }
+      ]
+     }
+    }
+   ],
+   "boss": {
+    "name": "Rezeptionistin Galina",
+    "emoji": "🗝️",
+    "intro": "Galina hält deinen Zimmerschlüssel hoch: „Erst den Anmeldezettel lesen, dann schlafen.“ Drei Fehler, und du schläfst im Flur.",
+    "win": "Galina schiebt dir den Schlüssel hin und flüstert: „Zimmer 7. Und der Bär bekommt eine Extra-Decke.“"
+   }
+  },
+  {
+   "id": "perm",
+   "name": "Perm",
+   "ru": "Пермь",
+   "theme": "Auf dem Markt",
+   "available": true,
+   "intro": "Perm liegt an der Kama, einem Nebenfluss der Wolga. Auf dem Markt duftet es nach Brot und Honig – dem Bären läuft das Wasser im Mund zusammen. Hier lernst du die letzten Buchstaben mit eigenem Laut.",
+   "lessons": [
+    {
+     "id": "p1",
+     "title": "Ц und Ы",
+     "letters": [
+      "ц",
+      "ы"
+     ],
+     "words": [
+      "цена",
+      "центр",
+      "цирк",
+      "цветок",
+      "сыр",
+      "рыба",
+      "рынок",
+      "фрукты"
+     ],
+     "bear": "Ц klingt wie das deutsche Z. Das Ы ist ein dunkles i – am besten, du hörst es dir mehrmals an."
+    },
+    {
+     "id": "p2",
+     "title": "Э und Ю",
+     "letters": [
+      "э",
+      "ю"
+     ],
+     "words": [
+      "это",
+      "эхо",
+      "экран",
+      "юг",
+      "меню",
+      "ключ",
+      "юбка",
+      "блюдо"
+     ],
+     "bear": "Э ist das gespiegelte E – und „это“ heißt „das ist“. Ein Wort, das du ständig brauchst!"
+    },
+    {
+     "id": "p3",
+     "title": "Я und Ё",
+     "letters": [
+      "я",
+      "ё"
+     ],
+     "words": [
+      "я",
+      "моя",
+      "яблоко",
+      "ягода",
+      "мёд",
+      "ёлка",
+      "тётя",
+      "всё"
+     ],
+     "bear": "Я heißt „ich“, und Ё ist das Jo. „Мёд“ – Honig! Das Wort lernst du bestimmt als Erstes."
+    },
+    {
+     "id": "p4",
+     "title": "Ich, du, wir",
+     "letters": [],
+     "words": [
+      "ты",
+      "мы",
+      "вы"
+     ],
+     "bear": "Mit „ты“ und „вы“ unterscheidest du Freunde von Fremden. Wie praktisch.",
+     "grammar": {
+      "title": "Wer? – Die Pronomen",
+      "text": "я = ich, ты = du, он = er, она = sie, мы = wir, вы = ihr / Sie (höflich), они = sie (Mehrzahl). Zu Freunden sagt man „ты“, zu Fremden und aus Höflichkeit „вы“.",
+      "examples": [
+       {
+        "ru": "Я тут.",
+        "de": "Ich bin hier."
+       },
+       {
+        "ru": "Вы там.",
+        "de": "Sie sind dort."
+       }
+      ]
+     }
+    },
+    {
+     "id": "p5",
+     "title": "Marktstand",
+     "letters": [],
+     "words": [
+      "пирог",
+      "мясо",
+      "масло",
+      "яйцо",
+      "хлеб",
+      "помидор",
+      "картошка",
+      "огурец"
+     ],
+     "bear": "Brot, Butter, Eier, Gurken. Der Bär hat schon einen Einkaufswagen."
+    },
+    {
+     "id": "p6",
+     "title": "Auf dem Markt",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "eto-rynok",
+      "eto-myod",
+      "eto-ne-syr",
+      "ya-lyublyu-myod",
+      "vot-menyu",
+      "gde-rynok",
+      "eto-moya-sumka",
+      "my-lyubim-hleb"
+     ],
+     "bear": "Jetzt bildest du richtige Sätze, mit „это“, „не“ und sogar einem Verb: „люблю“ (ich liebe).",
+     "grammar": {
+      "title": "Verneinen: не und нет",
+      "text": "„не“ steht direkt vor dem Wort, das verneint wird: Это не сыр. „нет“ bedeutet „nein“ (und „es gibt nicht“).",
+      "examples": [
+       {
+        "ru": "Э́то не сыр.",
+        "de": "Das ist kein Käse."
+       },
+       {
+        "ru": "Нет, э́то ма́сло.",
+        "de": "Nein, das ist Butter."
+       }
+      ]
+     }
+    }
+   ],
+   "boss": {
+    "name": "Babuschka Nina",
+    "emoji": "👵",
+    "intro": "Babuschka Nina verkauft den besten Honig in Perm – aber nur an Leute, die das Preisschild lesen können. Drei Fehler, und sie behält den Honig!",
+    "win": "Nina drückt dem Bären ein Honigglas in die Pfoten: „Für den Weg. Und für dich ein Piroschok!“"
+   }
+  },
+  {
+   "id": "jekat",
+   "name": "Jekaterinburg",
+   "ru": "Екатеринбург",
+   "theme": "Bahn & Zahlen",
+   "available": true,
+   "intro": "Jekaterinburg: In der Nähe steht ein Obelisk an der Grenze zwischen Europa und Asien. Dein Zug fährt gleich weiter. Zeit für die letzten beiden Zeichen, die Zahlen und alles rund um den Bahnhof.",
+   "lessons": [
+    {
+     "id": "e1",
+     "title": "Das Zeichen Ь",
+     "letters": [
+      "ь"
+     ],
+     "words": [
+      "мать",
+      "дочь",
+      "день",
+      "соль",
+      "рубль",
+      "фильм",
+      "письмо",
+      "семья"
+     ],
+     "bear": "Das Ь hat keinen Laut. Es macht nur den Buchstaben davor weich. Ein stiller Helfer.",
+     "grammar": {
+      "title": "Ь und das Geschlecht",
+      "text": "Bei Wörtern auf -ь musst du das Geschlecht einzeln lernen. Weiblich sind z. B. мать, дочь und соль. Männlich sind z. B. день und рубль.",
+      "examples": [
+       {
+        "ru": "мать, дочь, соль",
+        "de": "weiblich"
+       },
+       {
+        "ru": "день, рубль",
+        "de": "männlich"
+       }
+      ]
+     }
+    },
+    {
+     "id": "e2",
+     "title": "Das Zeichen Ъ",
+     "letters": [
+      "ъ"
+     ],
+     "words": [
+      "подъезд",
+      "въезд",
+      "объект",
+      "объявление"
+     ],
+     "bear": "Das Ъ ist superselten – aber auf Bahnhöfen liest du es ständig, zum Beispiel in „объявление“."
+    },
+    {
+     "id": "e3",
+     "title": "Zahlen 1–5",
+     "letters": [],
+     "words": [
+      "один",
+      "три",
+      "четыре",
+      "пять",
+      "шесть"
+     ],
+     "bear": "Zahlen sind Gold wert: für Fahrkarten, Preise und Gleise."
+    },
+    {
+     "id": "e4",
+     "title": "Zahlen 6–10",
+     "letters": [],
+     "words": [
+      "семь",
+      "восемь",
+      "девять",
+      "десять",
+      "ноль"
+     ],
+     "bear": "Noch fünf Zahlen, dann kannst du bis zehn zählen – und bezahlen!"
+    },
+    {
+     "id": "e5",
+     "title": "Am Bahnhof",
+     "letters": [],
+     "words": [
+      "вокзал",
+      "платформа",
+      "место",
+      "путь",
+      "время",
+      "расписание",
+      "отправление",
+      "прибытие"
+     ],
+     "bear": "Fahrplan, Abfahrt, Ankunft: Die wichtigsten Bahnhofsschilder, bevor es weitergeht."
+    },
+    {
+     "id": "e6",
+     "title": "Fahrkarte kaufen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "kasse-1",
+      "kasse-2",
+      "kasse-3",
+      "kasse-4",
+      "durchsage-1",
+      "durchsage-2",
+      "durchsage-3"
+     ],
+     "bear": "Ein Dialog am Schalter und drei Durchsagen. Hör genau hin: Das ist echtes Russisch."
+    }
+   ],
+   "boss": {
+    "name": "Bahnhofsvorsteher Pjotr",
+    "emoji": "🚉",
+    "intro": "Pjotr hebt die Kelle: „Der Zug fährt nur ab, wenn jemand den Fahrplan versteht!“ Drei Fehler, und er pfeift Abfahrt – ohne dich.",
+    "win": "Pjotr pfeift dreimal und salutiert: „Frei Fahrt bis Sibirien!“"
+   }
+  },
+  {
+   "id": "tjumen",
+   "name": "Tjumen",
+   "ru": "Тюме́нь",
+   "theme": "Leute kennenlernen",
+   "available": true,
+   "intro": "Tjumen ist die älteste Stadt Sibiriens. Hier steigen neue Mitreisende zu, und du willst sie kennenlernen: Familie, Namen, Länder, Berufe und die ersten Verben.",
+   "lessons": [
+    {
+     "id": "t1",
+     "title": "Familie",
+     "letters": [],
+     "words": [
+      "папа",
+      "брат",
+      "сын",
+      "бабушка",
+      "дедушка",
+      "муж",
+      "ребёнок",
+      "родители",
+      "дети"
+     ],
+     "bear": "Familie ist das Wichtigste. Besonders, wenn sie das Essen mitbringt.",
+     "gen": 1
+    },
+    {
+     "id": "t2",
+     "title": "Menschen",
+     "letters": [],
+     "words": [
+      "мужчина",
+      "женщина",
+      "мальчик",
+      "девочка",
+      "человек",
+      "люди",
+      "подруга",
+      "друзья",
+      "сосед"
+     ],
+     "bear": "Männer, Frauen, Kinder – und überall Leute.",
+     "gen": 1
+    },
+    {
+     "id": "t3",
+     "title": "Wie heißt du?",
+     "letters": [],
+     "words": [
+      "имя",
+      "фамилия",
+      "меня",
+      "тебя",
+      "мне",
+      "вас",
+      "зовут",
+      "приятно",
+      "очень"
+     ],
+     "bear": "Namen sind Schall und Rauch. Aber sie zu verstehen, ist Gold wert.",
+     "grammar": {
+      "title": "„Ich heiße …“ auf Russisch",
+      "text": "Wörtlich heißt es „mich nennen sie Anna“: Меня зовут … Und die Frage: Как тебя зовут? („Wie dich nennen sie?“). Das sind Formen von я und ты: я → меня, ты → тебя, вы → вас.",
+      "examples": [
+       {
+        "ru": "Как тебя́ зову́т?",
+        "de": "Wie heißt du?"
+       },
+       {
+        "ru": "Меня́ зову́т А́нна.",
+        "de": "Ich heiße Anna."
+       },
+       {
+        "ru": "О́чень прия́тно.",
+        "de": "Sehr angenehm."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t4",
+     "title": "Kennenlernen",
+     "letters": [],
+     "words": [
+      "привет",
+      "здравствуйте",
+      "спасибо"
+     ],
+     "phrases": [
+      "privet-kak-tebya-zovut",
+      "menya-zovut-anna-a-tebya",
+      "menya-zovut-pyotr-ochen-priyatno",
+      "mne-tozhe-ty-nemec",
+      "da-ya-iz-germanii-a-ty",
+      "ya-iz-rossii-ya-russkaya",
+      "zdorovo"
+     ],
+     "bear": "Dein erstes echtes Gespräch! Lies es laut, auch wenn der Bär zuhört.",
+     "gen": 1
+    },
+    {
+     "id": "t4a",
+     "title": "Höflichkeit und kleine Wörter",
+     "letters": [],
+     "words": [
+      "пожалуйста",
+      "извините",
+      "свидание",
+      "за",
+      "к",
+      "о",
+      "по",
+      "ни"
+     ],
+     "bear": "Bitte, Entschuldigung, natürlich: Wörter, die du in jedem zweiten Satz brauchst.",
+     "grammar": {
+      "title": "Kleine Präpositionen und ihr Fall",
+      "text": "Jede Präposition verlangt einen Fall. к („zu“) und по („entlang, nach“) brauchen den Dativ: к дому, по у́лице. о („über“) braucht den Präpositiv: о бра́те. за („für, hinter“) nimmt meist den Akkusativ: за мину́ту, спаси́бо за помощь. Gewöhn dich daran: Das Wort entscheidet die Endung.",
+      "examples": [
+       {
+        "ru": "к дру́гу",
+        "de": "zu einem Freund"
+       },
+       {
+        "ru": "по у́лице",
+        "de": "die Straße entlang"
+       },
+       {
+        "ru": "о бра́те",
+        "de": "über den Bruder"
+       },
+       {
+        "ru": "спаси́бо за по́мощь",
+        "de": "danke für die Hilfe"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t5",
+     "title": "Länder",
+     "letters": [],
+     "words": [
+      "россия",
+      "германия",
+      "австрия",
+      "швейцария",
+      "украина",
+      "европа",
+      "америка",
+      "китай",
+      "из"
+     ],
+     "bear": "Wo kommst du her? Die wichtigsten Länder – meist leicht zu erkennen.",
+     "grammar": {
+      "title": "Woher? – из + Genitiv",
+      "text": "Nach из („aus“) ändert sich die Endung: -я wird zu -и. Росси́я → из Росси́и, Герма́ния → из Герма́нии. Dasselbe Prinzip nennt man Genitiv, du triffst ihn noch oft.",
+      "examples": [
+       {
+        "ru": "из Росси́и",
+        "de": "aus Russland"
+       },
+       {
+        "ru": "из Герма́нии",
+        "de": "aus Deutschland"
+       },
+       {
+        "ru": "Я из Австри́и.",
+        "de": "Ich komme aus Österreich."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t6",
+     "title": "Städte",
+     "letters": [],
+     "words": [
+      "берлин",
+      "вена",
+      "мюнхен",
+      "цюрих",
+      "гамбург",
+      "париж",
+      "лондон",
+      "в",
+      "страна"
+     ],
+     "bear": "Große Städte, bekannte Namen. Und ein Wort für „Land“.",
+     "grammar": {
+      "title": "Wo? – в + Präpositiv",
+      "text": "Auf die Frage „Wo?“ sagst du в („in“) und hängst -е an das Wort: Берли́н → в Берли́не, Москва́ → в Москве́. Wörter auf -я, -ия bekommen -и: в Герма́нии, в Росси́и. Dieser Fall heißt Präpositiv.",
+      "examples": [
+       {
+        "ru": "в Берли́не",
+        "de": "in Berlin"
+       },
+       {
+        "ru": "в Москве́",
+        "de": "in Moskau"
+       },
+       {
+        "ru": "в Герма́нии",
+        "de": "in Deutschland"
+       },
+       {
+        "ru": "в Росси́и",
+        "de": "in Russland"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t7",
+     "title": "Sprachen",
+     "letters": [],
+     "words": [
+      "немец",
+      "немка",
+      "русский",
+      "английский",
+      "немецкий",
+      "язык",
+      "по-русски",
+      "по-немецки",
+      "по-английски"
+     ],
+     "bear": "Wer wo wohnt, spricht meist die Sprache dazu.",
+     "grammar": {
+      "title": "Männlich, weiblich: -ский und -ская",
+      "text": "Bei Menschen gibt es oft eine männliche und eine weibliche Form: не́мец – не́мка, ру́сский – ру́сская. Sprachen sind männlich: ру́сский язы́к, неме́цкий язы́к. „Auf Russisch“ heißt по-ру́сски – das Wort bleibt immer so.",
+      "examples": [
+       {
+        "ru": "ру́сский язы́к",
+        "de": "die russische Sprache"
+       },
+       {
+        "ru": "Я говорю́ по-ру́сски.",
+        "de": "Ich spreche Russisch."
+       },
+       {
+        "ru": "Он не́мец, она́ не́мка.",
+        "de": "Er ist Deutscher, sie ist Deutsche."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t8",
+     "title": "Kleine Wörter",
+     "letters": [],
+     "words": [
+      "и",
+      "а",
+      "но",
+      "или",
+      "что",
+      "не",
+      "ещё",
+      "уже",
+      "они"
+     ],
+     "bear": "Kleine Wörter, große Wirkung. Ohne sie bleibt jeder Satz ein Telegramm.",
+     "grammar": {
+      "title": "и, а, но",
+      "text": "и verbindet („und“). но ist ein echtes „aber“. а ist dazwischen: ein leichter Gegensatz oder ein Themenwechsel, etwa bei Gegenfragen: Я Пётр. А ты? („Ich bin Pjotr. Und du?“)",
+      "examples": [
+       {
+        "ru": "Я Пётр, а ты?",
+        "de": "Ich bin Pjotr, und du?"
+       },
+       {
+        "ru": "Я понима́ю, но говорю́ ма́ло.",
+        "de": "Ich verstehe, aber ich spreche wenig."
+       },
+       {
+        "ru": "Чай и́ли ко́фе?",
+        "de": "Tee oder Kaffee?"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t9",
+     "title": "Wie? Viel? Wenig?",
+     "letters": [],
+     "words": [
+      "хорошо",
+      "плохо",
+      "много",
+      "мало",
+      "быстро",
+      "медленно",
+      "только",
+      "тоже",
+      "здесь"
+     ],
+     "bear": "Ein paar Wörter, die jeden Satz lebendiger machen.",
+     "gen": 1
+    },
+    {
+     "id": "t10",
+     "title": "Verben I",
+     "letters": [],
+     "words": [
+      "читать",
+      "делать",
+      "знать",
+      "понимать",
+      "работать",
+      "думать",
+      "играть",
+      "отдыхать",
+      "гулять"
+     ],
+     "bear": "Endlich Verben! Der Bär sagt: ohne Verben bist du nur ein Museum für Hauptwörter.",
+     "grammar": {
+      "title": "Verben im Präsens (Typ чита́ть)",
+      "text": "Russische Verben enden im Infinitiv meist auf -ть. Streich -ть weg und hänge Endungen an: я чита́ю, ты чита́ешь, он/она́ чита́ет, мы чита́ем, вы чита́ете, они́ чита́ют. Das Prinzip gilt für alle Verben auf -ать/-ять wie де́лать oder рабо́тать.",
+      "examples": [
+       {
+        "ru": "я чита́ю, ты чита́ешь, он чита́ет",
+        "de": "ich lese, du liest, er liest"
+       },
+       {
+        "ru": "мы чита́ем, вы чита́ете, они́ чита́ют",
+        "de": "wir lesen, ihr lest, sie lesen"
+       },
+       {
+        "ru": "Я рабо́таю.",
+        "de": "Ich arbeite."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t11",
+     "title": "Verben II",
+     "letters": [],
+     "words": [
+      "говорить",
+      "смотреть",
+      "слушать",
+      "жить",
+      "любить",
+      "хотеть",
+      "видеть",
+      "учить",
+      "звонить"
+     ],
+     "bear": "Noch neun Verben. Manche sind eigensinnig – wie jeder gute Russe.",
+     "grammar": {
+      "title": "Die zweite Verbgruppe (говори́ть)",
+      "text": "Verben auf -ить/-еть haben andere Endungen: я говорю́, ты говори́шь, он говори́т, мы говори́м, вы говори́те, они́ говоря́т. Bei жить und хоте́ть sind einzelne Formen unregelmäßig: я живу́, ты живёшь; я хочу́, ты хо́чешь.",
+      "examples": [
+       {
+        "ru": "я говорю́, ты говори́шь, он говори́т",
+        "de": "ich spreche, du sprichst, er spricht"
+       },
+       {
+        "ru": "я живу́, ты живёшь",
+        "de": "ich wohne, du wohnst"
+       },
+       {
+        "ru": "Я хочу́",
+        "de": "Ich will"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t12",
+     "title": "Was machst du?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chto-ty-delaesh",
+      "ya-chitayu",
+      "on-rabotaet",
+      "my-smotrim-film",
+      "ty-govorish-po-russki",
+      "da-no-tolko-malo",
+      "ya-ponimayu-horosho-a-govoryu-ploho",
+      "oni-zhivut-zdes"
+     ],
+     "bear": "Zeig, was du mit den neuen Verben anfangen kannst.",
+     "gen": 1
+    },
+    {
+     "id": "t13",
+     "title": "Beschreiben",
+     "letters": [],
+     "words": [
+      "большой",
+      "маленький",
+      "новый",
+      "старый",
+      "хороший",
+      "плохой",
+      "молодой",
+      "красивый",
+      "добрый"
+     ],
+     "bear": "Die ersten Adjektive. Sie passen sich im Geschlecht dem Hauptwort an.",
+     "grammar": {
+      "title": "Adjektive: m, w, s",
+      "text": "Das Adjektiv richtet sich nach dem Hauptwort. Männlich: но́вый дом. Weiblich: но́вая маши́на (-ая). Sächlich: но́вое окно́ (-ое). Bei betonter Endung heißt es -ой: большо́й дом, молода́я же́нщина. Die Mehrzahl endet auf -ые: но́вые лю́ди.",
+      "examples": [
+       {
+        "ru": "но́вый дом",
+        "de": "ein neues Haus"
+       },
+       {
+        "ru": "но́вая кни́га",
+        "de": "ein neues Buch"
+       },
+       {
+        "ru": "но́вое ме́сто",
+        "de": "ein neuer Platz"
+       },
+       {
+        "ru": "но́вые лю́ди",
+        "de": "neue Leute"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t14",
+     "title": "Mein, dein, euer",
+     "letters": [],
+     "words": [
+      "мой",
+      "твой",
+      "наш",
+      "ваш",
+      "его",
+      "её",
+      "их",
+      "этот",
+      "какой"
+     ],
+     "bear": "Wem gehört was? Auch das sagt dir der Bär: alles ihm!",
+     "grammar": {
+      "title": "Besitz: мой, твой, наш …",
+      "text": "Wie die Adjektive ändern sich auch diese Wörter nach dem Geschlecht: мой брат, моя́ сестра́, моё ме́сто, мои́ роди́тели. Genauso твой/твоя́/твоё, наш/на́ша/на́ше, ваш/ва́ша/ва́ше. Unverändert bleiben его́, её und их.",
+      "examples": [
+       {
+        "ru": "мой брат, моя́ сестра́, моё ме́сто",
+        "de": "mein Bruder, meine Schwester, mein Platz"
+       },
+       {
+        "ru": "наш дом, на́ша семья́",
+        "de": "unser Haus, unsere Familie"
+       },
+       {
+        "ru": "его́ сестра́",
+        "de": "seine Schwester"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t15",
+     "title": "Haben",
+     "letters": [],
+     "words": [
+      "у",
+      "есть",
+      "нас",
+      "них",
+      "неё",
+      "него",
+      "собака",
+      "кошка",
+      "книга"
+     ],
+     "bear": "Auf Russisch „hat“ man nichts – bei einem ist etwas da. Das ist raffiniert.",
+     "grammar": {
+      "title": "„Haben“: у меня́ есть …",
+      "text": "Für „haben“ sagt man у („bei“) und die Person: У меня́ есть брат, wörtlich „Bei mir ist ein Bruder“. Die Formen: у меня́, у тебя́, у него́, у неё, у нас, у вас, у них. Für „nicht haben“ nimmt man нет mit einer Endung: У меня́ нет соба́ки.",
+      "examples": [
+       {
+        "ru": "У меня́ есть брат.",
+        "de": "Ich habe einen Bruder."
+       },
+       {
+        "ru": "У нас есть кни́га.",
+        "de": "Wir haben ein Buch."
+       },
+       {
+        "ru": "У меня́ нет соба́ки.",
+        "de": "Ich habe keinen Hund."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t16",
+     "title": "Haben und nicht haben",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "u-menya-est-brat",
+      "u-tebya-est-sestra",
+      "da-u-menya-est-sestra",
+      "u-nas-est-sobaka",
+      "u-neyo-est-koshka",
+      "u-nego-est-deti",
+      "net-u-nego-net-sobaki",
+      "u-nih-est-knigi"
+     ],
+     "bear": "Was ist bei wem? Eine Runde Besitzverhältnisse.",
+     "gen": 1
+    },
+    {
+     "id": "t17",
+     "title": "Berufe",
+     "letters": [],
+     "words": [
+      "врач",
+      "учитель",
+      "студент",
+      "студентка",
+      "инженер",
+      "водитель",
+      "продавец",
+      "повар",
+      "журналист"
+     ],
+     "bear": "Was machst du beruflich? Hier die gängigsten Berufe.",
+     "gen": 1
+    },
+    {
+     "id": "t18",
+     "title": "Arbeit und Studium",
+     "letters": [],
+     "words": [
+      "работа",
+      "школа",
+      "университет",
+      "офис",
+      "фирма",
+      "курс",
+      "лекция",
+      "экзамен",
+      "коллега"
+     ],
+     "bear": "Büro, Schule, Uni: wo sich die Reisenden die Zeit vertreiben.",
+     "gen": 1
+    },
+    {
+     "id": "t19",
+     "title": "Wie geht's?",
+     "letters": [],
+     "words": [
+      "дела",
+      "нормально",
+      "отлично",
+      "ужасно",
+      "рад",
+      "устал",
+      "здоров",
+      "весело",
+      "грустно"
+     ],
+     "bear": "Eine Frage, die man ständig hört. Und die man ehrlich beantworten darf.",
+     "grammar": {
+      "title": "Wie geht's? – Как дела́?",
+      "text": "Die gängige Frage heißt Как дела́? („Wie sind die Dinge?“). Du antwortest mit einem Wort wie хорошо́, норма́льно oder отли́чно. Ein Mann sagt я уста́л, eine Frau я уста́ла – das Verb in der Vergangenheit passt sich dem Geschlecht an.",
+      "examples": [
+       {
+        "ru": "Как дела́?",
+        "de": "Wie geht's?"
+       },
+       {
+        "ru": "Спаси́бо, хорошо́.",
+        "de": "Danke, gut."
+       },
+       {
+        "ru": "Я уста́л.",
+        "de": "Ich bin müde. (Mann)"
+       },
+       {
+        "ru": "Я уста́ла.",
+        "de": "Ich bin müde. (Frau)"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "t20",
+     "title": "Small Talk",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-kak-dela",
+      "spasibo-normalno-a-u-vas",
+      "otlichno-vy-rabotaete-zdes",
+      "da-ya-povar-a-vy-kto",
+      "ya-student-ya-uchu-russkiy-yazyk",
+      "vy-horosho-govorite-po-russki",
+      "spasibo-no-ya-tolko-uchus"
+     ],
+     "bear": "Ein Gespräch im Speisewagen. Gespräche wie dieses führst du bald selbst.",
+     "gen": 1
+    },
+    {
+     "id": "t21",
+     "title": "Über mich",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "menya-zovut-pyotr",
+      "ya-nemec-i-zhivu-v-berline",
+      "ya-student-i-malo-rabotayu",
+      "u-menya-est-brat-i-sestra",
+      "moi-roditeli-zhivut-v-myunhene",
+      "ya-lyublyu-chitat-i-gulyat",
+      "ya-uchu-russkiy-yazyk",
+      "ya-hochu-govorit-po-russki-horosho"
+     ],
+     "bear": "Ein kleiner Text über dich – schreib später gern deinen eigenen.",
+     "gen": 1
+    }
+   ],
+   "gen": 1,
+   "boss": {
+    "name": "Pelzhändler Fjodor",
+    "emoji": "🧥",
+    "intro": "Pelzhändler Fjodor blockiert den Gang: „Wer mit mir reden will, muss sich vorstellen können. Zeig, was du kannst, Reisender!“",
+    "win": "Fjodor lacht in seinen Bart und schenkt dir einen Handschuh. „Gut gesprochen, Genosse!“"
+   }
+  },
+  {
+   "id": "omsk",
+   "name": "Omsk",
+   "ru": "О́мск",
+   "theme": "Zahlen & Einkaufen",
+   "available": true,
+   "lessons": [
+    {
+     "id": "o1",
+     "title": "Zahlen 11–19",
+     "letters": [],
+     "words": [
+      "одиннадцать",
+      "двенадцать",
+      "тринадцать",
+      "четырнадцать",
+      "пятнадцать",
+      "шестнадцать",
+      "семнадцать",
+      "восемнадцать",
+      "девятнадцать"
+     ],
+     "bear": "Elf bis neunzehn: Fast alle enden auf -надцать, das ist praktisch.",
+     "grammar": {
+      "title": "Die Zahlen von 11 bis 19",
+      "text": "Bis auf elf (оди́ннадцать) bildest du alle aus der Grundzahl plus -надцать: три → трина́дцать, пять → пятна́дцать, де́вять → девятна́дцать. Das weiche Zeichen der Grundzahl fällt weg.",
+      "examples": [
+       {
+        "ru": "три, трина́дцать",
+        "de": "drei, dreizehn"
+       },
+       {
+        "ru": "пять, пятна́дцать",
+        "de": "fünf, fünfzehn"
+       },
+       {
+        "ru": "де́вять, девятна́дцать",
+        "de": "neun, neunzehn"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o2",
+     "title": "Die Zehner",
+     "letters": [],
+     "words": [
+      "двадцать",
+      "тридцать",
+      "сорок",
+      "пятьдесят",
+      "шестьдесят",
+      "семьдесят",
+      "восемьдесят",
+      "девяносто",
+      "сто"
+     ],
+     "bear": "Zwanzig, dreißig, … hundert. Bei vierzig, neunzig und hundert wird es eigenwillig.",
+     "grammar": {
+      "title": "Zusammengesetzte Zahlen",
+      "text": "Ab 20 sagst du erst die Zehner, dann die Einer, einfach hintereinander: два́дцать оди́н = 21, три́дцать пять = 35. Auch die Hunderter hängen so an: сто со́рок два = 142.",
+      "examples": [
+       {
+        "ru": "два́дцать оди́н",
+        "de": "21"
+       },
+       {
+        "ru": "три́дцать пять",
+        "de": "35"
+       },
+       {
+        "ru": "сто со́рок два",
+        "de": "142"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o3",
+     "title": "Hunderter und Tausend",
+     "letters": [],
+     "words": [
+      "двести",
+      "триста",
+      "четыреста",
+      "пятьсот",
+      "шестьсот",
+      "семьсот",
+      "восемьсот",
+      "девятьсот",
+      "тысяча"
+     ],
+     "bear": "Der Rest der Zahlenreihe. Danach bezahlst du alles.",
+     "gen": 1
+    },
+    {
+     "id": "o4",
+     "title": "Geld",
+     "letters": [],
+     "words": [
+      "деньги",
+      "копейка",
+      "карта",
+      "наличные",
+      "сколько",
+      "стоить",
+      "дорого",
+      "дёшево",
+      "сдача"
+     ],
+     "bear": "Rubel, Kopeken, Karten: alles, was in den Taschen klimpert.",
+     "grammar": {
+      "title": "Rubel zählen",
+      "text": "Nach Zahlen ändert sich das Hauptwort: Bei 1 bleibt es wie im Wörterbuch (оди́н рубль), bei 2, 3, 4 hängt man -я an (два рубля́), ab 5 wird es -ей (пять рубле́й). Bei копе́йка: одна́ копе́йка, две копе́йки, пять копе́ек.",
+      "examples": [
+       {
+        "ru": "оди́н рубль",
+        "de": "1 Rubel"
+       },
+       {
+        "ru": "два рубля́, три рубля́",
+        "de": "2, 3 Rubel"
+       },
+       {
+        "ru": "пять рубле́й, два́дцать рубле́й",
+        "de": "5, 20 Rubel"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o5",
+     "title": "Auf dem Markt",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "skolko-stoit-ryba",
+      "trista-rubley",
+      "ochen-dorogo",
+      "net-eto-horoshaya-ryba",
+      "a-skolko-stoit-hleb",
+      "hleb-stoit-sorok-rubley",
+      "horosho-odin-hleb-pozhaluysta",
+      "pozhaluysta-spasibo"
+     ],
+     "bear": "Preise verhandeln lernt man nur durch Zuhören. Los geht's.",
+     "gen": 1
+    },
+    {
+     "id": "o6",
+     "title": "Geschäfte",
+     "letters": [],
+     "words": [
+      "магазин",
+      "аптека",
+      "супермаркет",
+      "парикмахерская",
+      "булочная",
+      "универмаг",
+      "киоск",
+      "очередь"
+     ],
+     "bear": "Wo gibt es was? Die wichtigsten Läden auf einen Blick.",
+     "grammar": {
+      "title": "Wo kaufst du? – в und на",
+      "text": "Bei Geschäften sagt man в: в магази́не, в апте́ке, в ба́нке. Bei Märkten, Plätzen und Veranstaltungen sagt man на: на ры́нке, на по́чте, на вокза́ле. Das musst du lernen wie die Gleisnummern.",
+      "examples": [
+       {
+        "ru": "в магази́не",
+        "de": "im Geschäft"
+       },
+       {
+        "ru": "в апте́ке",
+        "de": "in der Apotheke"
+       },
+       {
+        "ru": "на ры́нке",
+        "de": "auf dem Markt"
+       },
+       {
+        "ru": "на вокза́ле",
+        "de": "am Bahnhof"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o7",
+     "title": "Kaufen und müssen",
+     "letters": [],
+     "words": [
+      "купить",
+      "покупать",
+      "платить",
+      "продавать",
+      "брать",
+      "нужно",
+      "надо",
+      "можно",
+      "нельзя"
+     ],
+     "bear": "Verben fürs Einkaufen und die vier kleinen Wörter für „muss, darf, kann nicht“.",
+     "grammar": {
+      "title": "Dürfen und müssen",
+      "text": "Diese vier Wörter stehen mit dem Infinitiv, ohne Endungen: Мо́жно купи́ть? (Darf man kaufen?), Нельзя́ кури́ть (Rauchen verboten). Wer etwas muss, kommt in den Dativ: Мне на́до идти́. брать heißt я беру́, ты берёшь.",
+      "examples": [
+       {
+        "ru": "Мо́жно купи́ть биле́т?",
+        "de": "Kann man eine Fahrkarte kaufen?"
+       },
+       {
+        "ru": "Нельзя́ здесь пла́тить.",
+        "de": "Man darf hier nicht zahlen."
+       },
+       {
+        "ru": "Мне на́до рабо́тать.",
+        "de": "Ich muss arbeiten."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o8",
+     "title": "Dinge zum Kaufen",
+     "letters": [],
+     "words": [
+      "газета",
+      "ручка",
+      "тетрадь",
+      "бумага",
+      "марка",
+      "открытка",
+      "сувенир",
+      "подарок",
+      "цветы"
+     ],
+     "bear": "Alles Mögliche, das in deinen Korb wandert.",
+     "grammar": {
+      "title": "Das Objekt: der Akkusativ",
+      "text": "Wen oder was kaufst du? Bei weiblichen Wörtern ändert sich die Endung: -а wird -у, -я wird -ю. Männliche und sächliche Wörter ohne Lebewesen bleiben gleich.",
+      "examples": [
+       {
+        "ru": "Я покупа́ю газе́ту.",
+        "de": "Ich kaufe eine Zeitung."
+       },
+       {
+        "ru": "Я хочу́ откры́тку.",
+        "de": "Ich möchte eine Postkarte."
+       },
+       {
+        "ru": "Он чита́ет кни́гу.",
+        "de": "Er liest ein Buch."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o9",
+     "title": "Im Laden",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "ya-hochu-kupit-hleb",
+      "dayte-pozhaluysta-vodu",
+      "skolko-eto-stoit",
+      "dvadcat-rubley",
+      "mozhno-platit-kartoy",
+      "net-tolko-nalichnye",
+      "vot-vash-hleb-i-sdacha",
+      "spasibo-do-svidaniya"
+     ],
+     "bear": "Ein kurzer Einkauf. Wer höflich ist, bekommt oft mehr.",
+     "gen": 1
+    },
+    {
+     "id": "o10",
+     "title": "Kleidung",
+     "letters": [],
+     "words": [
+      "одежда",
+      "куртка",
+      "пальто",
+      "перчатки",
+      "ботинки",
+      "сапоги",
+      "брюки",
+      "рубашка",
+      "платье"
+     ],
+     "bear": "Es wird kalt in Sibirien. Zeit für Jacken, Stiefel und Mützen.",
+     "gen": 1
+    },
+    {
+     "id": "o11",
+     "title": "Anprobieren",
+     "letters": [],
+     "words": [
+      "размер",
+      "примерить",
+      "подходить",
+      "носить",
+      "футболка",
+      "носки",
+      "дженсы",
+      "свитер",
+      "костюм"
+     ],
+     "bear": "Passt, sitzt, wackelt: Alles, was du in der Umkleide brauchst.",
+     "gen": 1
+    },
+    {
+     "id": "o12",
+     "title": "In der Umkleide",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "mozhno-primerit-etu-kurtku",
+      "da-konechno-kakoy-u-vas-razmer",
+      "pyatdesyat",
+      "vot-kurtka",
+      "ona-mne-ne-podhodit",
+      "u-nas-est-bolshoy-razmer",
+      "horosho-ya-beru-eyo",
+      "platite-v-kasse"
+     ],
+     "bear": "Ein Gespräch zwischen Kunde und Verkäuferin. Du bist der Kunde.",
+     "gen": 1
+    },
+    {
+     "id": "o13",
+     "title": "Im Supermarkt",
+     "letters": [],
+     "words": [
+      "колбаса",
+      "курица",
+      "рис",
+      "макароны",
+      "овощи",
+      "морковь",
+      "лук",
+      "чеснок",
+      "капуста"
+     ],
+     "bear": "Lebensmittel, die auf jedem russischen Einkaufszettel stehen.",
+     "gen": 1
+    },
+    {
+     "id": "o14",
+     "title": "Mengen",
+     "letters": [],
+     "words": [
+      "килограмм",
+      "литр",
+      "бутылка",
+      "пачка",
+      "банка",
+      "коробка",
+      "кусок",
+      "штука",
+      "пакет"
+     ],
+     "bear": "Eine Flasche, eine Packung, ein Kilo: Ohne Mengen wird nichts eingekauft.",
+     "grammar": {
+      "title": "Mengen und der Genitiv",
+      "text": "Nach Mengenangaben steht das Hauptwort im Genitiv. Weibliche Wörter bekommen -ы/-и: буты́лка воды́, па́чка ча́я. Männliche Wörter bekommen -а/-я: килогра́мм са́хара, литр молока́. Das ist derselbe Fall wie nach нет und у.",
+      "examples": [
+       {
+        "ru": "буты́лка воды́",
+        "de": "eine Flasche Wasser"
+       },
+       {
+        "ru": "килогра́мм са́хара",
+        "de": "ein Kilo Zucker"
+       },
+       {
+        "ru": "па́чка ча́я",
+        "de": "eine Packung Tee"
+       },
+       {
+        "ru": "литр молока́",
+        "de": "ein Liter Milch"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o15",
+     "title": "Einkaufsliste",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "mne-nuzhny-hleb-i-moloko",
+      "dayte-kilogramm-kuricy",
+      "eshchyo-pachku-chaya-pozhaluysta",
+      "odnu-butylku-vody",
+      "dva-kilogramma-kartoshki",
+      "eto-vsyo",
+      "da-eto-vsyo-spasibo",
+      "skolko-s-menya"
+     ],
+     "bear": "Eine Einkaufsliste, wie sie jede Babuschka schreibt.",
+     "gen": 1
+    },
+    {
+     "id": "o16",
+     "title": "Post und Bank",
+     "letters": [],
+     "words": [
+      "конверт",
+      "посылка",
+      "адрес",
+      "индекс",
+      "счёт",
+      "обмен",
+      "получить",
+      "отправить",
+      "банкомат"
+     ],
+     "bear": "Briefe, Pakete und Geld wechseln. Hier gibt es viele Stempel.",
+     "gen": 1
+    },
+    {
+     "id": "o17",
+     "title": "Auf der Post",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-ya-hochu-otpravit-posylku",
+      "kuda",
+      "v-germaniyu-vot-adres",
+      "skolko-ona-vesit",
+      "dva-kilogramma",
+      "eto-stoit-trista-rubley",
+      "horosho-vot-dengi"
+     ],
+     "bear": "Ein Päckchen nach Deutschland. Mit Stempel und Geduld.",
+     "gen": 1
+    },
+    {
+     "id": "o18",
+     "title": "Eigenschaften",
+     "letters": [],
+     "words": [
+      "дорогой",
+      "дешёвый",
+      "свободный",
+      "занятый",
+      "открытый",
+      "закрытый",
+      "горячий",
+      "холодный",
+      "свежий"
+     ],
+     "bear": "Teuer, billig, frei, besetzt: alles, was an Türen und Preisschildern klebt.",
+     "grammar": {
+      "title": "Adjektive mit weichem Stamm",
+      "text": "Nach г, к, х, ж, ч, ш, щ endet das Adjektiv auf -ий statt -ый: хоро́ший, све́жий, горя́чий. Weiblich -ая, sächlich -ее/-ое: горя́чая вода́, све́жее молоко́. Die Mehrzahl: -ие: све́жие о́вощи.",
+      "examples": [
+       {
+        "ru": "горя́чий чай",
+        "de": "heißer Tee"
+       },
+       {
+        "ru": "све́жая ры́ба",
+        "de": "frischer Fisch"
+       },
+       {
+        "ru": "холо́дное молоко́",
+        "de": "kalte Milch"
+       },
+       {
+        "ru": "све́жие о́вощи",
+        "de": "frisches Gemüse"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o19",
+     "title": "Schilder lesen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "magazin-otkryt",
+      "magazin-zakryt",
+      "svobodnyh-mest-net",
+      "kassa-ne-rabotaet",
+      "ne-kurit",
+      "skoro-otkryvaemsya",
+      "svezhiy-hleb-kazhdyy-den",
+      "skidka-pyatdesyat-procentov"
+     ],
+     "bear": "Ein Rundgang durch Omsk: Schilder, Aushänge und Preisschilder.",
+     "gen": 1
+    },
+    {
+     "id": "o20",
+     "title": "Hilfe und Wünsche",
+     "letters": [],
+     "words": [
+      "мочь",
+      "помочь",
+      "показать",
+      "дать",
+      "подождать",
+      "нужен",
+      "нужна",
+      "нужны",
+      "бы"
+     ],
+     "bear": "Höfliche Bitten sind das Schmiermittel jeder Reise.",
+     "grammar": {
+      "title": "Höflich bitten",
+      "text": "Mit dem Imperativ bittest du: Покажи́те, пожа́луйста! Помоги́те мне! Подожди́те! Mit ну́жен/нужна́/нужны́ sagst du, was du brauchst: Мне нужна́ ка́рта. Höflich mit бы: Я хоте́л бы … (Mann), Я хоте́ла бы … (Frau).",
+      "examples": [
+       {
+        "ru": "Мне нужна́ ка́рта.",
+        "de": "Ich brauche eine Karte."
+       },
+       {
+        "ru": "Помоги́те, пожа́луйста!",
+        "de": "Helfen Sie bitte!"
+       },
+       {
+        "ru": "Я хоте́л бы чай.",
+        "de": "Ich hätte gern einen Tee."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "o21",
+     "title": "Beim Einkaufen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "izvinite-mne-nuzhna-apteka",
+      "apteka-tam-v-univermage",
+      "spasibo-ona-otkryta",
+      "da-ona-rabotaet-kazhdyy-den",
+      "a-gde-bank",
+      "bank-okolo-pochty",
+      "pomogite-pozhaluysta-nayti-ego"
+     ],
+     "bear": "Das Wichtigste auf einen Blick: ein langer Einkauf in der Stadt.",
+     "gen": 1
+    },
+    {
+     "id": "o22",
+     "title": "Eine kleine Geschichte",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "anna-zhivyot-v-omske",
+      "segodnya-ona-idyot-v-magazin",
+      "ey-nuzhny-hleb-moloko-i-syr",
+      "hleb-stoit-sorok-rubley-2",
+      "moloko-stoit-semdesyat-rubley",
+      "ona-platit-kartoy",
+      "vsyo-horosho"
+     ],
+     "bear": "Ein Text zum Lesen: Wie Anna in Omsk einkauft.",
+     "gen": 1
+    }
+   ],
+   "intro": "In Omsk wird gehandelt! Du lernst bis tausend zu zählen, nach Preisen zu fragen und im Laden, auf der Post und in der Bank zurechtzukommen.",
+   "boss": {
+    "name": "Kassiererin Soja",
+    "emoji": "🧾",
+    "intro": "Kassiererin Soja klopft auf ihre Rechenmaschine: „Preis nennen, Menge nennen, zahlen – und zwar richtig, Reisender!“",
+    "win": "Soja stempelt deinen Bon und lächelt zum ersten Mal. „Stimmt auf den Rubel genau.“"
+   }
+  },
+  {
+   "id": "nowosibirsk",
+   "name": "Nowosibirsk",
+   "ru": "Новосиби́рск",
+   "theme": "Zeit & Alltag",
+   "available": true,
+   "lessons": [
+    {
+     "id": "w1",
+     "title": "Fragewörter",
+     "letters": [],
+     "words": [
+      "где",
+      "куда",
+      "откуда",
+      "когда",
+      "почему",
+      "зачем",
+      "который",
+      "вопрос",
+      "ответ"
+     ],
+     "bear": "Wer, was, wo, wann: die Schlüssel für jedes Gespräch.",
+     "grammar": {
+      "title": "Fragen stellen",
+      "text": "Russische Fragen beginnen mit dem Fragewort, die Wortstellung bleibt oft wie im Aussagesatz. Ohne Fragewort hebst du am Satzende nur die Stimme: Ты зна́ешь? Wo? где, wohin? куда́, woher? отку́да – drei Wörter, die du nicht verwechseln darfst.",
+      "examples": [
+       {
+        "ru": "Где ты живёшь?",
+        "de": "Wo wohnst du?"
+       },
+       {
+        "ru": "Куда́ ты идёшь?",
+        "de": "Wohin gehst du?"
+       },
+       {
+        "ru": "Отку́да вы?",
+        "de": "Woher sind Sie?"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w2",
+     "title": "Wochentage",
+     "letters": [],
+     "words": [
+      "понедельник",
+      "вторник",
+      "среда",
+      "четверг",
+      "пятница",
+      "суббота",
+      "воскресенье",
+      "неделя",
+      "выходные"
+     ],
+     "bear": "Montag ist auch auf Russisch hart. Aber du hast Freitag vor Augen.",
+     "grammar": {
+      "title": "Wann? – в + Akkusativ",
+      "text": "Für Wochentage sagst du в und den Akkusativ: в понеде́льник (am Montag), в пя́тницу (am Freitag). Weibliche Wörter ändern -а → -у, -я → -ю: в суббо́ту, в сре́ду, в неде́лю.",
+      "examples": [
+       {
+        "ru": "в понеде́льник",
+        "de": "am Montag"
+       },
+       {
+        "ru": "в пя́тницу",
+        "de": "am Freitag"
+       },
+       {
+        "ru": "в суббо́ту",
+        "de": "am Samstag"
+       },
+       {
+        "ru": "в воскресе́нье",
+        "de": "am Sonntag"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w3",
+     "title": "Monate",
+     "letters": [],
+     "words": [
+      "январь",
+      "февраль",
+      "март",
+      "апрель",
+      "месяц",
+      "июнь",
+      "июль",
+      "август",
+      "сентябрь"
+     ],
+     "bear": "Zwölf Monate. Alle männlich, alle leicht zu erkennen: Januar heißt bei uns fast gleich.",
+     "grammar": {
+      "title": "Wann? – в + Präpositiv",
+      "text": "Monate sind männlich und stehen mit в im Präpositiv: в январе́, в ма́рте, в ма́е, в ию́ле. Bei Monaten auf -ь ist die Endung betont -е: в апре́ле, в сентябре́.",
+      "examples": [
+       {
+        "ru": "в январе́",
+        "de": "im Januar"
+       },
+       {
+        "ru": "в ма́рте",
+        "de": "im März"
+       },
+       {
+        "ru": "в ию́ле",
+        "de": "im Juli"
+       },
+       {
+        "ru": "в сентябре́",
+        "de": "im September"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w4",
+     "title": "Noch drei Monate",
+     "letters": [],
+     "words": [
+      "октябрь",
+      "ноябрь",
+      "декабрь",
+      "весна",
+      "лето",
+      "осень",
+      "год",
+      "календарь",
+      "дата"
+     ],
+     "bear": "Die letzten drei und die Jahreszeiten.",
+     "gen": 1
+    },
+    {
+     "id": "w5",
+     "title": "Wann?",
+     "letters": [],
+     "words": [
+      "сегодня",
+      "вчера",
+      "завтра",
+      "сейчас",
+      "утром",
+      "днём",
+      "вечером",
+      "ночью",
+      "всегда"
+     ],
+     "bear": "Heute, gestern, morgen: die Wörter, mit denen du dein Leben erzählst.",
+     "gen": 1
+    },
+    {
+     "id": "w6",
+     "title": "Wie oft?",
+     "letters": [],
+     "words": [
+      "часто",
+      "редко",
+      "иногда",
+      "никогда",
+      "скоро",
+      "давно",
+      "поздно",
+      "рано",
+      "каждый"
+     ],
+     "bear": "Ein bisschen Häufigkeit für jeden Tagesablauf.",
+     "grammar": {
+      "title": "Nie und immer: Doppelte Verneinung",
+      "text": "Im Russischen verneinst du doppelt: Я никогда́ не говорю́ по-неме́цки heißt „Ich spreche nie Deutsch“, wörtlich „nie nicht“. Die Verneinung не darf bei никогда́, никто́, ничего́ nie fehlen.",
+      "examples": [
+       {
+        "ru": "Я никогда́ не опа́здываю.",
+        "de": "Ich komme nie zu spät."
+       },
+       {
+        "ru": "Он ча́сто звони́т.",
+        "de": "Er ruft oft an."
+       },
+       {
+        "ru": "Я иногда́ гуля́ю.",
+        "de": "Ich gehe manchmal spazieren."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w7",
+     "title": "Ein Tag",
+     "letters": [],
+     "words": [
+      "вставать",
+      "завтракать",
+      "обедать",
+      "ужинать",
+      "идти",
+      "приходить",
+      "начинать",
+      "кончать",
+      "ложиться"
+     ],
+     "bear": "Der Tag von früh bis spät: Alles, was du ständig tust.",
+     "gen": 1
+    },
+    {
+     "id": "w8",
+     "title": "Mahlzeiten",
+     "letters": [],
+     "words": [
+      "завтрак",
+      "обед",
+      "ужин",
+      "утро",
+      "полдень",
+      "вечер",
+      "ночь",
+      "сон",
+      "спать"
+     ],
+     "bear": "Frühstück, Mittag, Abend: wann man was isst.",
+     "grammar": {
+      "title": "Verben mit -ся: sich …",
+      "text": "Mit -ся (nach Vokalen -сь) wird ein Verb rückbezüglich: учи́ться (lernen), ложи́ться (sich hinlegen), занима́ться (sich beschäftigen). Die Endung sieht so aus: я учу́сь, ты у́чишься, он у́чится, мы у́чимся, вы у́читесь, они́ у́чатся.",
+      "examples": [
+       {
+        "ru": "я учу́сь, ты у́чишься",
+        "de": "ich lerne, du lernst"
+       },
+       {
+        "ru": "они́ у́чатся",
+        "de": "sie lernen"
+       },
+       {
+        "ru": "Он ложи́тся спать.",
+        "de": "Er legt sich schlafen."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w9",
+     "title": "Mein Tagesablauf",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "ya-vstayu-v-sem-chasov",
+      "ya-zavtrakayu-doma",
+      "potom-ya-idu-na-rabotu",
+      "ya-obedayu-v-kafe",
+      "vecherom-ya-chitayu",
+      "v-odinnadcat-chasov-ya-lozhus-spat"
+     ],
+     "bear": "Wie ein Tag in Nowosibirsk aussieht. Lies den Text mit deinem eigenen Tag im Kopf.",
+     "gen": 1
+    },
+    {
+     "id": "w10",
+     "title": "Uhrzeit",
+     "letters": [],
+     "words": [
+      "полночь",
+      "минута",
+      "секунда",
+      "будильник",
+      "половина",
+      "четверть",
+      "часы",
+      "точно",
+      "опаздывать"
+     ],
+     "bear": "Wie spät ist es? Stunden, Minuten, halb: alles, was zur Uhr gehört.",
+     "grammar": {
+      "title": "Wie spät ist es?",
+      "text": "Сейча́с оди́н час, два часа́, пять часо́в. Wie bei den Rubeln: 1 → час, 2–4 → часа́, ab 5 → часо́в. Mit „halb“ sagst du полови́на und die nächste Stunde: полови́на тре́тьего = halb drei (wörtlich „Hälfte des dritten“). Um wie viel Uhr? в + Akkusativ: в три часа́.",
+      "examples": [
+       {
+        "ru": "Сейча́с оди́н час.",
+        "de": "Es ist ein Uhr."
+       },
+       {
+        "ru": "Сейча́с пять часо́в.",
+        "de": "Es ist fünf Uhr."
+       },
+       {
+        "ru": "в три часа́",
+        "de": "um drei Uhr"
+       },
+       {
+        "ru": "полови́на седьмо́го",
+        "de": "halb sieben"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w11",
+     "title": "Wie spät?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "skazhite-pozhaluysta-kotoryy-chas",
+      "seychas-dva-chasa",
+      "a-vo-skolko-othodit-poezd",
+      "v-tri-chasa-desyat-minut",
+      "spasibo-u-menya-eshchyo-est-vremya",
+      "da-no-ne-opazdyvayte"
+     ],
+     "bear": "Eine kleine Fahrplanauskunft. Der Zug wartet nicht.",
+     "gen": 1
+    },
+    {
+     "id": "w12",
+     "title": "Wetter",
+     "letters": [],
+     "words": [
+      "погода",
+      "солнце",
+      "дождь",
+      "снег",
+      "ветер",
+      "облако",
+      "мороз",
+      "жара",
+      "туман"
+     ],
+     "bear": "Sibirien hat nur zwei Wettersorten: kalt und sehr kalt. Aber lerne alle.",
+     "grammar": {
+      "title": "Wetter ohne Subjekt",
+      "text": "Beim Wetter braucht man oft kein Subjekt: Хо́лодно (es ist kalt), Жа́рко (es ist heiß), Идёт снег (es schneit), Идёт дождь (es regnet). Wörtlich: „Es geht Schnee.“",
+      "examples": [
+       {
+        "ru": "Сего́дня хо́лодно.",
+        "de": "Heute ist es kalt."
+       },
+       {
+        "ru": "Идёт снег.",
+        "de": "Es schneit."
+       },
+       {
+        "ru": "Идёт дождь.",
+        "de": "Es regnet."
+       },
+       {
+        "ru": "Ле́то жа́ркое.",
+        "de": "Der Sommer ist heiß."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w13",
+     "title": "Das Wetterwort",
+     "letters": [],
+     "words": [
+      "холодно",
+      "жарко",
+      "тепло",
+      "прохладно",
+      "солнечно",
+      "ветрено",
+      "градус",
+      "плюс",
+      "минус"
+     ],
+     "bear": "Zwölf Grad, Schnee, Sonne: kleine Wörter für die Temperatur.",
+     "gen": 1
+    },
+    {
+     "id": "w14",
+     "title": "Wetterbericht",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "segodnya-holodno",
+      "idyot-sneg",
+      "minus-pyatnadcat-gradusov",
+      "zavtra-budet-solnechno",
+      "vetra-net",
+      "v-iyule-teplo-i-solnechno",
+      "letom-ya-lyublyu-gulyat",
+      "zimoy-v-sibiri-ochen-holodno"
+     ],
+     "bear": "Ein Wetterbericht, wie ihn Reisende im Radio hören.",
+     "gen": 1
+    },
+    {
+     "id": "w15",
+     "title": "Vergangenheit",
+     "letters": [],
+     "words": [
+      "был",
+      "была",
+      "было",
+      "были",
+      "раньше",
+      "раз",
+      "до",
+      "после",
+      "потом"
+     ],
+     "bear": "Was war, ist leicht: -л, -ла, -ло, -ли. Mehr braucht es nicht.",
+     "grammar": {
+      "title": "Die Vergangenheit",
+      "text": "Für die Vergangenheit hängst du an den Infinitiv ohne -ть ein -л (männlich), -ла (weiblich), -ло (sächlich) oder -ли (Mehrzahl): чита́ть → я чита́л / чита́ла. Das Verb richtet sich nach dem Geschlecht dessen, der spricht.",
+      "examples": [
+       {
+        "ru": "Он чита́л.",
+        "de": "Er las."
+       },
+       {
+        "ru": "Она́ чита́ла.",
+        "de": "Sie las."
+       },
+       {
+        "ru": "Они́ чита́ли.",
+        "de": "Sie lasen."
+       },
+       {
+        "ru": "Я была́ до́ма.",
+        "de": "Ich war zu Hause. (Frau)"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w16",
+     "title": "Gestern",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "vchera-ya-byl-doma",
+      "ya-chital-knigu",
+      "potom-ya-smotrel-film",
+      "ona-rabotala-do-pyati-chasov",
+      "my-obedali-v-kafe",
+      "posle-obeda-oni-gulyali",
+      "bylo-ochen-horosho"
+     ],
+     "bear": "Ein Text über Gestern. Vergangenheit lesen und raten.",
+     "gen": 1
+    },
+    {
+     "id": "w17",
+     "title": "Zukunft",
+     "letters": [],
+     "words": [
+      "буду",
+      "будешь",
+      "будет",
+      "будем",
+      "будут",
+      "планы",
+      "мечта",
+      "возможно",
+      "обязательно"
+     ],
+     "bear": "„Ich werde machen“: Das Futur ist einfacher, als es aussieht.",
+     "grammar": {
+      "title": "Die Zukunft: буду + Infinitiv",
+      "text": "Das Futur ist leicht: я бу́ду, ты бу́дешь, он бу́дет, мы бу́дем, вы бу́дете, они́ бу́дут plus Infinitiv. Я бу́ду чита́ть = Ich werde lesen. (Es gibt auch ein Futur ohne бу́ду, das lernst du später.)",
+      "examples": [
+       {
+        "ru": "Я бу́ду чита́ть.",
+        "de": "Ich werde lesen."
+       },
+       {
+        "ru": "Мы бу́дем рабо́тать.",
+        "de": "Wir werden arbeiten."
+       },
+       {
+        "ru": "За́втра бу́дет снег.",
+        "de": "Morgen wird es schneien."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w18",
+     "title": "Morgen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chto-ty-budesh-delat-zavtra",
+      "zavtra-ya-budu-rabotat-a-ty",
+      "ya-budu-gulyat-v-parke",
+      "horosho-kogda-ty-budesh-doma",
+      "vecherom-pozvoni-mne",
+      "horosho-do-zavtra"
+     ],
+     "bear": "Pläne machen, Verabredungen treffen: Zukunft in der Praxis.",
+     "gen": 1
+    },
+    {
+     "id": "w19",
+     "title": "Datum und Termine",
+     "letters": [],
+     "words": [
+      "первый",
+      "второй",
+      "третий",
+      "четвёртый",
+      "пятый",
+      "последний",
+      "праздник",
+      "рождение",
+      "встреча"
+     ],
+     "bear": "Wie du ein Datum sagst – und wann was passiert.",
+     "gen": 1
+    },
+    {
+     "id": "w20",
+     "title": "Feste und Feiertage",
+     "letters": [],
+     "words": [
+      "рождество",
+      "пирожное",
+      "шампанское",
+      "праздновать",
+      "пожелать",
+      "пригласить",
+      "гости",
+      "вечеринка",
+      "поздравлять"
+     ],
+     "bear": "Zahlen mit -ый? Das sind die Ordnungszahlen. Dazu die schönsten Feiertage.",
+     "grammar": {
+      "title": "Gratulieren und wünschen",
+      "text": "Поздравля́ю! heißt „Ich gratuliere!“. Mit С + Instrumental wünschst du: С днём рожде́ния! (Alles Gute zum Geburtstag!), С Но́вым го́дом! (Frohes neues Jahr!), С Рождество́м! Das ist ein fester Ausdruck.",
+      "examples": [
+       {
+        "ru": "С днём рожде́ния!",
+        "de": "Alles Gute zum Geburtstag!"
+       },
+       {
+        "ru": "С Но́вым го́дом!",
+        "de": "Frohes neues Jahr!"
+       },
+       {
+        "ru": "Поздравля́ю!",
+        "de": "Ich gratuliere!"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "w21",
+     "title": "Einladung",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "privet-u-menya-zavtra-den-rozhdeniya",
+      "pozdravlyayu-skolko-tebe-let",
+      "mne-dvadcat-pyat-prihodi-k-nam-v-gosti",
+      "s-udovolstviem-kogda-mne-priyti",
+      "v-shest-chasov-vechera",
+      "horosho-ya-budu-spasibo"
+     ],
+     "bear": "Eine Einladung zum Geburtstag und die Antwort darauf.",
+     "gen": 1
+    },
+    {
+     "id": "w22",
+     "title": "Eine Postkarte",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "privet-iz-novosibirska",
+      "zdes-ochen-holodno-minus-dvadcat",
+      "no-gorod-krasivyy",
+      "vchera-my-gulyali-v-parke",
+      "zavtra-my-budem-v-teatre",
+      "do-skoroy-vstrechi"
+     ],
+     "bear": "Ein Text zum Abschluss: Eine Postkarte aus Nowosibirsk.",
+     "gen": 1
+    }
+   ],
+   "intro": "Nowosibirsk ist die größte Stadt Sibiriens. Hier lernst du die Uhr, Wochentage, Monate und das Wetter, erzählst von deinem Tag und sprichst über Gestern und Morgen.",
+   "boss": {
+    "name": "Uhrmacher Lew",
+    "emoji": "⏰",
+    "intro": "Uhrmacher Lew hält sein Zifferblatt hoch: „Wann? Wie spät? Wie war's gestern? Zeit ist Geld, Reisender – antworte schnell!“",
+    "win": "Lew zieht seine Uhr auf und nickt zufrieden. „Pünktlich wie die Transsib!“"
+   }
+  },
+  {
+   "id": "krasnojarsk",
+   "name": "Krasnojarsk",
+   "ru": "Красноя́рск",
+   "theme": "Essen & Zuhause",
+   "available": true,
+   "intro": "Krasnojarsk liegt am Jenissei, mitten in der Taiga. Hier wirst du von russischen Gastgebern verwöhnt: Du lernst Speisen, Restaurantbesuche, die Wohnung und wie man Gäste empfängt.",
+   "lessons": [
+    {
+     "id": "kr1",
+     "title": "Kleine Ortswörter",
+     "letters": [],
+     "words": [
+      "около",
+      "рядом",
+      "с",
+      "без",
+      "для",
+      "между",
+      "перед",
+      "на",
+      "под"
+     ],
+     "bear": "Wo, womit, wofür? Kleine Wörter mit großer Wirkung auf jedes Hauptwort.",
+     "grammar": {
+      "title": "Präpositionen bestimmen den Fall",
+      "text": "Nach diesen Wörtern ändert sich das Hauptwort. с (mit) und ме́жду, пе́ред, под (zwischen, vor, unter) brauchen den Instrumental (-ом/-ой). без (ohne), для (für) und о́коло (nahe) brauchen den Genitiv (-а/-я, -ы/-и). на (auf) braucht den Präpositiv bei „wo?“.",
+      "examples": [
+       {
+        "ru": "чай с лимо́ном",
+        "de": "Tee mit Zitrone"
+       },
+       {
+        "ru": "ко́фе без са́хара",
+        "de": "Kaffee ohne Zucker"
+       },
+       {
+        "ru": "пода́рок для ма́мы",
+        "de": "ein Geschenk für Mama"
+       },
+       {
+        "ru": "о́коло вокза́ла",
+        "de": "in der Nähe des Bahnhofs"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "kr2",
+     "title": "Frühstück",
+     "letters": [],
+     "words": [
+      "бутерброд",
+      "сосиски",
+      "омлет",
+      "йогурт",
+      "блины",
+      "варенье",
+      "каша",
+      "творог",
+      "мюсли"
+     ],
+     "bear": "Was in Russland morgens auf den Tisch kommt – und warum man es mag.",
+     "gen": 1
+    },
+    {
+     "id": "kr3",
+     "title": "Getränke",
+     "letters": [],
+     "words": [
+      "компот",
+      "квас",
+      "лимонад",
+      "водка",
+      "коньяк",
+      "мороженое",
+      "лимон",
+      "стакан",
+      "чашка"
+     ],
+     "bear": "Tee, Kwas, Kompott: Hier trinkt man vielseitig.",
+     "gen": 1
+    },
+    {
+     "id": "kr4",
+     "title": "Fleisch und Beilagen",
+     "letters": [],
+     "words": [
+      "свинина",
+      "говядина",
+      "котлета",
+      "пельмени",
+      "пирожки",
+      "гречка",
+      "пюре",
+      "картофель",
+      "икра"
+     ],
+     "bear": "Fleisch, Pelmeni und ein bisschen Kaviar.",
+     "gen": 1
+    },
+    {
+     "id": "kr5",
+     "title": "Obst und Pilze",
+     "letters": [],
+     "words": [
+      "ананас",
+      "апельсин",
+      "груша",
+      "виноград",
+      "арбуз",
+      "клубника",
+      "вишня",
+      "грибы",
+      "свёкла"
+     ],
+     "bear": "Obst, Beeren, Pilze: die Beute jedes sibirischen Sommers.",
+     "gen": 1
+    },
+    {
+     "id": "kr6",
+     "title": "Geschmack",
+     "letters": [],
+     "words": [
+      "вкусный",
+      "сладкий",
+      "солёный",
+      "кислый",
+      "горький",
+      "острый",
+      "перец",
+      "вкус",
+      "аппетит"
+     ],
+     "bear": "Süß, sauer, scharf: Wie schmeckt es?",
+     "grammar": {
+      "title": "Wie schmeckt's?",
+      "text": "Mit вку́сно! sagst du, dass etwas lecker ist. Mit Adjektiv: вку́сный суп (männlich), вку́сная ры́ба (weiblich), вку́сное мя́со (sächlich). Zum Essen wünscht man Прия́тного аппети́та!",
+      "examples": [
+       {
+        "ru": "Вку́сно!",
+        "de": "Lecker!"
+       },
+       {
+        "ru": "Э́то о́чень вку́сный суп.",
+        "de": "Das ist eine sehr leckere Suppe."
+       },
+       {
+        "ru": "Прия́тного аппети́та!",
+        "de": "Guten Appetit!"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "kr7",
+     "title": "Im Restaurant",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-u-vas-est-svobodnyy-stolik",
+      "da-konechno-dlya-skolkih-chelovek",
+      "nas-dvoe",
+      "pozhaluysta-vot-stolik-u-okna",
+      "mozhno-menyu",
+      "vot-menyu-chto-vy-budete-pit",
+      "dve-chashki-chaya-pozhaluysta",
+      "horosho-seychas-prinesu"
+     ],
+     "bear": "Ein Tisch, eine Karte, ein Kellner: die ersten Sätze im Restaurant.",
+     "gen": 1
+    },
+    {
+     "id": "kr8",
+     "title": "Am Tisch",
+     "letters": [],
+     "words": [
+      "официант",
+      "официантка",
+      "столик",
+      "заказ",
+      "чаевые",
+      "вилка",
+      "ложка",
+      "нож",
+      "тарелка"
+     ],
+     "bear": "Alles, was auf einem gedeckten Tisch liegt – und wer bedient.",
+     "gen": 1
+    },
+    {
+     "id": "kr9",
+     "title": "Essen und trinken",
+     "letters": [],
+     "words": [
+      "пить",
+      "кушать",
+      "готовить",
+      "заказать",
+      "попробовать",
+      "предпочитать",
+      "нравиться",
+      "принести",
+      "ждать"
+     ],
+     "bear": "Wichtige Verben: essen, trinken, bestellen, probieren.",
+     "grammar": {
+      "title": "есть und пить: unregelmäßig",
+      "text": "Zwei wichtige Verben ändern sich stark. пить: я пью, ты пьёшь, он пьёт, мы пьём, вы пьёте, они́ пьют. есть („essen“): я ем, ты ешь, он ест, мы еди́м, вы еди́те, они́ едя́т. Du erkennst есть am Zusammenhang: Мы едим суп (essen), У меня есть суп (da ist).",
+      "examples": [
+       {
+        "ru": "я пью чай",
+        "de": "ich trinke Tee"
+       },
+       {
+        "ru": "ты пьёшь ко́фе",
+        "de": "du trinkst Kaffee"
+       },
+       {
+        "ru": "мы еди́м суп",
+        "de": "wir essen Suppe"
+       },
+       {
+        "ru": "они́ едя́т ры́бу",
+        "de": "sie essen Fisch"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "kr10",
+     "title": "Bestellen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chto-vy-mozhete-posovetovat",
+      "u-nas-ochen-vkusnyy-borshch",
+      "horosho-mne-borshch-i-pelmeni",
+      "chto-nibud-na-sladkoe",
+      "da-bliny-s-varenem-pozhaluysta",
+      "horosho-priyatnogo-appetita",
+      "spasibo-ochen-vkusno",
+      "schyot-pozhaluysta"
+     ],
+     "bear": "Eine Bestellung im Restaurant. Mit Appetit lesen!",
+     "gen": 1
+    },
+    {
+     "id": "kr11",
+     "title": "Küche",
+     "letters": [],
+     "words": [
+      "кухня",
+      "холодильник",
+      "плита",
+      "чайник",
+      "кастрюля",
+      "сковорода",
+      "духовка",
+      "посуда",
+      "миска"
+     ],
+     "bear": "In der Küche beginnt jeder Abend. Hier ist alles drin.",
+     "gen": 1
+    },
+    {
+     "id": "kr12",
+     "title": "Die Wohnung",
+     "letters": [],
+     "words": [
+      "квартира",
+      "комната",
+      "спальня",
+      "ванная",
+      "коридор",
+      "балкон",
+      "этаж",
+      "дверь",
+      "окно"
+     ],
+     "bear": "Zimmer, Etagen, Türen: Wie man seine Wohnung beschreibt.",
+     "gen": 1
+    },
+    {
+     "id": "kr13",
+     "title": "Möbel",
+     "letters": [],
+     "words": [
+      "мебель",
+      "кровать",
+      "диван",
+      "кресло",
+      "стул",
+      "полка",
+      "зеркало",
+      "ковёр",
+      "телевизор"
+     ],
+     "bear": "Sofa, Sessel, Regal: Möbel, die man auf jedem Fotoalbum sieht.",
+     "gen": 1
+    },
+    {
+     "id": "kr14",
+     "title": "Meine Wohnung",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "ya-zhivu-v-bolshoy-kvartire",
+      "v-kvartire-tri-komnaty-i-kuhnya",
+      "moya-spalnya-nebolshaya",
+      "v-komnate-est-divan-i-televizor",
+      "na-kuhne-stoit-novyy-holodilnik",
+      "balkon-ochen-svetlyy",
+      "ya-lyublyu-svoy-dom"
+     ],
+     "bear": "Ein Text über eine russische Wohnung. Lies ihn laut.",
+     "gen": 1
+    },
+    {
+     "id": "kr15",
+     "title": "Im Haushalt",
+     "letters": [],
+     "words": [
+      "убирать",
+      "мыть",
+      "стирать",
+      "открыть",
+      "закрыть",
+      "включить",
+      "выключить",
+      "ставить",
+      "класть"
+     ],
+     "bear": "Aufräumen, öffnen, schließen, einschalten: der ganz normale Alltag.",
+     "grammar": {
+      "title": "Befehle: der Imperativ",
+      "text": "Für Befehle und Bitten streichst du die Endung und hängst -й/-и an: Открой! Закрой! Включи! (zu einer Person). Zu mehreren oder höflich kommt -те dazu: Откройте! Закройте! Включите! Mit пожалуйста wird es freundlich.",
+      "examples": [
+       {
+        "ru": "Откро́йте, пожа́луйста, окно́.",
+        "de": "Öffnen Sie bitte das Fenster."
+       },
+       {
+        "ru": "Включи́ телеви́зор!",
+        "de": "Schalte den Fernseher ein!"
+       },
+       {
+        "ru": "Закро́йте дверь!",
+        "de": "Schließen Sie die Tür!"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "kr16",
+     "title": "Beschreibungen",
+     "letters": [],
+     "words": [
+      "чистый",
+      "грязный",
+      "уютный",
+      "светлый",
+      "тёмный",
+      "просторный",
+      "тесный",
+      "высокий",
+      "низкий"
+     ],
+     "bear": "Hell, dunkel, sauber, gemütlich: Wie sieht es in der Wohnung aus?",
+     "grammar": {
+      "title": "Adjektive im Akkusativ",
+      "text": "Wenn ein weibliches Adjektiv das Objekt ist, endet es auf -ую (hart) oder -юю (weich): Я хочу́ большу́ю ко́мнату. Männliche Gegenstände bleiben unverändert: Я хочу́ но́вый дом.",
+      "examples": [
+       {
+        "ru": "Я хочу́ большу́ю ко́мнату.",
+        "de": "Ich möchte ein großes Zimmer."
+       },
+       {
+        "ru": "Он ку́пит но́вую кварти́ру.",
+        "de": "Er wird eine neue Wohnung kaufen."
+       },
+       {
+        "ru": "Я люблю́ све́тлые ко́мнаты.",
+        "de": "Ich liebe helle Zimmer."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "kr17",
+     "title": "Zu Gast",
+     "letters": [],
+     "words": [
+      "хозяин",
+      "хозяйка",
+      "приглашение",
+      "входить",
+      "садиться",
+      "угощать",
+      "угощение",
+      "туфли",
+      "полотенце"
+     ],
+     "bear": "Gastgeber, Einladung, Schuhe aus: so geht es bei Russen zu Hause zu.",
+     "gen": 1
+    },
+    {
+     "id": "kr18",
+     "title": "Bei Freunden",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "dobro-pozhalovat-vhodite-pozhaluysta",
+      "spasibo-za-priglashenie-vot-cvety",
+      "kakie-krasivye-cvety-snimayte-tufli",
+      "horosho-u-vas-ochen-uyutnaya-kvartira",
+      "sadites-za-stol",
+      "kak-vkusno-pahnet",
+      "ugoshchaytes",
+      "spasibo-vsyo-ochen-vkusno"
+     ],
+     "bear": "Ein Besuch bei der Familie. Ein bisschen Gastfreundschaft schadet nie.",
+     "gen": 1
+    },
+    {
+     "id": "kr19",
+     "title": "Zubereiten",
+     "letters": [],
+     "words": [
+      "рецепт",
+      "варить",
+      "жарить",
+      "печь",
+      "резать",
+      "смешать",
+      "добавить",
+      "готовый",
+      "сырой"
+     ],
+     "bear": "Schneiden, braten, kochen: ein Rezept in neun Wörtern.",
+     "gen": 1
+    },
+    {
+     "id": "kr20",
+     "title": "Ein Rezept",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "segodnya-ya-gotovlyu-borshch",
+      "snachala-ya-rezhu-kapustu-i-morkov",
+      "potom-ya-varyu-myaso",
+      "potom-ya-dobavlyayu-sveklu",
+      "borshch-gotov-cherez-chas",
+      "podayu-ego-so-smetanoy",
+      "priyatnogo-appetita"
+     ],
+     "bear": "Wie man einen Borschtsch kocht: das Rezept als kleiner Text.",
+     "gen": 1
+    },
+    {
+     "id": "kr21",
+     "title": "Wem? Dativ",
+     "letters": [],
+     "words": [
+      "тебе",
+      "ему",
+      "ей",
+      "нам",
+      "им",
+      "кому",
+      "лет",
+      "нравится",
+      "интересно"
+     ],
+     "bear": "Dem Menschen, dem etwas gefällt, gibt man den Dativ.",
+     "grammar": {
+      "title": "Der Dativ: wem?",
+      "text": "Beim Dativ („wem?“) lautet die Pronomen-Reihe: мне, тебе́, ему́, ей, нам, вам, им. Mit ihm bildest du viele Sätze: Мне нра́вится го́род (Mir gefällt die Stadt), Мне хо́лодно (Mir ist kalt), Мне два́дцать пять лет (Ich bin 25). Du sagst nie „ich bin 25“, sondern „mir 25 Jahre“.",
+      "examples": [
+       {
+        "ru": "Мне нра́вится чай.",
+        "de": "Mir gefällt der Tee."
+       },
+       {
+        "ru": "Ему́ хо́лодно.",
+        "de": "Ihm ist kalt."
+       },
+       {
+        "ru": "Ей два́дцать лет.",
+        "de": "Sie ist zwanzig."
+       },
+       {
+        "ru": "Нам интере́сно.",
+        "de": "Wir finden es interessant."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "kr22",
+     "title": "Gefällt es dir?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "tebe-nravitsya-etot-gorod",
+      "da-mne-ochen-nravitsya-on-krasivyy",
+      "a-chto-tebe-nravitsya-bolshe-vsego",
+      "mne-nravyatsya-lyudi-i-eda",
+      "mne-tozhe-emu-tozhe-nravitsya",
+      "a-ey",
+      "ey-ne-ochen-ey-holodno"
+     ],
+     "bear": "Über Geschmack lässt sich streiten. Auf Russisch ganz leicht.",
+     "gen": 1
+    },
+    {
+     "id": "kr23",
+     "title": "Im Speisewagen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "vnimanie-restoran-vagon-otkryvaetsya",
+      "segodnya-v-menyu-borshch-pelmeni-i-bliny",
+      "goryachiy-chay-besplatno",
+      "zakaz-prinimaet-oficiantka",
+      "oplata-nalichnymi-ili-kartoy",
+      "priyatnogo-appetita-2"
+     ],
+     "bear": "Ansagen im Speisewagen. Und dann ab zum Essen.",
+     "gen": 1
+    }
+   ],
+   "gen": 1,
+   "boss": {
+    "name": "Koch Sergej",
+    "emoji": "🍳",
+    "intro": "Koch Sergej schwingt seinen Kochlöffel: „Was auf den Tisch kommt, muss man beim Namen nennen können! Bestelle richtig, Reisender!“",
+    "win": "Sergej drückt dir einen Teller Pelmeni in die Hand. „Gut gemacht. Setz dich, iss, lerne weiter.“"
+   }
+  },
+  {
+   "id": "irkutsk",
+   "name": "Irkutsk",
+   "ru": "Ирку́тск",
+   "theme": "Am Baikalsee",
+   "available": true,
+   "lessons": [
+    {
+     "id": "i1",
+     "title": "Natur",
+     "letters": [],
+     "words": [
+      "природа",
+      "лес",
+      "река",
+      "озеро",
+      "небо",
+      "звезда",
+      "трава",
+      "дерево",
+      "поле"
+     ],
+     "bear": "Wald, Fluss, See: die großen Wörter der sibirischen Landschaft.",
+     "gen": 1
+    },
+    {
+     "id": "i2",
+     "title": "Der Baikal",
+     "letters": [],
+     "words": [
+      "байкал",
+      "глубокий",
+      "глубина",
+      "берег",
+      "волна",
+      "лёд",
+      "остров",
+      "вид",
+      "дно"
+     ],
+     "bear": "Ein See, so groß wie ein Meer, und so klar, dass man bis auf den Grund schauen kann.",
+     "gen": 1
+    },
+    {
+     "id": "i3",
+     "title": "Haustiere",
+     "letters": [],
+     "words": [
+      "животное",
+      "лошадь",
+      "корова",
+      "свинья",
+      "овца",
+      "коза",
+      "птица",
+      "мышь",
+      "петух"
+     ],
+     "bear": "Tiere auf dem Bauernhof. Der Bär sagt: Nur die Hühner sind nicht beleidigt.",
+     "gen": 1
+    },
+    {
+     "id": "i4",
+     "title": "Wilde Tiere",
+     "letters": [],
+     "words": [
+      "медведь",
+      "волк",
+      "лиса",
+      "заяц",
+      "олень",
+      "белка",
+      "орёл",
+      "нерпа",
+      "рысь"
+     ],
+     "bear": "Fuchs, Hase, Wolf – und ein Bär. Das ist fast ein Verwandter vom Bären im Spiegel.",
+     "grammar": {
+      "title": "Das Objekt, wenn es lebt",
+      "text": "Bei Lebewesen (männlich) entspricht der Akkusativ dem Genitiv: Я ви́жу медве́дя (nicht медве́дь), Он лю́бит во́лка. Bei weiblichen Wörtern gilt die normale Endung: Я ви́жу лису́. Gegenstände bleiben wie im Wörterbuch: Я ви́жу дом.",
+      "examples": [
+       {
+        "ru": "Я ви́жу медве́дя.",
+        "de": "Ich sehe einen Bären."
+       },
+       {
+        "ru": "Он ви́дит за́йца.",
+        "de": "Er sieht einen Hasen."
+       },
+       {
+        "ru": "Мы ви́дим лису́.",
+        "de": "Wir sehen einen Fuchs."
+       },
+       {
+        "ru": "Я ви́жу дом.",
+        "de": "Ich sehe ein Haus."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "i5",
+     "title": "Farben",
+     "letters": [],
+     "words": [
+      "красный",
+      "синий",
+      "зелёный",
+      "жёлтый",
+      "белый",
+      "чёрный",
+      "серый",
+      "голубой",
+      "цвет"
+     ],
+     "bear": "Sieben Farben, die du jeden Tag brauchst. Der Baikal ist blau.",
+     "grammar": {
+      "title": "си́ний: Adjektive auf -ний",
+      "text": "Bei си́ний, после́дний, ли́шний wird die weibliche Form -яя, die sächliche -ее, die Mehrzahl -ие: си́няя ша́пка, си́нее не́бо, си́ние глаза́. Alle Farbadjektive passen sich dem Hauptwort an: кра́сная ма́рка, бе́лое молоко́.",
+      "examples": [
+       {
+        "ru": "си́нее не́бо",
+        "de": "blauer Himmel"
+       },
+       {
+        "ru": "кра́сная ша́пка",
+        "de": "rote Mütze"
+       },
+       {
+        "ru": "бе́лый снег",
+        "de": "weißer Schnee"
+       },
+       {
+        "ru": "зелёные дере́вья",
+        "de": "grüne Bäume"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "i6",
+     "title": "Noch mehr Farben",
+     "letters": [],
+     "words": [
+      "розовый",
+      "оранжевый",
+      "фиолетовый",
+      "коричневый",
+      "золотой",
+      "серебряный",
+      "радуга",
+      "краска",
+      "яркий"
+     ],
+     "bear": "Rosa, Orange, Violett: die Farbpalette für Ausgeschlafene.",
+     "gen": 1
+    },
+    {
+     "id": "i7",
+     "title": "Farben beschreiben",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "nebo-sinee-a-trava-zelyonaya",
+      "u-menya-krasnaya-shapka",
+      "eto-belyy-sneg",
+      "eyo-glaza-golubye",
+      "moy-dom-zhyoltyy",
+      "kakogo-cveta-tvoy-sharf",
+      "on-chyornyy-a-shapka-seraya",
+      "mne-nravitsya-korichnevyy-cvet"
+     ],
+     "bear": "Welche Farbe hat was? Eine Runde Beschreibungen.",
+     "gen": 1
+    },
+    {
+     "id": "i8",
+     "title": "Körper",
+     "letters": [],
+     "words": [
+      "лицо",
+      "глаз",
+      "волосы",
+      "нос",
+      "ухо",
+      "голова",
+      "нога",
+      "шея",
+      "спина"
+     ],
+     "bear": "Kopf, Nase, Ohren: ein kurzer Spaziergang vom Scheitel bis zur Sohle.",
+     "gen": 1
+    },
+    {
+     "id": "i9",
+     "title": "Charakter",
+     "letters": [],
+     "words": [
+      "умный",
+      "весёлый",
+      "ленивый",
+      "сильный",
+      "спокойный",
+      "серьёзный",
+      "вежливый",
+      "смешной",
+      "скучный"
+     ],
+     "bear": "Klug, lustig, faul: Wie ist jemand?",
+     "gen": 1
+    },
+    {
+     "id": "i10",
+     "title": "Vergleichen",
+     "letters": [],
+     "words": [
+      "больше",
+      "меньше",
+      "лучше",
+      "хуже",
+      "быстрее",
+      "теплее",
+      "холоднее",
+      "чем",
+      "самый"
+     ],
+     "bear": "Größer, besser, schneller: Mit diesen Wörtern vergleichst du alles.",
+     "grammar": {
+      "title": "Vergleichen: -ее und чем",
+      "text": "Den Komparativ bildest du mit -ее (быстре́е, тепле́е, холодне́е). Danach folgt чем („als“): Он быстре́е, чем я. Unregelmäßig sind бо́льше, ме́ньше, лу́чше, ху́же. Der Superlativ geht mit са́мый: са́мый глубо́кий (der tiefste).",
+      "examples": [
+       {
+        "ru": "Он быстре́е, чем я.",
+        "de": "Er ist schneller als ich."
+       },
+       {
+        "ru": "Здесь хо́лодно, там холодне́е.",
+        "de": "Hier ist es kalt, dort kälter."
+       },
+       {
+        "ru": "Э́то лу́чше.",
+        "de": "Das ist besser."
+       },
+       {
+        "ru": "са́мое глубо́кое о́зеро",
+        "de": "der tiefste See"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "i11",
+     "title": "Der Baikal",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "baykal-samoe-glubokoe-ozero-v-mire",
+      "on-ochen-chistyy-i-holodnyy",
+      "zimoy-na-baykale-lyod",
+      "lyod-goluboy-i-prozrachnyy",
+      "letom-voda-tozhe-ochen-holodnaya",
+      "zdes-zhivyot-nerpa",
+      "v-ozere-mnogo-ryby",
+      "eto-samoe-krasivoe-mesto-v-sibiri"
+     ],
+     "bear": "Ein kleiner Text über den Baikal. Lies ihn laut und stolz.",
+     "gen": 1
+    },
+    {
+     "id": "i12",
+     "title": "Wanderung",
+     "letters": [],
+     "words": [
+      "поход",
+      "экскурсия",
+      "тропа",
+      "палатка",
+      "рюкзак",
+      "фонарь",
+      "костёр",
+      "пикник",
+      "компас"
+     ],
+     "bear": "Rucksack, Zelt, Lagerfeuer: alles, was ein Ausflug braucht.",
+     "gen": 1
+    },
+    {
+     "id": "i13",
+     "title": "Fortbewegung",
+     "letters": [],
+     "words": [
+      "ехать",
+      "ездить",
+      "плыть",
+      "лететь",
+      "ходить",
+      "бегать",
+      "плавать",
+      "фотографировать",
+      "кататься"
+     ],
+     "bear": "Gehen, fahren, fliegen, schwimmen: die Verben der Bewegung.",
+     "grammar": {
+      "title": "Gehen: идти́ und ходи́ть",
+      "text": "Für „gehen“ gibt es zwei Verben: идти́ (jetzt, in eine Richtung: Я иду́ в магази́н) und ходи́ть (öfter oder hin und zurück: Я хожу́ в шко́лу ка́ждый день). Mit „fahren“ genauso: е́хать (ein Ziel) und е́здить (öfter).",
+      "examples": [
+       {
+        "ru": "Я иду́ в магази́н.",
+        "de": "Ich gehe jetzt in den Laden."
+       },
+       {
+        "ru": "Я хожу́ в шко́лу ка́ждый день.",
+        "de": "Ich gehe jeden Tag zur Schule."
+       },
+       {
+        "ru": "Мы е́дем в Москву́.",
+        "de": "Wir fahren nach Moskau."
+       },
+       {
+        "ru": "Мы е́здим в Москву́ ча́сто.",
+        "de": "Wir fahren oft nach Moskau."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "i14",
+     "title": "Ausflug zum See",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "kuda-my-edem-zavtra",
+      "na-ozero-my-budem-gulyat-i-plavat",
+      "chto-mne-vzyat-s-soboy",
+      "kurtku-shapku-i-fonar",
+      "ya-vozmu-ryukzak-i-palatku",
+      "horosho-my-vyedem-v-sem-chasov",
+      "pogoda-budet-horoshaya",
+      "da-zavtra-budet-solnechno"
+     ],
+     "bear": "Morgen geht's zum Baikal. Der Bär packt schon.",
+     "gen": 1
+    },
+    {
+     "id": "i15",
+     "title": "Richtungen",
+     "letters": [],
+     "words": [
+      "север",
+      "восток",
+      "запад",
+      "налево",
+      "направо",
+      "прямо",
+      "далеко",
+      "близко",
+      "вокруг"
+     ],
+     "bear": "Norden, Süden, links, rechts: Orientierung unter freiem Himmel.",
+     "gen": 1
+    },
+    {
+     "id": "i16",
+     "title": "Die Stadt Irkutsk",
+     "letters": [],
+     "words": [
+      "сибирь",
+      "ангара",
+      "улица",
+      "набережная",
+      "церковь",
+      "собор",
+      "площадь",
+      "памятник",
+      "история"
+     ],
+     "bear": "Eine Stadt an der Angara: Plätze, Kirchen und alte Holzhäuser.",
+     "gen": 1
+    },
+    {
+     "id": "i17",
+     "title": "Spaziergang durch Irkutsk",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "irkutsk-staryy-sibirskiy-gorod",
+      "on-stoit-na-reke-angare",
+      "v-centre-est-krasivaya-cerkov",
+      "my-gulyaem-po-naberezhnoy",
+      "na-ploshchadi-stoit-pamyatnik",
+      "zdes-mnogo-staryh-derevyannyh-domov",
+      "eto-ochen-interesnaya-istoriya"
+     ],
+     "bear": "Ein Text über die Stadt. Lies mit, wie ein Stadtführer.",
+     "gen": 1
+    },
+    {
+     "id": "i18",
+     "title": "Mehrzahl",
+     "letters": [],
+     "words": [
+      "города",
+      "дома",
+      "леса",
+      "острова",
+      "берега",
+      "горы",
+      "озёра",
+      "глаза",
+      "волны"
+     ],
+     "bear": "Nicht mehr nur eins: die Mehrzahl, mit allen kleinen Tücken.",
+     "grammar": {
+      "title": "Mehrzahl",
+      "text": "Die Mehrzahl bildest du meist so: männlich und weiblich -ы/-и (го́ры, кни́ги, лю́ди), sächlich -а/-я (о́кна, моря́). Manche Wörter sind eigenwillig, vor allem männliche mit betontem -а: го́род → города́, дом → дома́, лес → леса́. Auch друг → друзья́ und ребёнок → де́ти.",
+      "examples": [
+       {
+        "ru": "го́род, города́",
+        "de": "Stadt, Städte"
+       },
+       {
+        "ru": "дом, дома́",
+        "de": "Haus, Häuser"
+       },
+       {
+        "ru": "о́зеро, озёра",
+        "de": "See, Seen"
+       },
+       {
+        "ru": "кни́га, кни́ги",
+        "de": "Buch, Bücher"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "i19",
+     "title": "Fisch und Boot",
+     "letters": [],
+     "words": [
+      "омуль",
+      "рыбак",
+      "ловить",
+      "сеть",
+      "удилка",
+      "лодка",
+      "корабль",
+      "пристань",
+      "пароход"
+     ],
+     "bear": "Boote, Schiffe, Fischer: alles, was auf dem Wasser fährt.",
+     "grammar": {
+      "title": "Womit fahren? – на + Präpositiv",
+      "text": "Mit Verkehrsmitteln sagst du на und den Präpositiv: на по'езде, на ло'дке, на авто'бусе. Und mit der Füße? Идти́ пешко́м („zu Fuß“). Der Instrumental (-ом/-ой) kommt bei с („mit jemandem“).",
+      "examples": [
+       {
+        "ru": "на по́езде",
+        "de": "mit dem Zug"
+       },
+       {
+        "ru": "на ло́дке",
+        "de": "mit dem Boot"
+       },
+       {
+        "ru": "на авто́бусе",
+        "de": "mit dem Bus"
+       },
+       {
+        "ru": "идти́ пешко́м",
+        "de": "zu Fuß gehen"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "i20",
+     "title": "Auf dem Boot",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "my-plyvyom-na-lodke",
+      "da-rybak-zhdyot-nas-u-pristani",
+      "zdes-mnogo-omulya",
+      "da-eto-samaya-vkusnaya-ryba-baykala",
+      "a-mozhno-lovit-rybu",
+      "da-no-ostorozhno-lodka-ne-bolshaya",
+      "mne-ochen-nravitsya-eto-mesto"
+     ],
+     "bear": "Eine Bootsfahrt mit einem Fischer. Und mit viel Omul.",
+     "gen": 1
+    },
+    {
+     "id": "i21",
+     "title": "Schilder und Verbote",
+     "letters": [],
+     "words": [
+      "опасно",
+      "осторожно",
+      "запрещено",
+      "разрешено",
+      "вход",
+      "выход",
+      "проход",
+      "тупик",
+      "платный"
+     ],
+     "bear": "Schilder am See: Was ist erlaubt, was nicht?",
+     "gen": 1
+    },
+    {
+     "id": "i22",
+     "title": "Schilder am See",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "vhod-besplatnyy",
+      "vhod-zapreshchyon",
+      "ostorozhno-lyod",
+      "kupatsya-zapreshcheno",
+      "razreshaetsya-fotografirovat",
+      "platnyy-vhod",
+      "vyhod-tam"
+     ],
+     "bear": "Ein Rundgang entlang der Schilder am Baikalufer.",
+     "gen": 1
+    }
+   ],
+   "intro": "Irkutsk liegt nahe dem Baikal, dem tiefsten See der Erde. Hier lernst du Natur, Tiere, Farben, Beschreibungen und Vergleiche, dazu Ausflüge und Wegbeschreibungen.",
+   "boss": {
+    "name": "Fischer Anton",
+    "emoji": "🎣",
+    "intro": "Fischer Anton wirft seine Angel aus: „Wer Baikal-Omul will, muss Russisch können. Beschreibe, vergleiche, antworte – ohne Köder gibt es keine Fahrkarte.“",
+    "win": "Anton zieht einen glänzenden Omul aus dem Eimer und reicht ihn dir. „Du hast dir den Fang verdient!“"
+   }
+  },
+  {
+   "id": "ulan-ude",
+   "name": "Ulan-Ude",
+   "ru": "Улан-Удэ́",
+   "theme": "Gespräche & Gesundheit",
+   "available": true,
+   "lessons": [
+    {
+     "id": "u1",
+     "title": "Hobbys",
+     "letters": [],
+     "words": [
+      "хобби",
+      "музыка",
+      "спорт",
+      "кино",
+      "теннис",
+      "рисовать",
+      "танцевать",
+      "петь",
+      "шахматы"
+     ],
+     "bear": "Wer nur arbeitet, spricht nur über Arbeit. Hier hast du Stoff für Gespräche.",
+     "gen": 1
+    },
+    {
+     "id": "u2",
+     "title": "Interessen",
+     "letters": [],
+     "words": [
+      "увлечение",
+      "интересоваться",
+      "заниматься",
+      "собирать",
+      "путешествовать",
+      "уметь",
+      "развлечение",
+      "коллекция",
+      "фотография"
+     ],
+     "bear": "Mögen, sich interessieren, sammeln: Wie du über deine Leidenschaften sprichst.",
+     "grammar": {
+      "title": "Gern tun: люби́ть + Infinitiv",
+      "text": "Mit люби́ть („gern tun“) und Infinitiv sagst du, was du magst: Я люблю́ чита́ть (Ich lese gern). Für „sich interessieren für“ und „sich beschäftigen mit“ brauchst du den Instrumental: Я интересу́юсь му́зыкой, Я занима́юсь спо́ртом. Die Endung -ой/-ом wird später ausführlich erklärt.",
+      "examples": [
+       {
+        "ru": "Я люблю́ чита́ть.",
+        "de": "Ich lese gern."
+       },
+       {
+        "ru": "Я интересу́юсь му́зыкой.",
+        "de": "Ich interessiere mich für Musik."
+       },
+       {
+        "ru": "Он занима́ется спо́ртом.",
+        "de": "Er treibt Sport."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "u3",
+     "title": "Was machst du gern?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chto-ty-lyubish-delat-v-svobodnoe-vremya",
+      "ya-lyublyu-muzyku-i-tancevat-a-ty",
+      "ya-zanimayus-sportom-i-chitayu",
+      "ty-chasto-hodish-v-kino",
+      "da-kazhduyu-nedelyu",
+      "ya-tozhe-lyublyu-kino-poydyom-vmeste"
+     ],
+     "bear": "Ein Gespräch über Freizeit und Vorlieben.",
+     "gen": 1
+    },
+    {
+     "id": "u4",
+     "title": "Gefühle",
+     "letters": [],
+     "words": [
+      "счастливый",
+      "грустный",
+      "сердитый",
+      "удивлённый",
+      "волноваться",
+      "бояться",
+      "скучать",
+      "радоваться",
+      "чувствовать"
+     ],
+     "bear": "Fröhlich, wütend, nervös: Wie ist deine Stimmung?",
+     "gen": 1
+    },
+    {
+     "id": "u5",
+     "title": "Gesundheit",
+     "letters": [],
+     "words": [
+      "болеть",
+      "боль",
+      "горло",
+      "живот",
+      "зуб",
+      "температура",
+      "насморк",
+      "кашель",
+      "больной"
+     ],
+     "bear": "Kopf, Bauch, Hals: Wenn der Körper protestiert.",
+     "grammar": {
+      "title": "Es tut weh: у меня́ боли́т …",
+      "text": "Für Schmerzen sagst du у меня́ боли́т und den schmerzenden Körperteil: У меня́ боли́т голова́ („bei mir schmerzt der Kopf“). Bei Mehrzahl: У меня́ боля́т глаза́. Die Frage lautet Что у вас боли́т?",
+      "examples": [
+       {
+        "ru": "У меня́ боли́т голова́.",
+        "de": "Ich habe Kopfschmerzen."
+       },
+       {
+        "ru": "У меня́ боли́т живо́т.",
+        "de": "Ich habe Bauchschmerzen."
+       },
+       {
+        "ru": "У меня́ боля́т глаза́.",
+        "de": "Mir tun die Augen weh."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "u6",
+     "title": "Beim Arzt",
+     "letters": [],
+     "words": [
+      "больница",
+      "поликлиника",
+      "лекарство",
+      "таблетка",
+      "здоровье",
+      "лечить",
+      "капли",
+      "мазь",
+      "болезнь"
+     ],
+     "bear": "Krankenhaus, Medizin, Rezept: Was du im Notfall brauchst.",
+     "gen": 1
+    },
+    {
+     "id": "u7",
+     "title": "Beim Arzt",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-doktor-u-menya-bolit-golova",
+      "kak-davno-u-vas-bolit-golova",
+      "uzhe-dva-dnya-i-u-menya-temperatura",
+      "otkroyte-rot-pozhaluysta-u-vas-prostuda",
+      "chto-mne-delat",
+      "peyte-chay-i-prinimayte-tabletki",
+      "ne-rabotayte-tri-dnya",
+      "spasibo-do-svidaniya-2"
+     ],
+     "bear": "Ein Termin bei der Ärztin. Der Bär hält die Daumen.",
+     "gen": 1
+    },
+    {
+     "id": "u8",
+     "title": "Telefon",
+     "letters": [],
+     "words": [
+      "телефон",
+      "позвонить",
+      "трубка",
+      "сообщение",
+      "ответить",
+      "алло",
+      "слышно",
+      "мобильный",
+      "зарядка"
+     ],
+     "bear": "Hallo, wer spricht? Alles, was am Handy gebraucht wird.",
+     "gen": 1
+    },
+    {
+     "id": "u9",
+     "title": "Am Telefon",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "allo-eto-anna",
+      "da-eto-ya-kto-govorit",
+      "eto-pyotr-ya-zvonyu-iz-irkutska",
+      "privet-pyotr-tebya-ploho-slyshno",
+      "podozhdi-minutu-seychas-luchshe",
+      "da-teper-horosho-kak-dela",
+      "spasibo-horosho-ya-pozvonyu-tebe-zavtra",
+      "horosho-poka"
+     ],
+     "bear": "Ein Telefongespräch über viele Kilometer.",
+     "gen": 1
+    },
+    {
+     "id": "u10",
+     "title": "Computer und Netz",
+     "letters": [],
+     "words": [
+      "компьютер",
+      "интернет",
+      "сайт",
+      "пароль",
+      "ноутбук",
+      "программа",
+      "файл",
+      "приложение",
+      "ссылка"
+     ],
+     "bear": "Ohne Netz geht heute nichts. Auch nicht in Sibirien.",
+     "gen": 1
+    },
+    {
+     "id": "u11",
+     "title": "Zusammen",
+     "letters": [],
+     "words": [
+      "вместе",
+      "сам",
+      "вдвоём",
+      "компания",
+      "встречаться",
+      "знакомый",
+      "приятель",
+      "общаться",
+      "дружить"
+     ],
+     "bear": "Mit wem? Mit dir, mit ihr, mit uns. Der Instrumental macht's.",
+     "grammar": {
+      "title": "Der Instrumental: mit wem?",
+      "text": "Nach с („mit“) und bei Fahrzeugen und Berufen steht der Instrumental: männlich/sächlich -ом/-ем (с дру́гом, с бра́том), weiblich -ой/-ей (с подру́гой, с ма́мой), Mehrzahl -ами/-ями. Pronomen: со мной, с тобой, с ним, с ней, с на́ми, с ва́ми, с ни́ми.",
+      "examples": [
+       {
+        "ru": "с дру́гом",
+        "de": "mit einem Freund"
+       },
+       {
+        "ru": "с подру́гой",
+        "de": "mit einer Freundin"
+       },
+       {
+        "ru": "со мной, с тобо́й",
+        "de": "mit mir, mit dir"
+       },
+       {
+        "ru": "с ни́ми",
+        "de": "mit ihnen"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "u12",
+     "title": "Verabredung",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chto-ty-delaesh-v-subbotu",
+      "ya-idu-v-kino-s-podrugoy",
+      "kakoy-film",
+      "novyy-russkiy-film",
+      "a-mozhno-mne-s-vami",
+      "konechno-vstretimsya-v-shest-chasov-u-kinote",
+      "dogovorilis"
+     ],
+     "bear": "Am Samstag treffen wir uns. Alles zum Verabreden.",
+     "gen": 1
+    },
+    {
+     "id": "u13",
+     "title": "Kultur",
+     "letters": [],
+     "words": [
+      "концерт",
+      "балет",
+      "опера",
+      "выставка",
+      "картина",
+      "художник",
+      "спектакль",
+      "артист",
+      "фестиваль"
+     ],
+     "bear": "Oper, Ballett, Ausstellung: ein Abend für Kulturliebhaber.",
+     "gen": 1
+    },
+    {
+     "id": "u14",
+     "title": "Verabreden und absagen",
+     "letters": [],
+     "words": [
+      "предложить",
+      "согласиться",
+      "отказаться",
+      "договориться",
+      "встретиться",
+      "опоздать",
+      "перенести",
+      "пойти",
+      "прийти"
+     ],
+     "bear": "Zusagen, absagen, verschieben: wie man höflich bleibt. Und die Sache mit dem Aspekt.",
+     "grammar": {
+      "title": "Zwei Verben für eins: der Aspekt",
+      "text": "Viele russische Verben gibt es doppelt: das unvollendete (де́лать, чита́ть) für Dauer und Wiederholung und das vollendete (сде́лать, прочита́ть) für ein Ergebnis. Я чита́л кни́гу = Ich las das Buch (Dauer). Я прочита́л кни́гу = Ich habe es zu Ende gelesen. Beim Lernen sammelst du beide Formen als Paar.",
+      "examples": [
+       {
+        "ru": "чита́ть, прочита́ть",
+        "de": "lesen, durchlesen"
+       },
+       {
+        "ru": "де́лать, сде́лать",
+        "de": "machen, fertigmachen"
+       },
+       {
+        "ru": "Я чита́л кни́гу.",
+        "de": "Ich las ein Buch."
+       },
+       {
+        "ru": "Я прочита́л кни́гу.",
+        "de": "Ich habe das Buch gelesen."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "u15",
+     "title": "Wir gehen aus",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "v-subbotu-my-idyom-v-teatr",
+      "my-smotrim-balet",
+      "bilety-stoyat-dve-tysyachi-rubley",
+      "my-vstrechaemsya-u-vhoda-v-shest-chasov",
+      "posle-spektaklya-my-idyom-v-kafe",
+      "ya-ochen-rad-chto-my-vmeste"
+     ],
+     "bear": "Ein Abend im Theater. Ein Text, der dich zum Mitgehen einlädt.",
+     "gen": 1
+    },
+    {
+     "id": "u16",
+     "title": "Verwandtschaft",
+     "letters": [],
+     "words": [
+      "дядя",
+      "племянник",
+      "внук",
+      "внучка",
+      "родственник",
+      "жених",
+      "невеста",
+      "свадьба",
+      "юбилей"
+     ],
+     "bear": "Onkel, Neffen, Enkel: die Familie wird größer.",
+     "gen": 1
+    },
+    {
+     "id": "u17",
+     "title": "Meine Familie",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "u-tebya-bolshaya-semya",
+      "da-u-menya-est-brat-sestra-i-dva-plemyannika",
+      "a-gde-zhivut-tvoi-roditeli",
+      "oni-zhivut-v-derevne-moy-dedushka-tozhe-tam",
+      "ty-chasto-ih-vidish",
+      "raz-v-mesyac-letom-ya-ezzhu-k-nim-na-nedelyu",
+      "kak-zdorovo"
+     ],
+     "bear": "Ein Gespräch über Familie. In Russland ein Dauerthema.",
+     "gen": 1
+    },
+    {
+     "id": "u18",
+     "title": "Lernen",
+     "letters": [],
+     "words": [
+      "учёба",
+      "ученик",
+      "школьник",
+      "предмет",
+      "оценка",
+      "задание",
+      "объяснить",
+      "повторить",
+      "запомнить"
+     ],
+     "bear": "Schule und Studium: Wörter für alle, die gern Fragen stellen.",
+     "gen": 1
+    },
+    {
+     "id": "u19",
+     "title": "Wenn und weil",
+     "letters": [],
+     "words": [
+      "если",
+      "потому",
+      "поэтому",
+      "хотя",
+      "пока",
+      "чтобы",
+      "тогда",
+      "затем",
+      "однако"
+     ],
+     "bear": "Wenn, weil, obwohl: die kleinen Wörter, die Sätze zusammenhalten.",
+     "grammar": {
+      "title": "Weil, wenn, damit",
+      "text": "Gründe gibst du mit потому́ что („weil“): Я до́ма, потому́ что бо́лен. Mit поэ́тому („deshalb“) beschreibst du die Folge. е́сли heißt „wenn/falls“, что́бы „damit“ oder „um zu“: Я учу́ ру́сский, что́бы чита́ть.",
+      "examples": [
+       {
+        "ru": "Я до́ма, потому́ что я бо́лен.",
+        "de": "Ich bin zu Hause, weil ich krank bin."
+       },
+       {
+        "ru": "Е́сли хо́лодно, я до́ма.",
+        "de": "Wenn es kalt ist, bin ich zu Hause."
+       },
+       {
+        "ru": "Я учу́ ру́сский, что́бы чита́ть.",
+        "de": "Ich lerne Russisch, um zu lesen."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "u20",
+     "title": "Meinungen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "tebe-nravitsya-zhit-v-gorode",
+      "da-potomu-chto-zdes-mnogo-vozmozhnostey",
+      "a-ya-lyublyu-derevnyu-hotya-tam-skuchno",
+      "esli-hochesh-poezzhay-tuda-letom",
+      "navernoe-ty-prav",
+      "po-moemu-da"
+     ],
+     "bear": "Wer hat recht? Argumente mit Wenn und Weil.",
+     "gen": 1
+    },
+    {
+     "id": "u21",
+     "title": "Meinung sagen",
+     "letters": [],
+     "words": [
+      "мнение",
+      "согласен",
+      "прав",
+      "правда",
+      "неправда",
+      "по-моему",
+      "наверное",
+      "конечно",
+      "разумеется"
+     ],
+     "bear": "Ja, nein, vielleicht: wie du eine Meinung äußerst.",
+     "gen": 1
+    },
+    {
+     "id": "u22",
+     "title": "Abschied von Ulan-Ude",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "ulica-lenina-zdes-samaya-krasivaya",
+      "ulan-ude-stolica-buryatii",
+      "zdes-zhivut-russkie-i-buryaty",
+      "v-buddiyskom-hrame-ochen-spokoyno",
+      "ya-pyu-goryachiy-chay-s-molokom",
+      "mne-ochen-nravitsya-ulan-ude",
+      "do-svidaniya-ulan-ude"
+     ],
+     "bear": "Ein Text zum Abschied. Die Taiga wartet, und der Tee ist leer.",
+     "gen": 1
+    }
+   ],
+   "intro": "Ulan-Ude ist die Hauptstadt Burjatiens, ein Treffpunkt von Russen, Burjaten und buddhistischen Mönchen. Hier lernst du Gespräche zu führen: über Hobbys, Gefühle, Gesundheit, das Telefon, Verabredungen und Meinungen.",
+   "boss": {
+    "name": "Teemeister Dorschi",
+    "emoji": "🍵",
+    "intro": "Teemeister Dorschi schenkt dir eine Schale Tee ein: „Ein Gespräch ist wie diese Schale: Man nimmt sie mit Ruhe und beiden Händen. Zeig, wie du redest!“",
+    "win": "Dorschi verbeugt sich lächelnd. „Du hast Ruhe und Wörter. Der Tee geht aufs Haus.“"
+   }
+  },
+  {
+   "id": "tschita",
+   "name": "Tschita",
+   "ru": "Чита́",
+   "theme": "Stadt & Wege",
+   "available": true,
+   "intro": "In Tschita wird es ernst: Du fragst nach dem Weg, nimmst Bus, Flugzeug und Zug, buchst ein Hotel und weißt dir zu helfen, wenn etwas schiefgeht.",
+   "lessons": [
+    {
+     "id": "c1",
+     "title": "In der Stadt",
+     "letters": [],
+     "words": [
+      "район",
+      "перекрёсток",
+      "светофор",
+      "тротуар",
+      "остановка",
+      "угол",
+      "дорога",
+      "переулок",
+      "переход"
+     ],
+     "bear": "Straßenecken, Ampeln, Haltestellen: was du siehst, wenn du durch die Stadt gehst.",
+     "gen": 1
+    },
+    {
+     "id": "c2",
+     "title": "Verkehrsmittel",
+     "letters": [],
+     "words": [
+      "автобус",
+      "машина",
+      "велосипед",
+      "самолёт",
+      "троллейбус",
+      "маршрутка",
+      "электричка",
+      "теплоход",
+      "мотоцикл"
+     ],
+     "bear": "Bus, Auto, Zug, Flugzeug: wie du dich fortbewegst.",
+     "gen": 1
+    },
+    {
+     "id": "c3",
+     "title": "Den Weg finden",
+     "letters": [],
+     "words": [
+      "повернуть",
+      "перейти",
+      "пройти",
+      "дойти",
+      "найти",
+      "остановиться",
+      "сесть",
+      "выйти",
+      "войти"
+     ],
+     "bear": "Abbiegen, überqueren, einsteigen: die wichtigsten Verben für den Weg.",
+     "grammar": {
+      "title": "Wegbeschreibung: der Imperativ vollendet",
+      "text": "Für Wegbeschreibungen nimmst du den Imperativ: Идите прямо! Поверните налево! Перейдите улицу! Mit der Höflichkeitsform auf -те. Wenn du fragst, nutzt du das Wort Как: Как пройти к вокзалу? („Wie komme ich zum Bahnhof?“).",
+      "examples": [
+       {
+        "ru": "Идите́ пря́мо.",
+        "de": "Gehen Sie geradeaus."
+       },
+       {
+        "ru": "Поверни́те нале́во.",
+        "de": "Biegen Sie links ab."
+       },
+       {
+        "ru": "Перейди́те у́лицу.",
+        "de": "Überqueren Sie die Straße."
+       },
+       {
+        "ru": "Как пройти́ к вокза́лу?",
+        "de": "Wie komme ich zum Bahnhof?"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "c4",
+     "title": "Nach dem Weg fragen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "izvinite-kak-proyti-k-vokzalu",
+      "idite-pryamo-a-potom-nalevo",
+      "eto-daleko",
+      "net-okolo-pyati-minut-peshkom",
+      "spasibo-a-gde-ostanovka-avtobusa",
+      "ona-sleva-naprotiv-apteki",
+      "ogromnoe-spasibo",
+      "ne-za-chto"
+     ],
+     "bear": "Ein Gespräch auf der Straße. Wer fragt, kommt weit.",
+     "gen": 1
+    },
+    {
+     "id": "c5",
+     "title": "Orte in der Stadt",
+     "letters": [],
+     "words": [
+      "библиотека",
+      "аэропорт",
+      "гостиница",
+      "полиция",
+      "стадион",
+      "баня",
+      "кинотеатр",
+      "зоопарк",
+      "бассейн"
+     ],
+     "bear": "Bibliothek, Flughafen, Hotel: Wo geht man hin?",
+     "gen": 1
+    },
+    {
+     "id": "c6",
+     "title": "Wo und wohin?",
+     "letters": [],
+     "words": [
+      "слева",
+      "справа",
+      "сзади",
+      "впереди",
+      "напротив",
+      "внутри",
+      "снаружи",
+      "наверху",
+      "внизу"
+     ],
+     "bear": "Links, rechts, vorn, hinten: lernen, wo etwas ist.",
+     "grammar": {
+      "title": "Wo? oder wohin?",
+      "text": "Auf die Frage gде? („wo?“) kommt der Präpositiv: Я в шко́ле. Auf куда́? („wohin?“) kommt der Akkusativ: Я иду́ в шко́лу. Dieselbe Präposition в oder на, ein anderer Fall. Er ist in der Bank (в ба́нке), er geht in die Bank (в банк).",
+      "examples": [
+       {
+        "ru": "Я в шко́ле.",
+        "de": "Ich bin in der Schule."
+       },
+       {
+        "ru": "Я иду́ в шко́лу.",
+        "de": "Ich gehe in die Schule."
+       },
+       {
+        "ru": "Он на по́чте.",
+        "de": "Er ist auf der Post."
+       },
+       {
+        "ru": "Он идёт на по́чту.",
+        "de": "Er geht zur Post."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "c7",
+     "title": "Wo ist das?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "bank-sleva-a-apteka-sprava",
+      "gostinica-naprotiv-vokzala",
+      "szadi-park-vperedi-ploshchad",
+      "biblioteka-nahoditsya-okolo-shkoly",
+      "ya-nahozhus-vnutri-zdaniya",
+      "on-idyot-v-magazin-a-ona-idyot-na-pochtu",
+      "kuda-vy-idyote",
+      "ya-idu-v-banyu"
+     ],
+     "bear": "Eine Wegbeschreibung als Text. Lies mit dem Finger auf der Karte.",
+     "gen": 1
+    },
+    {
+     "id": "c8",
+     "title": "Hotelbuchung",
+     "letters": [],
+     "words": [
+      "регистрация",
+      "бронь",
+      "забронировать",
+      "одноместный",
+      "двухместный",
+      "поселиться",
+      "выезд",
+      "горничная",
+      "ресепшн"
+     ],
+     "bear": "Reservieren, einchecken, auschecken: alles für einen guten Aufenthalt.",
+     "gen": 1
+    },
+    {
+     "id": "c9",
+     "title": "Im Hotel",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-u-menya-bron-na-familiyu-shefer",
+      "odnu-minutu-da-odnomestnyy-nomer-na-tri-noch",
+      "da-vsyo-verno-vo-skolko-zavtrak",
+      "zavtrak-s-semi-do-desyati-chasov",
+      "spasibo-u-vas-est-internet",
+      "da-parol-na-kartochke",
+      "vot-moy-pasport",
+      "spasibo-vash-nomer-trista-pyat-vot-klyuch"
+     ],
+     "bear": "Einchecken in Tschita. Mit Pass und Reservierung.",
+     "gen": 1
+    },
+    {
+     "id": "c10",
+     "title": "Reisen",
+     "letters": [],
+     "words": [
+      "путешествие",
+      "турист",
+      "поездка",
+      "маршрут",
+      "отпуск",
+      "путёвка",
+      "экскурсовод",
+      "достопримечательность",
+      "граница"
+     ],
+     "bear": "Ein Urlaub, eine Fahrt, ein Reiseleiter: Wörter für Reisende.",
+     "grammar": {
+      "title": "Von … bis …",
+      "text": "Für Entfernungen und Zeit nutzt du от („von“) und до („bis“), beide mit dem Genitiv: от Москвы́ до Владивосто́ка. Für Uhrzeiten sagst du с („von“) und до: с семи́ до десяти́ часо́в.",
+      "examples": [
+       {
+        "ru": "от Москвы́ до Владивосто́ка",
+        "de": "von Moskau bis Wladiwostok"
+       },
+       {
+        "ru": "с семи́ до десяти́ часо́в",
+        "de": "von sieben bis zehn Uhr"
+       },
+       {
+        "ru": "от вокза́ла до це́нтра",
+        "de": "vom Bahnhof bis zum Zentrum"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "c11",
+     "title": "Am Flughafen",
+     "letters": [],
+     "words": [
+      "рейс",
+      "посадка",
+      "вылет",
+      "прилёт",
+      "таможня",
+      "контроль",
+      "пассажир",
+      "опоздание",
+      "ожидание"
+     ],
+     "bear": "Flug, Gate, Zoll: wie ein Flughafen auf Russisch klingt.",
+     "gen": 1
+    },
+    {
+     "id": "c12",
+     "title": "Am Flughafen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-kakoy-reys-na-vladivostok",
+      "reys-pyatsot-odinnadcat-on-vyletaet-v-devyat",
+      "gde-registraciya",
+      "tam-sprava-vash-pasport-i-bilet-pozhaluysta",
+      "vot-pozhaluysta-u-menya-odin-chemodan",
+      "spasibo-posadka-v-vosem-tridcat",
+      "a-gde-vyhod",
+      "vyhod-nomer-pyat"
+     ],
+     "bear": "Ein Gespräch am Check-in. Pass und Ticket bereithalten.",
+     "gen": 1
+    },
+    {
+     "id": "c13",
+     "title": "Im Zug",
+     "letters": [],
+     "words": [
+      "купе",
+      "плацкарт",
+      "проводник",
+      "проводница",
+      "бельё",
+      "верхний",
+      "нижний",
+      "станция",
+      "стоянка"
+     ],
+     "bear": "Abteil, Schlafwagen, Schaffner: so reist man auf der Transsib.",
+     "gen": 1
+    },
+    {
+     "id": "c14",
+     "title": "Mit dem Zug",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "dobryy-den-vash-bilet-pozhaluysta",
+      "vot-bilet-moyo-mesto-v-kupe",
+      "da-verhnyaya-polka",
+      "a-kogda-my-priedem-v-chitu",
+      "zavtra-utrom-v-sem-chasov",
+      "mozhno-poluchit-belyo",
+      "konechno-vot-belyo-i-polotence",
+      "spasibo-vy-ochen-dobry"
+     ],
+     "bear": "Wie man sich in der Transsib zurechtfindet. Der Bär ist schon im Abteil.",
+     "gen": 1
+    },
+    {
+     "id": "c15",
+     "title": "Lang und kurz",
+     "letters": [],
+     "words": [
+      "длинный",
+      "короткий",
+      "широкий",
+      "узкий",
+      "далёкий",
+      "близкий",
+      "тяжёлый",
+      "лёгкий",
+      "трудный"
+     ],
+     "bear": "Lang, kurz, weit, nah, leicht, schwer: Wie ist der Weg?",
+     "grammar": {
+      "title": "Adverb aus Adjektiv",
+      "text": "Aus dem Adjektiv wird ein Adverb, wenn du -ый/-ий durch -о ersetzt: лёгкий → легко́, тру́дный → тру́дно, бы́стрый → бы́стро. Oft steht das Adverb mit dem Dativ: Мне легко́ (Mir fällt es leicht), Мне тру́дно (Mir fällt es schwer).",
+      "examples": [
+       {
+        "ru": "Мне легко́.",
+        "de": "Mir fällt es leicht."
+       },
+       {
+        "ru": "Э́то тру́дно.",
+        "de": "Das ist schwer."
+       },
+       {
+        "ru": "До Читы́ далеко́.",
+        "de": "Bis Tschita ist es weit."
+       },
+       {
+        "ru": "Он говори́т бы́стро.",
+        "de": "Er spricht schnell."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "c16",
+     "title": "Entfernungen",
+     "letters": [],
+     "words": [
+      "расстояние",
+      "километр",
+      "метр",
+      "сантиметр",
+      "шаг",
+      "высота",
+      "ширина",
+      "длина",
+      "скорость"
+     ],
+     "bear": "Meter, Kilometer, Geschwindigkeit: wie weit, wie lang, wie schnell?",
+     "gen": 1
+    },
+    {
+     "id": "c17",
+     "title": "Wie weit? Wie lange?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "ot-moskvy-do-vladivostoka-okolo-devyati-tysy",
+      "poezd-edet-sem-sutok",
+      "do-centra-minut-desyat-peshkom",
+      "skolko-kilometrov-do-chity",
+      "daleko-li-eto",
+      "net-eto-sovsem-blizko",
+      "doroga-dlinnaya-no-interesnaya",
+      "my-edem-bystro"
+     ],
+     "bear": "Die Transsib in Zahlen: Weg, Zeit und Tempo.",
+     "gen": 1
+    },
+    {
+     "id": "c18",
+     "title": "Zeitangaben",
+     "letters": [],
+     "words": [
+      "через",
+      "назад",
+      "прошлый",
+      "будущий",
+      "следующий",
+      "ближайший",
+      "послезавтра",
+      "позавчера",
+      "недавно"
+     ],
+     "bear": "Vorgestern, übermorgen, in einer Woche, vor einem Monat: Zeit im Satz.",
+     "grammar": {
+      "title": "In einer Stunde, vor einer Stunde",
+      "text": "„In einer Stunde“ heißt че́рез час, „in zwei Tagen“ че́рез два дня. „Vor einer Stunde“ heißt час наза́д. „Nächste Woche“: на сле́дующей неде́ле; „vergangenes Jahr“: в про́шлом году́.",
+      "examples": [
+       {
+        "ru": "че́рез час",
+        "de": "in einer Stunde"
+       },
+       {
+        "ru": "три дня наза́д",
+        "de": "vor drei Tagen"
+       },
+       {
+        "ru": "на сле́дующей неде́ле",
+        "de": "nächste Woche"
+       },
+       {
+        "ru": "в про́шлом году́",
+        "de": "im vergangenen Jahr"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "c19",
+     "title": "Notfall",
+     "letters": [],
+     "words": [
+      "помощь",
+      "пожар",
+      "потерять",
+      "украсть",
+      "забыть",
+      "вор",
+      "опасность",
+      "срочно",
+      "авария"
+     ],
+     "bear": "Hilfe, verloren, gestohlen: Wörter, die man hoffentlich nie braucht.",
+     "gen": 1
+    },
+    {
+     "id": "c20",
+     "title": "Hilfe!",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "pomogite-ya-poteryal-pasport",
+      "spokoyno-gde-vy-ego-poteryali",
+      "ne-znayu-mozhet-byt-v-poezde",
+      "pozvonite-v-policiyu",
+      "kakoy-nomer-policii",
+      "pozvonite-po-nomeru-sto-dva",
+      "spasibo-vy-mne-ochen-pomogli",
+      "ne-za-chto-2"
+     ],
+     "bear": "Ein Gespräch beim Verlust. Ruhig bleiben, Bär!",
+     "gen": 1
+    },
+    {
+     "id": "c21",
+     "title": "Beschwerden",
+     "letters": [],
+     "words": [
+      "пожаловаться",
+      "сломаться",
+      "грязно",
+      "шумно",
+      "тихо",
+      "жалоба",
+      "извинение",
+      "вернуть",
+      "заменить"
+     ],
+     "bear": "Laut, schmutzig, kaputt: Wie sagst du es höflich?",
+     "grammar": {
+      "title": "Höflich bitten: не могли́ бы вы …?",
+      "text": "Besonders höflich fragst du „Könnten Sie …?“ mit Не могли́ бы вы … и Infinitiv: Не могли́ бы вы помо́чь? So klingt jede Bitte nett.",
+      "examples": [
+       {
+        "ru": "Не могли́ бы вы помо́чь?",
+        "de": "Könnten Sie helfen?"
+       },
+       {
+        "ru": "Не могли́ бы вы подожда́ть?",
+        "de": "Könnten Sie warten?"
+       },
+       {
+        "ru": "Я хоте́л бы пожа́ловаться.",
+        "de": "Ich möchte mich beschweren."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "c22",
+     "title": "Eine Beschwerde",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "izvinite-v-moyom-nomere-gryazno",
+      "my-ochen-izvinyaemsya-seychas-pridyot-gornic",
+      "i-v-komnate-ochen-shumno",
+      "u-nas-est-drugoy-nomer-tam-tiho",
+      "horosho-ya-by-hotel-ego-posmotret",
+      "ne-mogli-by-vy-podozhdat-pyat-minut",
+      "konechno-spasibo-za-pomoshch"
+     ],
+     "bear": "Eine Beschwerde im Hotel. Höflich, aber bestimmt.",
+     "gen": 1
+    },
+    {
+     "id": "c23",
+     "title": "Tschita",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chita-gorod-v-vostochnoy-sibiri",
+      "v-devyatnadcatom-veke-zdes-zhili-dekabristy",
+      "zdes-est-muzey-dekabristov",
+      "zimoy-v-chite-ochen-holodno",
+      "no-lyudi-zdes-tyoplye-i-gostepriimnye",
+      "otsyuda-my-edem-dalshe-na-vostok",
+      "vperedi-eshchyo-odin-gorod"
+     ],
+     "bear": "Ein Text über Tschita. Noch eine Stadt, dann ist der Osten nah.",
+     "gen": 1
+    }
+   ],
+   "gen": 1,
+   "boss": {
+    "name": "Lotse Wassili",
+    "emoji": "🧭",
+    "intro": "Lotse Wassili breitet eine Karte aus: „Wer reisen will, muss fragen, verstehen und antworten können. Wohin geht es, Reisender?“",
+    "win": "Wassili klappt die Karte zu und salutiert. „Du findest überall hin. Gute Fahrt!“"
+   }
+  },
+  {
+   "id": "chabarowsk",
+   "name": "Chabarowsk",
+   "ru": "Хаба́ровск",
+   "theme": "Arbeit & Pläne",
+   "available": true,
+   "lessons": [
+    {
+     "id": "h1",
+     "title": "Im Büro",
+     "letters": [],
+     "words": [
+      "начальник",
+      "директор",
+      "сотрудник",
+      "собрание",
+      "договор",
+      "проект",
+      "отчёт",
+      "коллектив",
+      "командировка"
+     ],
+     "bear": "Chef, Mitarbeiter, Besprechung: Der Büroalltag in neun Wörtern.",
+     "gen": 1
+    },
+    {
+     "id": "h2",
+     "title": "Arbeitsverben",
+     "letters": [],
+     "words": [
+      "планировать",
+      "организовать",
+      "руководить",
+      "разработать",
+      "обсудить",
+      "решить",
+      "закончить",
+      "сделать",
+      "подписать"
+     ],
+     "bear": "Planen, besprechen, entscheiden: was man im Büro tut.",
+     "gen": 1
+    },
+    {
+     "id": "h3",
+     "title": "Vollendete Verben",
+     "letters": [],
+     "words": [
+      "прочитать",
+      "написать",
+      "взять",
+      "сказать",
+      "увидеть",
+      "посмотреть",
+      "понять",
+      "вспомнить",
+      "услышать"
+     ],
+     "bear": "Verben, die ein Ergebnis beschreiben: gelesen, geschrieben, genommen.",
+     "grammar": {
+      "title": "Vollendete Verben und die Zukunft",
+      "text": "Ein vollendetes Verb hat im Präsens keine Gegenwart: Mit denselben Endungen bedeutet es Zukunft. Я прочита́ю кни́гу = Ich werde das Buch (ganz) lesen. Я напишу́ письмо́ = Ich schreibe (und beende) den Brief. Mit бу́ду benutzt du dagegen immer das unvollendete Verb: Я бу́ду чита́ть.",
+      "examples": [
+       {
+        "ru": "Я прочита́ю кни́гу.",
+        "de": "Ich werde das Buch fertig lesen."
+       },
+       {
+        "ru": "Я напишу́ письмо́.",
+        "de": "Ich werde den Brief schreiben (und fertig machen)."
+       },
+       {
+        "ru": "Я куплю́ биле́т.",
+        "de": "Ich werde eine Fahrkarte kaufen."
+       },
+       {
+        "ru": "Он позвони́т.",
+        "de": "Er wird anrufen."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "h4",
+     "title": "Unvollendete Partner",
+     "letters": [],
+     "words": [
+      "писать",
+      "давать",
+      "рассказывать",
+      "рассказать",
+      "спрашивать",
+      "спросить",
+      "отвечать",
+      "просить",
+      "помогать"
+     ],
+     "bear": "Die Gegenstücke: schreiben, geben, erzählen, fragen, antworten, bitten.",
+     "grammar": {
+      "title": "Wann welcher Aspekt?",
+      "text": "Das unvollendete Verb (писа́ть) benutzt du für Dauer, Wiederholung und Gewohnheit: Я пишу́ ка́ждый день. Das vollendete (написа́ть) für ein einmaliges Ergebnis: Я написа́л письмо́. Fragen nach Dauer verlangen unvollendet: Что ты де́лал? Fragen nach Ergebnis vollendet: Что ты сде́лал?",
+      "examples": [
+       {
+        "ru": "Я пишу́ ка́ждый день.",
+        "de": "Ich schreibe jeden Tag."
+       },
+       {
+        "ru": "Я написа́л письмо́.",
+        "de": "Ich habe einen Brief geschrieben."
+       },
+       {
+        "ru": "Что ты де́лал?",
+        "de": "Was hast du gemacht?"
+       },
+       {
+        "ru": "Что ты сде́лал?",
+        "de": "Was hast du erledigt?"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "h5",
+     "title": "Pläne schmieden",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chto-ty-sdelaesh-zavtra",
+      "ya-napishu-otchyot-i-pozvonyu-direktoru",
+      "a-potom",
+      "potom-ya-kuplyu-bilety-i-prochitayu-knigu",
+      "ty-vsyo-uspeesh",
+      "nadeyus-ya-budu-rabotat-ves-den",
+      "togda-ya-pomogu-tebe",
+      "spasibo-ty-ochen-dobr"
+     ],
+     "bear": "Was erledigst du morgen? Ein Gespräch mit vollendeten Verben.",
+     "gen": 1
+    },
+    {
+     "id": "h6",
+     "title": "Beruf und Karriere",
+     "letters": [],
+     "words": [
+      "карьера",
+      "профессия",
+      "зарплата",
+      "вакансия",
+      "резюме",
+      "собеседование",
+      "опыт",
+      "образование",
+      "специалист"
+     ],
+     "bear": "Bewerbung, Lebenslauf, Gehalt: Wörter für die Arbeitssuche.",
+     "gen": 1
+    },
+    {
+     "id": "h7",
+     "title": "Vorstellungsgespräch",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-rasskazhite-o-sebe-pozhaluysta",
+      "menya-zovut-anna-ya-inzhener-mne-tridcat-let",
+      "kakoy-u-vas-opyt-raboty",
+      "ya-rabotayu-sem-let-na-zavode",
+      "pochemu-vy-hotite-rabotat-u-nas",
+      "potomu-chto-eto-interesnaya-firma",
+      "kakie-yazyki-vy-znaete",
+      "ya-govoryu-po-russki-po-nemecki-i-po-angliys"
+     ],
+     "bear": "Ein Bewerbungsgespräch auf Russisch. Du bist der Bewerber.",
+     "gen": 1
+    },
+    {
+     "id": "h8",
+     "title": "Bank und Geld",
+     "letters": [],
+     "words": [
+      "вклад",
+      "кредит",
+      "перевод",
+      "платёж",
+      "процент",
+      "валюта",
+      "налог",
+      "экономить",
+      "богатый"
+     ],
+     "bear": "Kredit, Überweisung, Steuern: Alles rund ums Geld.",
+     "gen": 1
+    },
+    {
+     "id": "h9",
+     "title": "Ämter und Papiere",
+     "letters": [],
+     "words": [
+      "документ",
+      "анкета",
+      "заявление",
+      "подпись",
+      "справка",
+      "пропуск",
+      "штраф",
+      "закон",
+      "гражданин"
+     ],
+     "bear": "Antrag, Unterschrift, Bescheinigung: Behördendeutsch auf Russisch.",
+     "grammar": {
+      "title": "Genitiv Plural",
+      "text": "Nach Mengen und Zahlen ab fünf steht der Genitiv Plural: Männlich oft -ов/-ей (пять рубле́й, мно́го друзе́й, лесо́в), weiblich und sächlich oft ohne Endung (мно́го книг, пять часо́в, не́сколько мест).",
+      "examples": [
+       {
+        "ru": "мно́го друзе́й",
+        "de": "viele Freunde"
+       },
+       {
+        "ru": "пять рубле́й",
+        "de": "fünf Rubel"
+       },
+       {
+        "ru": "мно́го книг",
+        "de": "viele Bücher"
+       },
+       {
+        "ru": "не́сколько мест",
+        "de": "einige Plätze"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "h10",
+     "title": "Auf dem Amt",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-mne-nuzhna-spravka",
+      "kakie-dokumenty-u-vas-est",
+      "u-menya-pasport-i-anketa",
+      "zapolnite-zayavlenie-i-postavte-podpis",
+      "gde-mne-postavit-podpis",
+      "zdes-vnizu",
+      "kogda-budet-gotova-spravka",
+      "cherez-tri-dnya"
+     ],
+     "bear": "Ein Gespräch am Schalter. Mit viel Geduld und noch mehr Stempel.",
+     "gen": 1
+    },
+    {
+     "id": "h11",
+     "title": "Medien",
+     "letters": [],
+     "words": [
+      "новость",
+      "телевидение",
+      "радио",
+      "статья",
+      "репортёр",
+      "интервью",
+      "реклама",
+      "канал",
+      "редакция"
+     ],
+     "bear": "Zeitung, Radio, Fernsehen: so kommen die Nachrichten.",
+     "gen": 1
+    },
+    {
+     "id": "h12",
+     "title": "Nachrichten",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "v-novostyah-govoryat-o-pogode",
+      "prezident-vstretilsya-s-ministrami",
+      "zavod-otkryl-novyy-ceh",
+      "cena-nefti-vyrosla",
+      "v-sibiri-nachalas-zima",
+      "zhurnalisty-berut-intervyu",
+      "sport-nasha-komanda-vyigrala",
+      "do-zavtra-v-efire"
+     ],
+     "bear": "Eine kleine Nachrichtensendung. Lies sie wie eine Moderatorin.",
+     "gen": 1
+    },
+    {
+     "id": "h13",
+     "title": "Staat und Gesellschaft",
+     "letters": [],
+     "words": [
+      "общество",
+      "государство",
+      "правительство",
+      "президент",
+      "министр",
+      "мэр",
+      "выборы",
+      "политика",
+      "народ"
+     ],
+     "bear": "Regierung, Wahlen, Volk: Wörter, die man in Nachrichten ständig liest.",
+     "gen": 1
+    },
+    {
+     "id": "h14",
+     "title": "Wirtschaft",
+     "letters": [],
+     "words": [
+      "экономика",
+      "промышленность",
+      "торговля",
+      "завод",
+      "фабрика",
+      "нефть",
+      "газ",
+      "уголь",
+      "золото"
+     ],
+     "bear": "Öl, Gas, Gold: Wovon Sibirien lebt.",
+     "gen": 1
+    },
+    {
+     "id": "h15",
+     "title": "Jemand, etwas, niemand",
+     "letters": [],
+     "words": [
+      "никто",
+      "ничто",
+      "ничего",
+      "некоторый",
+      "другой",
+      "такой",
+      "какой-то",
+      "кто-то",
+      "что-то"
+     ],
+     "bear": "Wer, was, niemand: Kleine Wörter, mit denen man alles andeutet.",
+     "grammar": {
+      "title": "кто-то, что-то und ни…ничего",
+      "text": "Mit -то wird aus кто und что „jemand“ und „etwas“: кто́-то, что́-то. Mit ни- bildest du Verneinungen, die immer mit не stehen: Никто́ не зна́ет, Я ничего́ не понима́ю („Ich verstehe nichts“). Ничего́ heißt auch „macht nichts“.",
+      "examples": [
+       {
+        "ru": "Кто-то звони́т.",
+        "de": "Jemand ruft an."
+       },
+       {
+        "ru": "Я ничего́ не зна́ю.",
+        "de": "Ich weiß nichts."
+       },
+       {
+        "ru": "Никто́ не прихо́дит.",
+        "de": "Niemand kommt."
+       },
+       {
+        "ru": "Что-то случи́лось.",
+        "de": "Etwas ist passiert."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "h16",
+     "title": "Relativsätze",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "eto-chelovek-kotoryy-znaet-vsyo",
+      "vot-gorod-v-kotorom-ya-zhivu",
+      "kniga-kotoruyu-ya-chitayu-ochen-interesnaya",
+      "zhenshchina-kotoraya-rabotaet-zdes-moya-mama",
+      "ya-znayu-chto-ty-znaesh",
+      "my-videli-to-chto-hoteli",
+      "nikto-ne-znaet-otveta",
+      "chto-to-sluchilos"
+     ],
+     "bear": "Der Mann, der …, die Stadt, in der …: Sätze mit „der/die/das“.",
+     "gen": 1
+    },
+    {
+     "id": "h17",
+     "title": "Möglichkeiten",
+     "letters": [],
+     "words": [
+      "желание",
+      "вариант",
+      "возможность",
+      "шанс",
+      "риск",
+      "проблема",
+      "решение",
+      "выбор",
+      "результат"
+     ],
+     "bear": "Wunsch, Chance, Entscheidung: Wörter fürs Hypothetische.",
+     "grammar": {
+      "title": "Was wäre wenn: бы",
+      "text": "Für „würde“ und „hätte“ nimmt das Russische бы und die Vergangenheitsform: Я бы пое́хал в Ирку́тск (Ich würde nach Irkutsk fahren). Mit е́сли бы („wenn“) beschreibst du eine unwahrscheinliche Bedingung: Е́сли бы я мог, я бы жил на Байка́ле.",
+      "examples": [
+       {
+        "ru": "Я бы пое́хал.",
+        "de": "Ich würde fahren."
+       },
+       {
+        "ru": "Е́сли бы у меня́ бы́ло вре́мя, я бы чита́л.",
+        "de": "Wenn ich Zeit hätte, würde ich lesen."
+       },
+       {
+        "ru": "Я бы хоте́л чай.",
+        "de": "Ich hätte gern einen Tee."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "h18",
+     "title": "Was wäre wenn",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "chto-by-ty-delal-esli-by-u-tebya-bylo-vremya",
+      "ya-by-poehal-v-irkutsk",
+      "a-ya-by-poshyol-v-gory",
+      "esli-by-u-menya-byli-dengi-ya-by-kupil-bilet",
+      "esli-by-ya-mog-ya-by-zhil-na-beregu-ozera",
+      "eto-horoshaya-mechta",
+      "da-nuzhno-tolko-zahotet"
+     ],
+     "bear": "Ein Traum auf der Fahrt: Wenn ich Zeit hätte …",
+     "gen": 1
+    },
+    {
+     "id": "h19",
+     "title": "Wissenschaft",
+     "letters": [],
+     "words": [
+      "наука",
+      "учёный",
+      "открытие",
+      "исследование",
+      "эксперимент",
+      "техника",
+      "изобретение",
+      "энергия",
+      "космос"
+     ],
+     "bear": "Forscher, Entdeckung, Technik: Wörter für Neugierige.",
+     "gen": 1
+    },
+    {
+     "id": "h20",
+     "title": "Umwelt",
+     "letters": [],
+     "words": [
+      "экология",
+      "загрязнение",
+      "мусор",
+      "переработка",
+      "защита",
+      "климат",
+      "заповедник",
+      "ресурсы",
+      "охрана"
+     ],
+     "bear": "Klima, Müll, Naturschutz: Wörter, die jeden betreffen.",
+     "gen": 1
+    },
+    {
+     "id": "h21",
+     "title": "Natur und Umwelt",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "sibir-bogata-prirodoy",
+      "zdes-mnogo-lesov-rek-i-ozyor",
+      "no-zagryaznenie-rastyot",
+      "lyudi-sobirayut-musor-na-beregu",
+      "zapovedniki-zashchishchayut-zhivotnyh",
+      "my-vse-hotim-chistyy-vozduh",
+      "priroda-nashe-bogatstvo"
+     ],
+     "bear": "Ein Text über die sibirische Natur und den Umweltschutz.",
+     "gen": 1
+    },
+    {
+     "id": "h22",
+     "title": "Vor Chabarowsk",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "skoro-habarovsk-ty-rad",
+      "da-ochen-ya-hochu-uvidet-amur",
+      "govoryat-eto-ogromnaya-reka",
+      "da-i-most-cherez-neyo-ochen-dlinnyy",
+      "chto-my-budem-delat-v-gorode",
+      "gulyat-fotografirovat-i-est",
+      "a-potom-vladivostok",
+      "ne-veritsya-chto-my-pochti-priehali"
+     ],
+     "bear": "Ein Gespräch im Zug kurz vor der Ankunft. Noch zwei Stationen, dann ist das Meer da.",
+     "gen": 1
+    },
+    {
+     "id": "h23",
+     "title": "Wichtige Wörter",
+     "letters": [],
+     "words": [
+      "кажется",
+      "вообще",
+      "например",
+      "кроме",
+      "вместо",
+      "возле",
+      "против",
+      "благодаря",
+      "несмотря"
+     ],
+     "bear": "Kleine Verbindungswörter, die in jedem Text vorkommen.",
+     "grammar": {
+      "title": "Präpositionen mit dem Genitiv",
+      "text": "Viele wichtige Präpositionen verlangen den Genitiv: кро́ме (außer), вме́сто (anstelle von), во́зле (neben), про́тив (gegen), для, без, у, от, до, из. Du hast sie auf dieser Reise schon oft gesehen. благодаря́ („dank“) verlangt dagegen den Dativ: благодаря́ тебе́.",
+      "examples": [
+       {
+        "ru": "вме́сто ча́я",
+        "de": "anstelle von Tee"
+       },
+       {
+        "ru": "кро́ме меня́",
+        "de": "außer mir"
+       },
+       {
+        "ru": "во́зле до́ма",
+        "de": "neben dem Haus"
+       },
+       {
+        "ru": "про́тив войны́",
+        "de": "gegen den Krieg"
+       }
+      ]
+     },
+     "gen": 1
+    }
+   ],
+   "intro": "Chabarowsk liegt am Amur, fast am Ende der Reise. Du lernst über Beruf, Behörden, Nachrichten und Gesellschaft zu sprechen, das Verb in beiden Aspekten zu benutzen und von deinen Plänen zu erzählen.",
+   "boss": {
+    "name": "Direktorin Irina",
+    "emoji": "💼",
+    "intro": "Direktorin Irina schlägt ihre Mappe auf: „Gut, Reisender. Jetzt zeigen wir, ob du ein erwachsener Russisch-Sprecher bist. Berichte, antworte, plane – und das ohne Fehler.“",
+    "win": "Irina klappt die Mappe zu. „Ich stelle dich ein. Als Dolmetscher!“"
+   }
+  },
+  {
+   "id": "wladiwostok",
+   "name": "Wladiwostok",
+   "ru": "Владивосто́к",
+   "theme": "Endstation",
+   "available": true,
+   "lessons": [
+    {
+     "id": "v1",
+     "title": "Meer und Hafen",
+     "letters": [],
+     "words": [
+      "океан",
+      "залив",
+      "маяк",
+      "бухта",
+      "парус",
+      "капитан",
+      "матрос",
+      "флот",
+      "прилив"
+     ],
+     "bear": "Der Pazifik rauscht. Zeit für Wörter, die nach Salzwasser schmecken.",
+     "gen": 1
+    },
+    {
+     "id": "v2",
+     "title": "Am Hafen",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "kakoy-krasivyy-port",
+      "da-zdes-mnogo-korabley",
+      "a-eto-mayak",
+      "da-on-stoit-na-beregu-zaliva",
+      "mozhno-podoyti-blizhe",
+      "da-no-ostorozhno-veter-silnyy",
+      "kakoy-chistyy-vozduh-pahnet-morem"
+     ],
+     "bear": "Ein Spaziergang am Wasser. Möwen, Wind und salzige Luft.",
+     "gen": 1
+    },
+    {
+     "id": "v3",
+     "title": "Briefe und E-Mails",
+     "letters": [],
+     "words": [
+      "отправитель",
+      "получатель",
+      "заголовок",
+      "вложение",
+      "уважение",
+      "пожелание",
+      "поздравление",
+      "благодарность",
+      "искренне"
+     ],
+     "bear": "Absender, Betreff, Gruß: Wörter, die du in jedem Brief brauchst.",
+     "grammar": {
+      "title": "Briefe schreiben",
+      "text": "Ein Brief beginnt mit Дорого́й (an einen Mann) oder Дорога́я (an eine Frau): Дорога́я ма́ма! Am Ende schreibst du С ува́жением (Hochachtungsvoll), До ско́рой встре́чи! (Bis bald!) oder Це́лую (Ich küsse dich) bei Vertrauten. Die Anrede ist ein Gruß: Приве́т!",
+      "examples": [
+       {
+        "ru": "Дорого́й друг!",
+        "de": "Lieber Freund!"
+       },
+       {
+        "ru": "С уваже́нием, Пётр.",
+        "de": "Mit freundlichen Grüßen, Pjotr."
+       },
+       {
+        "ru": "До ско́рой встре́чи!",
+        "de": "Bis bald!"
+       },
+       {
+        "ru": "Це́лую!",
+        "de": "Ich küsse dich!"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "v4",
+     "title": "Eine Postkarte",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "dorogaya-mama",
+      "ya-pishu-tebe-iz-vladivostoka",
+      "my-vyehali-iz-moskvy-i-priehali-syuda-za-sem",
+      "zdes-more-veter-i-chistyy-vozduh",
+      "ya-vstretil-mnogo-horoshih-lyudey",
+      "ya-uchu-russkiy-yazyk-i-uzhe-ponimayu-mnogoe",
+      "celuyu-tebya",
+      "tvoy-pyotr"
+     ],
+     "bear": "Ein Text, wie du ihn auf einer Postkarte aus Wladiwostok schreiben würdest.",
+     "gen": 1
+    },
+    {
+     "id": "v5",
+     "title": "Große Wörter",
+     "letters": [],
+     "words": [
+      "жизнь",
+      "любовь",
+      "дружба",
+      "счастье",
+      "свобода",
+      "мир",
+      "надежда",
+      "радость",
+      "память"
+     ],
+     "bear": "Leben, Liebe, Freiheit: die großen Begriffe, die in jedem Text auftauchen.",
+     "gen": 1
+    },
+    {
+     "id": "v6",
+     "title": "Noch mehr Begriffe",
+     "letters": [],
+     "words": [
+      "труд",
+      "усилие",
+      "успех",
+      "ошибка",
+      "традиция",
+      "культура",
+      "искусство",
+      "знание",
+      "интерес"
+     ],
+     "bear": "Arbeit, Erfolg, Kunst: Wörter, die über das Alltägliche hinausgehen.",
+     "gen": 1
+    },
+    {
+     "id": "v7",
+     "title": "Ich lerne Russisch",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "snachala-bylo-trudno-chitat",
+      "potom-ya-vyuchil-azbuku",
+      "teper-ya-chitayu-vyveski-i-menyu",
+      "ya-ponimayu-ne-vsyo-no-mnogoe",
+      "kazhdyy-den-ya-uchu-novye-slova",
+      "oshibki-eto-normalno",
+      "trudno-tolko-nachat",
+      "ya-gorzhus-soboy"
+     ],
+     "bear": "Ein kleiner Rückblick: Wie war der Anfang? Wie geht es weiter?",
+     "gen": 1
+    },
+    {
+     "id": "v8",
+     "title": "Tagesverben II",
+     "letters": [],
+     "words": [
+      "просыпаться",
+      "умываться",
+      "одеваться",
+      "причёсываться",
+      "бриться",
+      "принимать",
+      "встречать",
+      "провожать",
+      "возвращаться"
+     ],
+     "bear": "Aufstehen, waschen, anziehen: Verben mit -ся, die den Alltag bestimmen.",
+     "gen": 1
+    },
+    {
+     "id": "v9",
+     "title": "Literatur",
+     "letters": [],
+     "words": [
+      "литература",
+      "писатель",
+      "поэт",
+      "стихи",
+      "роман",
+      "рассказ",
+      "герой",
+      "сказка",
+      "страница"
+     ],
+     "bear": "Dichter, Romane, Märchen: Wörter, die man in jedem Buchladen sieht.",
+     "gen": 1
+    },
+    {
+     "id": "v10",
+     "title": "Geschichte",
+     "letters": [],
+     "words": [
+      "век",
+      "эпоха",
+      "империя",
+      "революция",
+      "царь",
+      "победа",
+      "герб",
+      "столетие",
+      "стройка"
+     ],
+     "bear": "Jahrhunderte, Epochen, Zaren: Wörter für Geschichtsfreunde.",
+     "gen": 1
+    },
+    {
+     "id": "v11",
+     "title": "Die Transsib",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "transsibirskaya-magistral-samaya-dlinnaya-zh",
+      "eyo-nachali-stroit-v-tysyacha-vosemsot-devya",
+      "stroyka-prodolzhalas-bolshe-dvadcati-let",
+      "ona-soedinyaet-moskvu-i-vladivostok",
+      "poezd-edet-cherez-sem-chasovyh-poyasov",
+      "za-oknom-menyaetsya-priroda",
+      "mnogie-turisty-mechtayut-proehat-po-ney",
+      "a-ty-uzhe-proehal"
+     ],
+     "bear": "Ein Text über die Strecke, die du gerade zurückgelegt hast.",
+     "gen": 1
+    },
+    {
+     "id": "v12",
+     "title": "Weisheit",
+     "letters": [],
+     "words": [
+      "пословица",
+      "поговорка",
+      "мудрость",
+      "тайна",
+      "чудо",
+      "легенда",
+      "вера",
+      "судьба",
+      "шутка"
+     ],
+     "bear": "Sprichwörter, Rätsel, Legenden: Russen lieben alles, was klug klingt.",
+     "gen": 1
+    },
+    {
+     "id": "v13",
+     "title": "Sprichwörter",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "sem-raz-otmeryay-odin-raz-otrezh",
+      "ne-imey-sto-rubley-a-imey-sto-druzey",
+      "tishe-edesh-dalshe-budesh",
+      "vek-zhivi-vek-uchis",
+      "trud-kormit-a-len-portit",
+      "v-gostyah-horosho-a-doma-luchshe",
+      "utro-vechera-mudrenee",
+      "bez-truda-ne-vytashchish-i-rybku-iz-pruda"
+     ],
+     "bear": "Russische Sprichwörter: kurz, klug, manchmal ein bisschen derb.",
+     "gen": 1
+    },
+    {
+     "id": "v14",
+     "title": "Gefühle II",
+     "letters": [],
+     "words": [
+      "волнение",
+      "стыд",
+      "гнев",
+      "страх",
+      "скука",
+      "обида",
+      "гордость",
+      "удивление",
+      "настроение"
+     ],
+     "bear": "Stolz, Scham, Wut: noch mehr Wörter, wenn es im Bauch kribbelt.",
+     "gen": 1
+    },
+    {
+     "id": "v15",
+     "title": "Wie fühlst du dich?",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "kak-ty-sebya-chuvstvuesh",
+      "ya-schastliv-no-nemnogo-grustnyy",
+      "pochemu",
+      "potomu-chto-poezdka-skoro-konchitsya",
+      "ne-grusti-my-mnogoe-uvideli-i-uznali",
+      "da-ty-prav-ya-ne-zhaleyu-ni-o-chyom",
+      "teper-ya-gordyy-za-nas"
+     ],
+     "bear": "Ein Gespräch über Gefühle am Ende der Reise.",
+     "gen": 1
+    },
+    {
+     "id": "v16",
+     "title": "Werden und bleiben",
+     "letters": [],
+     "words": [
+      "оставаться",
+      "становиться",
+      "казаться",
+      "получаться",
+      "происходить",
+      "находиться",
+      "являться",
+      "существовать",
+      "случиться"
+     ],
+     "bear": "Bleiben, werden, scheinen: Verben, die ganze Sätze tragen.",
+     "grammar": {
+      "title": "werden, bleiben, sein: der Instrumental",
+      "text": "Nach станови́ться (werden), явля́ться (sein) und oft nach рабо́тать (arbeiten als) und быть (wenn es um eine Rolle geht) steht der Instrumental: Он стал врачо́м (Er wurde Arzt). Я хочу́ быть учи́телем (Ich möchte Lehrer sein).",
+      "examples": [
+       {
+        "ru": "Он стал врачо́м.",
+        "de": "Er wurde Arzt."
+       },
+       {
+        "ru": "Я хочу́ быть учи́телем.",
+        "de": "Ich möchte Lehrer sein."
+       },
+       {
+        "ru": "Она́ рабо́тает инжене́ром.",
+        "de": "Sie arbeitet als Ingenieurin."
+       },
+       {
+        "ru": "Москва́ явля́ется столи́цей.",
+        "de": "Moskau ist die Hauptstadt."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "v17",
+     "title": "Gedanken",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "kogda-ya-nachal-ya-ne-znal-ni-odnoy-bukvy",
+      "teper-ya-chitayu-po-russki",
+      "ya-pishu-pisma-i-pozdravleniya",
+      "ya-ponimayu-chto-govoryat-lyudi-vokrug",
+      "eto-ne-bylo-prosto",
+      "no-eto-bylo-interesno",
+      "ya-hochu-uchit-russkiy-dalshe",
+      "mozhet-byt-ya-uvizhu-eti-mesta-snova"
+     ],
+     "bear": "Ein Text über das Gelernte. Ein Buch über das eigene Lernen.",
+     "gen": 1
+    },
+    {
+     "id": "v18",
+     "title": "Große Zahlen",
+     "letters": [],
+     "words": [
+      "миллион",
+      "миллиард",
+      "треть",
+      "несколько",
+      "многие",
+      "всего",
+      "оба",
+      "примерно",
+      "почти"
+     ],
+     "bear": "Eine Million, ein Drittel, ungefähr: Zahlen, die man in Texten oft liest.",
+     "grammar": {
+      "title": "Zahlen in Texten",
+      "text": "Mit не́сколько und мно́гие beschreibst du ungenaue Mengen: не́сколько дней, мно́гие лю́ди. о́ба (männlich) / о́бе (weiblich) heißt „beide“. Genaue Zahlen: ты́сяча, миллио́н, миллиа́рд behandelst du wie Hauptwörter (две ты́сячи, пять миллио́нов).",
+      "examples": [
+       {
+        "ru": "не́сколько дней",
+        "de": "einige Tage"
+       },
+       {
+        "ru": "о́ба бра́та",
+        "de": "beide Brüder"
+       },
+       {
+        "ru": "две ты́сячи",
+        "de": "zweitausend"
+       },
+       {
+        "ru": "пять миллио́нов",
+        "de": "fünf Millionen"
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "v19",
+     "title": "Füllwörter",
+     "letters": [],
+     "words": [
+      "пожалуй",
+      "ну",
+      "даже",
+      "просто",
+      "совсем",
+      "довольно",
+      "опять",
+      "снова",
+      "лишь"
+     ],
+     "bear": "Kleine Wörter, die jedem Satz Farbe geben: „eigentlich“, „sogar“, „einfach“.",
+     "gen": 1
+    },
+    {
+     "id": "v20",
+     "title": "Erinnerungen",
+     "letters": [],
+     "words": [
+      "воспоминание",
+      "впечатление",
+      "конец",
+      "начало",
+      "финал",
+      "окончание",
+      "отъезд",
+      "возвращение",
+      "приезд"
+     ],
+     "bear": "Rückblick und Abschied: Anfang, Ende, Wiedersehen.",
+     "gen": 1
+    },
+    {
+     "id": "v21",
+     "title": "Abschied",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "nu-vot-my-pochti-na-meste",
+      "da-konechnaya-stanciya-vladivostok",
+      "kak-bystro-proletela-doroga",
+      "tebe-bylo-skuchno",
+      "net-ni-odnoy-minuty",
+      "togda-do-vstrechi",
+      "do-vstrechi-ya-budu-zhdat"
+     ],
+     "bear": "Ein Gespräch am Ende der Fahrt. Man sagt ja nie Lebewohl.",
+     "gen": 1
+    },
+    {
+     "id": "v22",
+     "title": "Die Endstation",
+     "letters": [],
+     "words": [
+      "владивосток",
+      "тихий",
+      "побережье",
+      "крепость",
+      "конечная",
+      "восточный",
+      "дальневосточный",
+      "рыбный",
+      "портовый"
+     ],
+     "bear": "Die Lektion für die letzte Haltestelle: Wörter, die dich hierher gebracht haben.",
+     "grammar": {
+      "title": "Die sechs Fälle auf einen Blick",
+      "text": "Nominativ (кто? что?): Wörterbuchform. Genitiv (кого́? чего́?): von, ohne, für, nach Mengen. Dativ (кому́? чему́?): mir, ihm, es gefällt. Akkusativ (кого́? что?): Objekt, Richtung. Instrumental (кем? чем?): mit wem, womit, Beruf. Präpositiv (о ком? о чём? где?): wo und worüber. Das Gerüst für jeden Satz.",
+      "examples": [
+       {
+        "ru": "Э́то дом.",
+        "de": "Nominativ: Das ist ein Haus."
+       },
+       {
+        "ru": "У меня́ нет до́ма.",
+        "de": "Genitiv: Ich habe kein Haus."
+       },
+       {
+        "ru": "Я иду́ к до́му.",
+        "de": "Dativ: Ich gehe zum Haus."
+       },
+       {
+        "ru": "Я ви́жу дом.",
+        "de": "Akkusativ: Ich sehe ein Haus."
+       },
+       {
+        "ru": "Я с дру́гом.",
+        "de": "Instrumental: Ich bin mit einem Freund."
+       },
+       {
+        "ru": "Я в до́ме.",
+        "de": "Präpositiv: Ich bin im Haus."
+       }
+      ]
+     },
+     "gen": 1
+    },
+    {
+     "id": "v23",
+     "title": "Endstation",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "my-priehali-vo-vladivostok",
+      "eto-konechnaya-stanciya-transsibirskoy-magis",
+      "zdes-konchayutsya-relsy-i-nachinaetsya-more",
+      "nad-buhtoy-krichat-chayki",
+      "veter-pahnet-solyu-i-ryboy",
+      "my-stoim-na-beregu-tihogo-okeana",
+      "my-sdelali-eto",
+      "ura"
+     ],
+     "bear": "Das Ende der Reise. Der Bär hält eine kleine Rede, aber er weint nicht. Er hat nur was im Auge.",
+     "gen": 1
+    },
+    {
+     "id": "v24",
+     "title": "Freies Gespräch",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "zdravstvuyte-kak-vas-zovut",
+      "menya-zovut-irina-a-vas",
+      "menya-zovut-pyotr-ya-priehal-iz-germanii",
+      "vy-horosho-govorite-po-russki-2",
+      "spasibo-ya-uchil-yazyk-ochen-dolgo",
+      "skolko-vremeni-vy-zdes",
+      "tri-dnya-mne-zdes-ochen-nravitsya",
+      "prihodite-k-nam-v-gosti-na-uzhin",
+      "s-udovolstviem-spasibo-za-priglashenie",
+      "togda-do-zavtra-do-svidaniya"
+     ],
+     "bear": "Das große Abschlussgespräch: ein Dialog ganz ohne Hilfe.",
+     "gen": 1
+    },
+    {
+     "id": "v25",
+     "title": "Ich kann Russisch",
+     "letters": [],
+     "words": [],
+     "phrases": [
+      "ya-chitayu-russkie-slova-i-teksty",
+      "ya-pishu-russkie-slova-i-predlozheniya",
+      "ya-ponimayu-chto-govoryat-po-russki",
+      "ya-mogu-chitat-vyveski-menyu-i-pisma",
+      "ya-znayu-bolee-tysyachi-slov",
+      "ya-znayu-shest-padezhey",
+      "ya-ne-boyus-oshibatsya",
+      "spasibo-za-puteshestvie"
+     ],
+     "bear": "Ein letzter Text. Lies ihn laut und sei stolz.",
+     "gen": 1
+    }
+   ],
+   "intro": "Endstation Wladiwostok! Nach rund 9.300 Kilometern schaust du auf den Pazifik. Hier lernst du die Wörter, mit denen man Briefe schreibt, über Geschichte und Literatur spricht und seine Gedanken ausdrückt. Und dann bist du fertig.",
+   "boss": {
+    "name": "Kapitän Smirnow",
+    "emoji": "⚓",
+    "intro": "Kapitän Smirnow steht am Bug seines Schiffes: „Letzte Prüfung, Reisender. Alles, was du gelernt hast, nimm mit an Bord. Lies, höre, schreibe – dann darfst du ablegen.“",
+    "win": "Smirnow nimmt die Mütze ab und verneigt sich tief. „Ich kenne keinen, der es so weit gebracht hat. Willkommen, Kollege!“"
+   }
+  }
+ ]
 }

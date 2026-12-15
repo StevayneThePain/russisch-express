@@ -1,4 +1,5 @@
 import { letters, phrases, stations, words } from '../content'
+import { lessonTotals } from './journey'
 import { isRetiredKey, masteryOf } from './srs'
 import type { ChestKind, CardRecord, Profile } from './types'
 import { levelFor } from './xp'
@@ -17,6 +18,7 @@ export type Metrics = {
   level: number
   bought: number
   chestsOpened: number
+  lessons: number
 }
 
 export function metricsOf(p: Profile, cards: Map<string, CardRecord>): Metrics {
@@ -38,6 +40,7 @@ export function metricsOf(p: Profile, cards: Map<string, CardRecord>): Metrics {
     level: levelFor(p.xp).level,
     bought: p.owned.filter((id) => !['o-ushanka', 't-standard', 'w-plazkart'].includes(id)).length,
     chestsOpened: p.chestsOpened,
+    lessons: lessonTotals(p).done,
   }
 }
 
@@ -53,6 +56,7 @@ export type Achievement = {
 }
 
 const bossCount = stations.filter((s) => s.available && s.boss).length
+const lessonCount = stations.filter((s) => s.available).reduce((n, s) => n + s.lessons.length, 0)
 
 export const ACHIEVEMENTS: Achievement[] = [
   { id: 'first-round', icon: '🚂', title: 'Erste Fahrt', desc: 'Schließe deine erste Runde ab.', reward: 10, progress: (m) => [m.rounds, 1] },
@@ -63,17 +67,32 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'words-25', icon: '📖', title: '25 Wörter', desc: 'Lerne 25 Wörter und Sätze.', reward: 15, progress: (m) => [m.words, 25] },
   { id: 'words-75', icon: '📚', title: '75 Wörter', desc: 'Lerne 75 Wörter und Sätze.', reward: 30, progress: (m) => [m.words, 75] },
   { id: 'words-150', icon: '🏛️', title: '150 Wörter', desc: `Lerne 150 Wörter und Sätze (es gibt ${words.length + phrases.length}).`, reward: 60, chest: 'bronze', progress: (m) => [m.words, 150] },
+  { id: 'words-300', icon: '📜', title: '300 Wörter', desc: 'Lerne 300 Wörter und Sätze.', reward: 80, progress: (m) => [m.words, 300] },
+  { id: 'words-600', icon: '🗝️', title: '600 Wörter', desc: 'Lerne 600 Wörter und Sätze.', reward: 120, chest: 'bronze', progress: (m) => [m.words, 600] },
+  { id: 'words-1000', icon: '🌟', title: 'Tausend Wörter', desc: 'Lerne 1000 Wörter und Sätze.', reward: 200, chest: 'silber', progress: (m) => [m.words, 1000] },
+  { id: 'words-1500', icon: '👑', title: 'Wörter-Zar', desc: 'Lerne 1500 Wörter und Sätze.', reward: 300, chest: 'gold', progress: (m) => [m.words, 1500] },
+  { id: 'lessons-25', icon: '🧭', title: '25 Lektionen', desc: 'Schließe 25 Lektionen ab.', reward: 40, progress: (m) => [m.lessons, 25] },
+  { id: 'lessons-100', icon: '🗺️', title: '100 Lektionen', desc: 'Schließe 100 Lektionen ab.', reward: 120, chest: 'silber', progress: (m) => [m.lessons, 100] },
+  { id: 'lessons-all', icon: '🏁', title: 'Alle Lektionen', desc: `Schließe alle ${lessonCount} Lektionen ab.`, reward: 300, chest: 'gold', progress: (m) => [m.lessons, lessonCount] },
   { id: 'streak-3', icon: '🔥', title: 'Drei Tage am Stück', desc: 'Erreiche einen 3-Tage-Streak.', reward: 10, progress: (m) => [m.streakBest, 3] },
   { id: 'streak-7', icon: '🔥', title: 'Eine ganze Woche', desc: 'Erreiche einen 7-Tage-Streak.', reward: 25, chest: 'bronze', progress: (m) => [m.streakBest, 7] },
+  { id: 'rounds-100', icon: '🚃', title: 'Hundert Fahrten', desc: 'Schließe 100 Runden ab.', reward: 60, progress: (m) => [m.rounds, 100] },
+  { id: 'rounds-300', icon: '🚄', title: 'Dauerläufer', desc: 'Schließe 300 Runden ab.', reward: 150, chest: 'silber', progress: (m) => [m.rounds, 300] },
   { id: 'streak-30', icon: '🌋', title: 'Ein ganzer Monat', desc: 'Erreiche einen 30-Tage-Streak.', reward: 100, chest: 'gold', progress: (m) => [m.streakBest, 30] },
   { id: 'perfect-1', icon: '💎', title: 'Makellos', desc: 'Spiele eine Runde ohne einen einzigen Fehler.', reward: 15, progress: (m) => [m.perfect, 1] },
   { id: 'combo-10', icon: '⚡', title: 'Funkenflug', desc: 'Erreiche eine 10er-Combo.', reward: 15, progress: (m) => [m.bestCombo, 10] },
   { id: 'write-50', icon: '✍️', title: 'Schönschreiber', desc: 'Schreibe 50 Mal richtig.', reward: 20, progress: (m) => [m.write, 50] },
+  { id: 'write-250', icon: '🖋️', title: 'Meisterschreiber', desc: 'Schreibe 250 Mal richtig.', reward: 60, progress: (m) => [m.write, 250] },
+  { id: 'listen-250', icon: '🎧', title: 'Ohren wie ein Luchs', desc: 'Löse 250 Hörübungen richtig.', reward: 60, progress: (m) => [m.listen, 250] },
   { id: 'listen-50', icon: '👂', title: 'Gute Ohren', desc: 'Löse 50 Hörübungen richtig.', reward: 20, progress: (m) => [m.listen, 50] },
   { id: 'boss-1', icon: '🥊', title: 'Erster Boss', desc: 'Besiege deinen ersten Boss.', reward: 30, progress: (m) => [m.bosses, 1] },
   { id: 'boss-all', icon: '🏆', title: 'Alle Bosse', desc: `Besiege alle ${bossCount} Bosse.`, reward: 100, chest: 'gold', progress: (m) => [m.bosses, bossCount] },
   { id: 'level-5', icon: '⬆️', title: 'Level 5', desc: 'Erreiche Level 5.', reward: 20, progress: (m) => [m.level, 5] },
   { id: 'level-10', icon: '🚀', title: 'Level 10', desc: 'Erreiche Level 10.', reward: 40, progress: (m) => [m.level, 10] },
+  { id: 'sitzt-100', icon: '🧠', title: 'Gedächtnis wie ein Elefant', desc: '100 Karten sitzen fest im Gedächtnis.', reward: 60, progress: (m) => [m.sitzt, 100] },
+  { id: 'sitzt-500', icon: '🐘', title: 'Unvergesslich', desc: '500 Karten sitzen fest im Gedächtnis.', reward: 200, chest: 'gold', progress: (m) => [m.sitzt, 500] },
+  { id: 'level-20', icon: '🌠', title: 'Level 20', desc: 'Erreiche Level 20.', reward: 80, progress: (m) => [m.level, 20] },
+  { id: 'level-30', icon: '👑', title: 'Level 30', desc: 'Erreiche Level 30.', reward: 150, chest: 'silber', progress: (m) => [m.level, 30] },
   { id: 'sitzt-20', icon: '✅', title: 'Das sitzt!', desc: '20 Karten sitzen fest im Gedächtnis.', reward: 25, progress: (m) => [m.sitzt, 20] },
   { id: 'shop-1', icon: '🛍️', title: 'Shopping-Bär', desc: 'Besorge dir etwas aus dem Laden oder aus einer Truhe.', reward: 10, progress: (m) => [m.bought, 1] },
   { id: 'chests-5', icon: '🎁', title: 'Schatzsucher', desc: 'Öffne 5 Truhen.', reward: 20, progress: (m) => [m.chestsOpened, 5] },

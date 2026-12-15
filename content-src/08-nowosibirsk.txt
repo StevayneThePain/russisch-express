@@ -1,0 +1,242 @@
+# Station 8: Nowosibirsk – Zeit, Uhr, Tagesablauf, Vergangenheit
+@station nowosibirsk | Nowosibirsk | Новосиби'рск | Zeit & Alltag
+@intro Nowosibirsk ist die größte Stadt Sibiriens. Hier lernst du die Uhr, Wochentage, Monate und das Wetter, erzählst von deinem Tag und sprichst über Gestern und Morgen.
+@boss Uhrmacher Lew | ⏰ | Uhrmacher Lew hält sein Zifferblatt hoch: „Wann? Wie spät? Wie war's gestern? Zeit ist Geld, Reisender – antworte schnell!“ | Lew zieht seine Uhr auf und nickt zufrieden. „Pünktlich wie die Transsib!“
+@card Größte Stadt Sibiriens | 🏙️🎭🚂 | #2a9d8f | #264653 | Приве'т из Новосиби'рска! | Nowosibirsk ist die größte Stadt Sibiriens und entstand erst 1893 mit dem Bau der Eisenbahnbrücke über den Ob.
+
+@lesson w1 | Fragewörter | Wer, was, wo, wann: die Schlüssel für jedes Gespräch.
+w где | wo
+w куда' | wohin
+w отку'да | woher
+w когда' | wann
+w почему' | warum
+w заче'м | wozu
+w кото'рый | der (Relativpronomen); welcher
+w вопро'с | Frage
+w отве'т | Antwort
+g Fragen stellen | Russische Fragen beginnen mit dem Fragewort, die Wortstellung bleibt oft wie im Aussagesatz. Ohne Fragewort hebst du am Satzende nur die Stimme: Ты зна́ешь? Wo? где, wohin? куда́, woher? отку́да – drei Wörter, die du nicht verwechseln darfst. | Где ты живёшь? = Wo wohnst du? ; Куда' ты идёшь? = Wohin gehst du? ; Отку'да вы? = Woher sind Sie?
+
+@lesson w2 | Wochentage | Montag ist auch auf Russisch hart. Aber du hast Freitag vor Augen.
+w понеде'льник | Montag
+w вто'рник | Dienstag
+w среда' | Mittwoch
+w четве'рг | Donnerstag
+w пя'тница | Freitag
+w суббо'та | Samstag
+w воскресе'нье | Sonntag
+w неде'ля | Woche
+w выходны'е | Wochenende, freie Tage
+g Wann? – в + Akkusativ | Für Wochentage sagst du в und den Akkusativ: в понеде́льник (am Montag), в пя́тницу (am Freitag). Weibliche Wörter ändern -а → -у, -я → -ю: в суббо́ту, в сре́ду, в неде́лю. | в понеде'льник = am Montag ; в пя'тницу = am Freitag ; в суббо'ту = am Samstag ; в воскресе'нье = am Sonntag
+
+@lesson w3 | Monate | Zwölf Monate. Alle männlich, alle leicht zu erkennen: Januar heißt bei uns fast gleich.
+w янва'рь | Januar
+w февра'ль | Februar
+w март | März
+w апре'ль | April
+w ме'сяц | Monat
+w ию'нь | Juni
+w ию'ль | Juli
+w а'вгуст | August
+w сентя'брь | September
+g Wann? – в + Präpositiv | Monate sind männlich und stehen mit в im Präpositiv: в январе́, в ма́рте, в ма́е, в ию́ле. Bei Monaten auf -ь ist die Endung betont -е: в апре́ле, в сентябре́. | в январе' = im Januar ; в ма'рте = im März ; в ию'ле = im Juli ; в сентябре' = im September
+
+@lesson w4 | Noch drei Monate | Die letzten drei und die Jahreszeiten.
+w октя'брь | Oktober
+w ноя'брь | November
+w дека'брь | Dezember
+w весна' | Frühling
+w ле'то | Sommer
+w о'сень | Herbst
+w год | Jahr
+w календа'рь | Kalender
+w да'та | Datum
+
+@lesson w5 | Wann? | Heute, gestern, morgen: die Wörter, mit denen du dein Leben erzählst.
+w сего'дня | heute
+w вчера' | gestern
+w за'втра | morgen
+w сейча'с | jetzt
+w у'тром | morgens
+w днём | tagsüber
+w ве'чером | abends
+w но'чью | nachts
+w всегда' | immer
+
+@lesson w6 | Wie oft? | Ein bisschen Häufigkeit für jeden Tagesablauf.
+w ча'сто | oft
+w ре'дко | selten
+w иногда' | manchmal
+w никогда' | nie
+w ско'ро | bald
+w давно' | schon lange
+w по'здно | spät
+w ра'но | früh
+w ка'ждый | jeder
+g Nie und immer: Doppelte Verneinung | Im Russischen verneinst du doppelt: Я никогда́ не говорю́ по-неме́цки heißt „Ich spreche nie Deutsch“, wörtlich „nie nicht“. Die Verneinung не darf bei никогда́, никто́, ничего́ nie fehlen. | Я никогда' не опа'здываю. = Ich komme nie zu spät. ; Он ча'сто звони'т. = Er ruft oft an. ; Я иногда' гуля'ю. = Ich gehe manchmal spazieren.
+
+@lesson w7 | Ein Tag | Der Tag von früh bis spät: Alles, was du ständig tust.
+w встава'ть | aufstehen
+w за'втракать | frühstücken
+w обе'дать | zu Mittag essen
+w у'жинать | zu Abend essen
+w идти' | gehen (zu Fuß)
+w приходи'ть | kommen
+w начина'ть | beginnen
+w конча'ть | beenden
+w ложи'ться | sich hinlegen
+
+@lesson w8 | Mahlzeiten | Frühstück, Mittag, Abend: wann man was isst.
+w за'втрак | Frühstück
+w обе'д | Mittagessen
+w у'жин | Abendessen
+w у'тро | Morgen
+w по'лдень | Mittag, zwölf Uhr
+w ве'чер | Abend
+w ночь | Nacht
+w сон | Schlaf, Traum
+w спать | schlafen
+g Verben mit -ся: sich … | Mit -ся (nach Vokalen -сь) wird ein Verb rückbezüglich: учи́ться (lernen), ложи́ться (sich hinlegen), занима́ться (sich beschäftigen). Die Endung sieht so aus: я учу́сь, ты у́чишься, он у́чится, мы у́чимся, вы у́читесь, они́ у́чатся. | я учу'сь, ты у'чишься = ich lerne, du lernst ; они' у'чатся = sie lernen ; Он ложи'тся спать. = Er legt sich schlafen.
+
+@lesson w9 | Mein Tagesablauf | Wie ein Tag in Nowosibirsk aussieht. Lies den Text mit deinem eigenen Tag im Kopf.
+p Я встаю' в семь часо'в. | Ich stehe um sieben Uhr auf.
+p Я за'втракаю до'ма. | Ich frühstücke zu Hause.
+p Пото'м я иду' на рабо'ту. | Dann gehe ich zur Arbeit.
+p Я обе'даю в кафе'. | Ich esse im Café zu Mittag.
+p Ве'чером я чита'ю. | Abends lese ich.
+p В оди'ннадцать часо'в я ложу'сь спать. | Um elf Uhr lege ich mich schlafen.
+
+@lesson w10 | Uhrzeit | Wie spät ist es? Stunden, Minuten, halb: alles, was zur Uhr gehört.
+w по'лночь | Mitternacht
+w мину'та | Minute
+w секу'нда | Sekunde
+w буди'льник | Wecker
+w полови'на | Hälfte
+w че'тверть | Viertel
+w часы' | Uhr (Armbanduhr)
+w то'чно | genau
+w опа'здывать | zu spät kommen
+g Wie spät ist es? | Сейча́с оди́н час, два часа́, пять часо́в. Wie bei den Rubeln: 1 → час, 2–4 → часа́, ab 5 → часо́в. Mit „halb“ sagst du полови́на und die nächste Stunde: полови́на тре́тьего = halb drei (wörtlich „Hälfte des dritten“). Um wie viel Uhr? в + Akkusativ: в три часа́. | Сейча'с оди'н час. = Es ist ein Uhr. ; Сейча'с пять часо'в. = Es ist fünf Uhr. ; в три часа' = um drei Uhr ; полови'на седьмо'го = halb sieben
+
+@lesson w11 | Wie spät? | Eine kleine Fahrplanauskunft. Der Zug wartet nicht.
+d fahrplan
+A Скажи'те, пожа'луйста, кото'рый час? | Sagen Sie bitte, wie spät ist es?
+B Сейча'с два часа'. | Es ist zwei Uhr.
+A А во ско'лько отхо'дит по'езд? | Und wann fährt der Zug ab?
+B В три часа' де'сять мину'т. | Um drei Uhr zehn.
+A Спаси'бо! У меня' ещё есть вре'мя. | Danke! Ich habe noch Zeit.
+B Да, но не опа'здывайте! | Ja, aber kommen Sie nicht zu spät!
+
+@lesson w12 | Wetter | Sibirien hat nur zwei Wettersorten: kalt und sehr kalt. Aber lerne alle.
+w пого'да | Wetter
+w со'лнце | Sonne
+w дождь | Regen
+w снег | Schnee
+w ве'тер | Wind
+w о'блако | Wolke
+w моро'з | Frost
+w жара' | Hitze
+w тума'н | Nebel
+g Wetter ohne Subjekt | Beim Wetter braucht man oft kein Subjekt: Хо́лодно (es ist kalt), Жа́рко (es ist heiß), Идёт снег (es schneit), Идёт дождь (es regnet). Wörtlich: „Es geht Schnee.“ | Сего'дня хо'лодно. = Heute ist es kalt. ; Идёт снег. = Es schneit. ; Идёт дождь. = Es regnet. ; Ле'то жа'ркое. = Der Sommer ist heiß.
+
+@lesson w13 | Das Wetterwort | Zwölf Grad, Schnee, Sonne: kleine Wörter für die Temperatur.
+w хо'лодно | kalt (es ist kalt)
+w жа'рко | heiß (es ist heiß)
+w тепло' | warm
+w прохла'дно | kühl
+w со'лнечно | sonnig
+w ве'трено | windig
+w гра'дус | Grad
+w плюс | plus
+w мину'с | minus
+
+@lesson w14 | Wetterbericht | Ein Wetterbericht, wie ihn Reisende im Radio hören.
+p Сего'дня хо'лодно. | Heute ist es kalt.
+p Идёт снег. | Es schneit.
+p Мину'с пятна'дцать гра'дусов. | Minus fünfzehn Grad.
+p За'втра бу'дет со'лнечно. | Morgen wird es sonnig sein.
+p Ве'тра нет. | Es ist windstill.
+p В ию'ле тепло' и со'лнечно. | Im Juli ist es warm und sonnig.
+p Ле'том я люблю' гуля'ть. | Im Sommer gehe ich gern spazieren.
+p Зимо'й в Сиби'ри о'чень хо'лодно. | Im Winter ist es in Sibirien sehr kalt.
+
+@lesson w15 | Vergangenheit | Was war, ist leicht: -л, -ла, -ло, -ли. Mehr braucht es nicht.
+w был | war (männlich)
+w была' | war (weiblich)
+w бы'ло | war (sächlich)
+w бы'ли | waren
+w ра'ньше | früher, vorher
+w раз | Mal
+w до | bis, vor
+w по'сле | nach
+w пото'м | dann, später
+g Die Vergangenheit | Für die Vergangenheit hängst du an den Infinitiv ohne -ть ein -л (männlich), -ла (weiblich), -ло (sächlich) oder -ли (Mehrzahl): чита́ть → я чита́л / чита́ла. Das Verb richtet sich nach dem Geschlecht dessen, der spricht. | Он чита'л. = Er las. ; Она' чита'ла. = Sie las. ; Они' чита'ли. = Sie lasen. ; Я была' до'ма. = Ich war zu Hause. (Frau)
+
+@lesson w16 | Gestern | Ein Text über Gestern. Vergangenheit lesen und raten.
+p Вчера' я был до'ма. | Gestern war ich zu Hause.
+p Я чита'л кни'гу. | Ich las ein Buch.
+p Пото'м я смотре'л фильм. | Dann sah ich einen Film.
+p Она' рабо'тала до пяти' часо'в. | Sie arbeitete bis fünf Uhr.
+p Мы обе'дали в кафе'. | Wir aßen im Café zu Mittag.
+p По'сле обе'да они' гуля'ли. | Nach dem Mittagessen gingen sie spazieren.
+p Бы'ло о'чень хорошо'. | Es war sehr schön.
+
+@lesson w17 | Zukunft | „Ich werde machen“: Das Futur ist einfacher, als es aussieht.
+w бу'ду | ich werde (sein)
+w бу'дешь | du wirst (sein)
+w бу'дет | er/sie/es wird (sein)
+w бу'дем | wir werden (sein)
+w бу'дут | sie werden
+w пла'ны | Pläne
+w мечта' | Traum, Wunsch
+w возмо'жно | möglich, vielleicht
+w обяза'тельно | unbedingt
+g Die Zukunft: буду + Infinitiv | Das Futur ist leicht: я бу́ду, ты бу́дешь, он бу́дет, мы бу́дем, вы бу́дете, они́ бу́дут plus Infinitiv. Я бу́ду чита́ть = Ich werde lesen. (Es gibt auch ein Futur ohne бу́ду, das lernst du später.) | Я бу'ду чита'ть. = Ich werde lesen. ; Мы бу'дем рабо'тать. = Wir werden arbeiten. ; За'втра бу'дет снег. = Morgen wird es schneien.
+
+@lesson w18 | Morgen | Pläne machen, Verabredungen treffen: Zukunft in der Praxis.
+d plaene
+A Что ты бу'дешь де'лать за'втра? | Was wirst du morgen machen?
+B За'втра я бу'ду рабо'тать. А ты? | Morgen werde ich arbeiten. Und du?
+A Я бу'ду гуля'ть в па'рке. | Ich werde im Park spazieren gehen.
+B Хорошо'! Когда' ты бу'дешь до'ма? | Schön! Wann wirst du zu Hause sein?
+A Ве'чером. Позвони' мне! | Abends. Ruf mich an!
+B Хорошо'. До за'втра! | Gut. Bis morgen!
+
+@lesson w19 | Datum und Termine | Wie du ein Datum sagst – und wann was passiert.
+w пе'рвый | erster
+w второ'й | zweiter
+w тре'тий | dritter
+w четвёртый | vierter
+w пя'тый | fünfter
+w после'дний | letzter
+w пра'здник | Feiertag
+w рожде'ние | Geburt
+w встре'ча | Treffen
+
+@lesson w20 | Feste und Feiertage | Zahlen mit -ый? Das sind die Ordnungszahlen. Dazu die schönsten Feiertage.
+w Рождество' | Weihnachten
+w пиро'жное | Törtchen, Gebäck
+w шампа'нское | Sekt
+w пра'здновать | feiern
+w пожела'ть | wünschen
+w пригласи'ть | einladen
+w го'сти | Gäste
+w вечери'нка | Party
+w поздравля'ть | gratulieren
+g Gratulieren und wünschen | Поздравля́ю! heißt „Ich gratuliere!“. Mit С + Instrumental wünschst du: С днём рожде́ния! (Alles Gute zum Geburtstag!), С Но́вым го́дом! (Frohes neues Jahr!), С Рождество́м! Das ist ein fester Ausdruck. | С днём рожде'ния! = Alles Gute zum Geburtstag! ; С Но'вым го'дом! = Frohes neues Jahr! ; Поздравля'ю! = Ich gratuliere!
+
+@lesson w21 | Einladung | Eine Einladung zum Geburtstag und die Antwort darauf.
+d einladung
+A Приве'т! У меня' за'втра день рожде'ния. | Hallo! Morgen habe ich Geburtstag.
+B Поздравля'ю! Ско'лько тебе' лет? | Ich gratuliere! Wie alt wirst du?
+A Мне два'дцать пять. Приходи' к нам в го'сти! | Ich werde fünfundzwanzig. Komm zu uns zu Besuch!
+B С удово'льствием! Когда' мне прийти'? | Sehr gern! Wann soll ich kommen?
+A В шесть часо'в ве'чера. | Um sechs Uhr abends.
+B Хорошо', я бу'ду. Спаси'бо! | Gut, ich werde da sein. Danke!
+
+@lesson w22 | Eine Postkarte | Ein Text zum Abschluss: Eine Postkarte aus Nowosibirsk.
+p Приве'т из Новосиби'рска! | Gruß aus Nowosibirsk!
+p Здесь о'чень хо'лодно, мину'с два'дцать. | Hier ist es sehr kalt, minus zwanzig.
+p Но го'род краси'вый. | Aber die Stadt ist schön.
+p Вчера' мы гуля'ли в па'рке. | Gestern gingen wir im Park spazieren.
+p За'втра мы бу'дем в теа'тре. | Morgen sind wir im Theater.
+p До ско'рой встре'чи! | Bis bald!

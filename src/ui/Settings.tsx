@@ -171,7 +171,7 @@ export function Settings() {
       <section className="card">
         <h3 className="section-h">Über die App</h3>
         <p className="muted small">
-          Russisch-Express · Version 0.4 (Moskau bis Jekaterinburg, mit Schreiben, Hören, Bossen und Laden). Kein Konto, kein Server, keine Tracker – alles bleibt auf deinem Gerät.
+          Russisch-Express · Version 1.0 (die ganze Reise von Moskau bis Wladiwostok, mit Schreiben, Hören, Bossen und Laden). Kein Konto, kein Server, keine Tracker – alles bleibt auf deinem Gerät.
           Wörter, Betonung und Übersetzungen wurden mit KI erstellt und sorgfältig geprüft. Unsicheres würde hier mit ⚠️ markiert; trotzdem keine Gewähr – bei Zweifeln bitte in einem Wörterbuch nachschlagen.
           Die Lautschrift ist eine Lesehilfe für Deutsche, keine exakte Aussprache.
         </p>

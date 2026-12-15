@@ -59,6 +59,7 @@ describe('Level und Rang', () => {
     expect(rankFor(1)).toBe('Tourist')
     expect(rankFor(5)).toBe('Schaffner')
     expect(rankFor(30)).toBe('Zar')
-    expect(rankFor(100)).toBe('Zar')
+    expect(rankFor(35)).toBe('Zar')
+    expect(rankFor(100)).toBe('Taiga-Legende')
   })
 })

@@ -1,0 +1,260 @@
+# Station 12: Tschita – Stadt, Wege, Verkehr, Hotel, Flughafen, Zug, Notfall
+@station tschita | Tschita | Чита' | Stadt & Wege
+@after ulan-ude
+@intro In Tschita wird es ernst: Du fragst nach dem Weg, nimmst Bus, Flugzeug und Zug, buchst ein Hotel und weißt dir zu helfen, wenn etwas schiefgeht.
+@boss Lotse Wassili | 🧭 | Lotse Wassili breitet eine Karte aus: „Wer reisen will, muss fragen, verstehen und antworten können. Wohin geht es, Reisender?“ | Wassili klappt die Karte zu und salutiert. „Du findest überall hin. Gute Fahrt!“
+@card Stadt der Dekabristen | 🌌🏚️🌲 | #3c4a6b | #c9a66b | Приве'т из Читы'! | In Tschita lebten im 19. Jahrhundert verbannte Dekabristen. Heute gibt es dort ein Museum, das an sie erinnert.
+
+@lesson c1 | In der Stadt | Straßenecken, Ampeln, Haltestellen: was du siehst, wenn du durch die Stadt gehst.
+w райо'н | Stadtteil, Bezirk
+w перекрёсток | Kreuzung
+w светофо'р | Ampel
+w тротуа'р | Gehweg
+w остано'вка | Haltestelle
+w у'гол | Ecke
+w доро'га | Weg, Straße
+w переу'лок | Gasse
+w перехо'д | Übergang
+
+@lesson c2 | Verkehrsmittel | Bus, Auto, Zug, Flugzeug: wie du dich fortbewegst.
+w авто'бус | Bus
+w маши'на | Auto
+w велосипе'д | Fahrrad
+w самолёт | Flugzeug
+w тролле'йбус | Oberleitungsbus
+w маршру'тка | Sammeltaxi
+w электри'чка | Vorortzug
+w теплохо'д | Motorschiff
+w мотоци'кл | Motorrad
+
+@lesson c3 | Den Weg finden | Abbiegen, überqueren, einsteigen: die wichtigsten Verben für den Weg.
+w поверну'ть | abbiegen
+w перейти' | überqueren
+w пройти' | vorbeigehen, durchgehen
+w дойти' | ankommen, hinkommen
+w найти' | finden
+w останови'ться | anhalten, stehen bleiben
+w сесть | sich setzen, einsteigen
+w вы'йти | hinausgehen, aussteigen
+w войти' | hineingehen
+g Wegbeschreibung: der Imperativ vollendet | Für Wegbeschreibungen nimmst du den Imperativ: Идите прямо! Поверните налево! Перейдите улицу! Mit der Höflichkeitsform auf -те. Wenn du fragst, nutzt du das Wort Как: Как пройти к вокзалу? („Wie komme ich zum Bahnhof?“). | Идите' пря'мо. = Gehen Sie geradeaus. ; Поверни'те нале'во. = Biegen Sie links ab. ; Перейди'те у'лицу. = Überqueren Sie die Straße. ; Как пройти' к вокза'лу? = Wie komme ich zum Bahnhof?
+
+@lesson c4 | Nach dem Weg fragen | Ein Gespräch auf der Straße. Wer fragt, kommt weit.
+d weg
+A Извини'те, как пройти' к вокза'лу? | Entschuldigung, wie komme ich zum Bahnhof?
+B Иди'те пря'мо, а пото'м нале'во. | Gehen Sie geradeaus und dann nach links.
+A Э'то далеко'? | Ist es weit?
+B Нет, о'коло пяти' мину'т пешко'м. | Nein, etwa fünf Minuten zu Fuß.
+A Спаси'бо! А где остано'вка авто'буса? | Danke! Und wo ist die Bushaltestelle?
+B Она' сле'ва, напро'тив апте'ки. | Sie ist links, gegenüber der Apotheke.
+A Огро'мное спаси'бо! | Vielen Dank!
+B Не за что! | Keine Ursache!
+
+@lesson c5 | Orte in der Stadt | Bibliothek, Flughafen, Hotel: Wo geht man hin?
+w библиоте'ка | Bibliothek
+w аэропо'рт | Flughafen
+w гости'ница | Hotel
+w поли'ция | Polizei
+w стадио'н | Stadion
+w ба'ня | Banja, Sauna
+w кинотеа'тр | Kino
+w зоопа'рк | Zoo
+w бассе'йн | Schwimmbad
+
+@lesson c6 | Wo und wohin? | Links, rechts, vorn, hinten: lernen, wo etwas ist.
+w сле'ва | links
+w спра'ва | rechts
+w сза'ди | hinten
+w впереди' | vorn
+w напро'тив | gegenüber
+w вну'три | drinnen
+w снару'жи | draußen
+w наверху' | oben
+w внизу' | unten
+g Wo? oder wohin? | Auf die Frage gде? („wo?“) kommt der Präpositiv: Я в шко́ле. Auf куда́? („wohin?“) kommt der Akkusativ: Я иду́ в шко́лу. Dieselbe Präposition в oder на, ein anderer Fall. Er ist in der Bank (в ба́нке), er geht in die Bank (в банк). | Я в шко'ле. = Ich bin in der Schule. ; Я иду' в шко'лу. = Ich gehe in die Schule. ; Он на по'чте. = Er ist auf der Post. ; Он идёт на по'чту. = Er geht zur Post.
+
+@lesson c7 | Wo ist das? | Eine Wegbeschreibung als Text. Lies mit dem Finger auf der Karte.
+p Банк сле'ва, а апте'ка спра'ва. | Die Bank ist links und die Apotheke rechts.
+p Гости'ница напро'тив вокза'ла. | Das Hotel ist gegenüber dem Bahnhof.
+p Сза'ди парк, впереди' пло'щадь. | Hinten ist ein Park, vorn ein Platz.
+p Библиоте'ка нахо'дится о'коло шко'лы. | Die Bibliothek liegt neben der Schule.
+p Я нахожу'сь вну'три зда'ния. | Ich befinde mich im Gebäude.
+p Он идёт в магази'н, а она' идёт на по'чту. | Er geht in den Laden und sie geht zur Post.
+p Куда' вы идёте? | Wohin gehen Sie?
+p Я иду' в ба'ню. | Ich gehe in die Banja.
+
+@lesson c8 | Hotelbuchung | Reservieren, einchecken, auschecken: alles für einen guten Aufenthalt.
+w регистра'ция | Anmeldung, Check-in
+w бронь | Reservierung
+w заброни'ровать | reservieren
+w одноме'стный | Einzel-
+w двухме'стный | Doppel-
+w посели'ться | einziehen, einchecken
+w вы'езд | Abreise
+w го'рничная | Zimmermädchen
+w ресе'пшн | Rezeption
+
+@lesson c9 | Im Hotel | Einchecken in Tschita. Mit Pass und Reservierung.
+d hotel
+A Здра'вствуйте! У меня' бронь на фами'лию Ше'фер. | Guten Tag! Ich habe eine Reservierung auf den Namen Schäfer.
+B Одну' мину'ту. Да, одноме'стный но'мер на три но'чи. | Einen Moment. Ja, ein Einzelzimmer für drei Nächte.
+A Да, всё ве'рно. Во ско'лько за'втрак? | Ja, stimmt. Um wie viel Uhr gibt es Frühstück?
+B За'втрак с семи' до десяти' часо'в. | Frühstück von sieben bis zehn Uhr.
+A Спаси'бо. У вас есть интерне'т? | Danke. Haben Sie Internet?
+B Да, па'роль на ка'рточке. | Ja, das Passwort steht auf der Karte.
+A Вот мой па'спорт. | Hier ist mein Pass.
+B Спаси'бо. Ваш но'мер три'ста пять. Вот ключ. | Danke. Ihr Zimmer ist 305. Hier ist der Schlüssel.
+
+@lesson c10 | Reisen | Ein Urlaub, eine Fahrt, ein Reiseleiter: Wörter für Reisende.
+w путеше'ствие | Reise
+w тури'ст | Tourist
+w пое'здка | Fahrt, Reise
+w маршру'т | Route
+w о'тпуск | Urlaub
+w путёвка | Reisepaket
+w экскурсово'д | Reiseführer
+w достопримеча'тельность | Sehenswürdigkeit
+w грани'ца | Grenze
+g Von … bis … | Für Entfernungen und Zeit nutzt du от („von“) und до („bis“), beide mit dem Genitiv: от Москвы́ до Владивосто́ка. Für Uhrzeiten sagst du с („von“) und до: с семи́ до десяти́ часо́в. | от Москвы' до Владивосто'ка = von Moskau bis Wladiwostok ; с семи' до десяти' часо'в = von sieben bis zehn Uhr ; от вокза'ла до це'нтра = vom Bahnhof bis zum Zentrum
+
+@lesson c11 | Am Flughafen | Flug, Gate, Zoll: wie ein Flughafen auf Russisch klingt.
+w рейс | Flug, Fahrt
+w поса'дка | Einsteigen, Boarding
+w вы'лет | Abflug
+w прилёт | Ankunft (Flug)
+w тамо'жня | Zoll
+w контро'ль | Kontrolle
+w пассажи'р | Fahrgast
+w опозда'ние | Verspätung
+w ожида'ние | Wartezeit
+
+@lesson c12 | Am Flughafen | Ein Gespräch am Check-in. Pass und Ticket bereithalten.
+d flug
+A Здра'вствуйте! Како'й рейс на Владивосто'к? | Guten Tag! Welcher Flug geht nach Wladiwostok?
+B Рейс пятьсо'т оди'ннадцать. Он вылета'ет в де'вять. | Flug 511. Er startet um neun.
+A Где регистра'ция? | Wo ist der Check-in?
+B Там, спра'ва. Ваш па'спорт и биле'т, пожа'луйста. | Dort rechts. Ihren Pass und Ihre Fahrkarte, bitte.
+A Вот, пожа'луйста. У меня' оди'н чемода'н. | Bitte sehr. Ich habe einen Koffer.
+B Спаси'бо. Поса'дка в во'семь три'дцать. | Danke. Boarding um halb neun.
+A А где вы'ход? | Und wo ist der Ausgang?
+B Вы'ход но'мер пять. | Gate fünf.
+
+@lesson c13 | Im Zug | Abteil, Schlafwagen, Schaffner: so reist man auf der Transsib.
+w купе' | Abteil
+w плацка'рт | Großraumschlafwagen
+w прово'дник | Schaffner
+w проводни'ца | Schaffnerin
+w бельё | Bettwäsche
+w ве'рхний | oberer
+w ни'жний | unterer
+w ста'нция | Station
+w сто'янка | Halt
+
+@lesson c14 | Mit dem Zug | Wie man sich in der Transsib zurechtfindet. Der Bär ist schon im Abteil.
+d zug
+A До'брый день! Ваш биле'т, пожа'луйста. | Guten Tag! Ihre Fahrkarte, bitte.
+B Вот биле'т. Моё ме'сто в купе'? | Hier ist die Fahrkarte. Ist mein Platz im Abteil?
+A Да, ве'рхняя по'лка. | Ja, die obere Liege.
+B А когда' мы прие'дем в Чи'ту? | Und wann kommen wir in Tschita an?
+A За'втра у'тром, в семь часо'в. | Morgen früh um sieben.
+B Мо'жно получи'ть бельё? | Kann ich Bettwäsche bekommen?
+A Коне'чно. Вот бельё и полоте'нце. | Natürlich. Hier ist die Bettwäsche und ein Handtuch.
+B Спаси'бо, вы о'чень добры'. | Danke, Sie sind sehr freundlich.
+
+@lesson c15 | Lang und kurz | Lang, kurz, weit, nah, leicht, schwer: Wie ist der Weg?
+w дли'нный | lang
+w коро'ткий | kurz
+w широ'кий | breit
+w у'зкий | eng, schmal
+w далёкий | weit entfernt
+w бли'зкий | nah
+w тяжёлый | schwer
+w лёгкий | leicht
+w тру'дный | schwierig
+g Adverb aus Adjektiv | Aus dem Adjektiv wird ein Adverb, wenn du -ый/-ий durch -о ersetzt: лёгкий → легко́, тру́дный → тру́дно, бы́стрый → бы́стро. Oft steht das Adverb mit dem Dativ: Мне легко́ (Mir fällt es leicht), Мне тру́дно (Mir fällt es schwer). | Мне легко'. = Mir fällt es leicht. ; Э'то тру'дно. = Das ist schwer. ; До Читы' далеко'. = Bis Tschita ist es weit. ; Он говори'т бы'стро. = Er spricht schnell.
+
+@lesson c16 | Entfernungen | Meter, Kilometer, Geschwindigkeit: wie weit, wie lang, wie schnell?
+w расстоя'ние | Entfernung
+w киломе'тр | Kilometer
+w метр | Meter
+w сантиме'тр | Zentimeter
+w шаг | Schritt
+w высота' | Höhe
+w ширина' | Breite
+w длина' | Länge
+w ско'рость | Geschwindigkeit
+
+@lesson c17 | Wie weit? Wie lange? | Die Transsib in Zahlen: Weg, Zeit und Tempo.
+p От Москвы' до Владивосто'ка о'коло девяти' ты'сяч киломе'тров. | Von Moskau bis Wladiwostok sind es etwa neuntausend Kilometer.
+p По'езд е'дет семь су'ток. | Der Zug fährt sieben Tage und Nächte.
+p До це'нтра мину'т де'сять пешко'м. | Bis zum Zentrum sind es etwa zehn Minuten zu Fuß.
+p Ско'лько киломе'тров до Читы'? | Wie viele Kilometer sind es bis Tschita?
+p Далеко' ли э'то? | Ist das weit?
+p Нет, э'то совсе'м бли'зко. | Nein, das ist ganz nah.
+p Доро'га дли'нная, но интере'сная. | Der Weg ist lang, aber interessant.
+p Мы е'дем бы'стро. | Wir fahren schnell.
+
+@lesson c18 | Zeitangaben | Vorgestern, übermorgen, in einer Woche, vor einem Monat: Zeit im Satz.
+w че'рез | in (zeitlich), durch
+w наза'д | vor (zeitlich)
+w про'шлый | vergangen
+w бу'дущий | zukünftig
+w сле'дующий | nächster
+w ближа'йший | nächster (am nächsten)
+w послеза'втра | übermorgen
+w позавчера' | vorgestern
+w неда'вно | kürzlich
+g In einer Stunde, vor einer Stunde | „In einer Stunde“ heißt че́рез час, „in zwei Tagen“ че́рез два дня. „Vor einer Stunde“ heißt час наза́д. „Nächste Woche“: на сле́дующей неде́ле; „vergangenes Jahr“: в про́шлом году́. | че'рез час = in einer Stunde ; три дня наза'д = vor drei Tagen ; на сле'дующей неде'ле = nächste Woche ; в про'шлом году' = im vergangenen Jahr
+
+@lesson c19 | Notfall | Hilfe, verloren, gestohlen: Wörter, die man hoffentlich nie braucht.
+w по'мощь | Hilfe
+w пожа'р | Feuer, Brand
+w потеря'ть | verlieren
+w укра'сть | stehlen
+w забы'ть | vergessen
+w вор | Dieb
+w опа'сность | Gefahr
+w сро'чно | dringend
+w ава'рия | Unfall, Panne
+
+@lesson c20 | Hilfe! | Ein Gespräch beim Verlust. Ruhig bleiben, Bär!
+d hilfe
+A Помоги'те! Я потеря'л па'спорт. | Hilfe! Ich habe meinen Pass verloren.
+B Споко'йно. Где вы его' потеря'ли? | Ruhig. Wo haben Sie ihn verloren?
+A Не зна'ю. Мо'жет быть, в по'езде. | Ich weiß nicht. Vielleicht im Zug.
+B Позвони'те в поли'цию. | Rufen Sie die Polizei an.
+A Како'й но'мер поли'ции? | Welche Nummer hat die Polizei?
+B Позвони'те по но'меру сто два. | Rufen Sie die Nummer 102 an.
+A Спаси'бо! Вы мне о'чень помогли'. | Danke! Sie haben mir sehr geholfen.
+B Не за что. | Gern geschehen.
+
+@lesson c21 | Beschwerden | Laut, schmutzig, kaputt: Wie sagst du es höflich?
+w пожа'ловаться | sich beschweren
+w слома'ться | kaputtgehen
+w гря'зно | schmutzig
+w шу'мно | laut
+w ти'хо | leise, still
+w жа'лоба | Beschwerde
+w извине'ние | Entschuldigung
+w верну'ть | zurückgeben
+w замени'ть | ersetzen, tauschen
+g Höflich bitten: не могли́ бы вы …? | Besonders höflich fragst du „Könnten Sie …?“ mit Не могли́ бы вы … и Infinitiv: Не могли́ бы вы помо́чь? So klingt jede Bitte nett. | Не могли' бы вы помо'чь? = Könnten Sie helfen? ; Не могли' бы вы подожда'ть? = Könnten Sie warten? ; Я хоте'л бы пожа'ловаться. = Ich möchte mich beschweren.
+
+@lesson c22 | Eine Beschwerde | Eine Beschwerde im Hotel. Höflich, aber bestimmt.
+d beschwerde
+A Извини'те, в моём но'мере гря'зно. | Entschuldigung, in meinem Zimmer ist es schmutzig.
+B Мы о'чень извиня'емся. Сейча'с придёт го'рничная. | Wir entschuldigen uns sehr. Das Zimmermädchen kommt gleich.
+A И в ко'мнате о'чень шу'мно. | Und im Zimmer ist es sehr laut.
+B У нас есть друго'й но'мер, там ти'хо. | Wir haben ein anderes Zimmer, dort ist es ruhig.
+A Хорошо', я бы хоте'л его' посмотре'ть. | Gut, ich würde es gern ansehen.
+B Не могли' бы вы подожда'ть пять мину'т? | Könnten Sie fünf Minuten warten?
+A Коне'чно. Спаси'бо за по'мощь. | Natürlich. Danke für die Hilfe.
+
+@lesson c23 | Tschita | Ein Text über Tschita. Noch eine Stadt, dann ist der Osten nah.
+p Чита' — го'род в Восто'чной Сиби'ри. | Tschita ist eine Stadt in Ostsibirien.
+p В девятна'дцатом ве'ке здесь жи'ли декабри'сты. | Im 19. Jahrhundert lebten hier Dekabristen.
+p Здесь есть музе'й декабри'стов. | Hier gibt es ein Dekabristenmuseum.
+p Зимо'й в Чите' о'чень хо'лодно. | Im Winter ist es in Tschita sehr kalt.
+p Но лю'ди здесь тёплые и гостеприи'мные. | Aber die Menschen hier sind herzlich und gastfreundlich.
+p Отсю'да мы е'дем да'льше на восто'к. | Von hier aus fahren wir weiter nach Osten.
+p Впереди' ещё оди'н го'род. | Vor uns liegt noch eine Stadt.

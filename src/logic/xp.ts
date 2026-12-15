@@ -61,6 +61,8 @@ const RANKS: { minLevel: number; name: string }[] = [
   { minLevel: 17, name: 'Gouverneur' },
   { minLevel: 23, name: 'Fürst' },
   { minLevel: 30, name: 'Zar' },
+  { minLevel: 40, name: 'Imperator' },
+  { minLevel: 50, name: 'Taiga-Legende' },
 ]
 
 export function rankFor(level: number): string {

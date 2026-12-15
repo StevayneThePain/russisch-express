@@ -1879,3 +1879,74 @@ details summary {
   border-color: var(--line);
   color: var(--muted);
 }
+
+/* Weiter-Knopf und einklappbare Stationen */
+.continue-card {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  width: 100%;
+  border: 0;
+  border-radius: 20px;
+  padding: 16px;
+  color: #fff;
+  font: inherit;
+  background: linear-gradient(135deg, #b3261e, #e0542f);
+  cursor: pointer;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+.continue-card:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+}
+.continue-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 18px;
+}
+.station-head.toggle {
+  width: 100%;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  gap: 8px;
+}
+.station-head .lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.chev {
+  color: var(--muted);
+  font-size: 20px;
+}
+
+/* Grammatik im Spickzettel: einklappbar */
+details.grammar-card {
+  display: block;
+}
+details.grammar-card > summary {
+  cursor: pointer;
+  list-style: none;
+}
+details.grammar-card > summary::-webkit-details-marker {
+  display: none;
+}
+details.grammar-card > summary::after {
+  content: '▸';
+  float: right;
+  color: var(--muted);
+}
+details.grammar-card[open] > summary::after {
+  content: '▾';
+}
+details.grammar-card > p {
+  margin: 10px 0;
+  line-height: 1.5;
+}

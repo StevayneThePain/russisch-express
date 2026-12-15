@@ -1,0 +1,259 @@
+# Station 13: Chabarowsk – Arbeit, Aspekt, Behörden, Medien, Gesellschaft, Pläne
+@station chabarowsk | Chabarowsk | Хаба'ровск | Arbeit & Pläne
+@intro Chabarowsk liegt am Amur, fast am Ende der Reise. Du lernst über Beruf, Behörden, Nachrichten und Gesellschaft zu sprechen, das Verb in beiden Aspekten zu benutzen und von deinen Plänen zu erzählen.
+@boss Direktorin Irina | 💼 | Direktorin Irina schlägt ihre Mappe auf: „Gut, Reisender. Jetzt zeigen wir, ob du ein erwachsener Russisch-Sprecher bist. Berichte, antworte, plane – und das ohne Fehler.“ | Irina klappt die Mappe zu. „Ich stelle dich ein. Als Dolmetscher!“
+@card Die Amurbrücke | 🌉🐟🌅 | #1f6f8b | #f0b27a | Приве'т из Хаба'ровска! | Die Amurbrücke bei Chabarowsk ist mit etwa 2,6 Kilometern eine der längsten Brücken Russlands.
+
+@lesson h1 | Im Büro | Chef, Mitarbeiter, Besprechung: Der Büroalltag in neun Wörtern.
+w нача'льник | Chef
+w дире'ктор | Direktor
+w сотру'дник | Mitarbeiter
+w собра'ние | Versammlung, Besprechung
+w догово'р | Vertrag
+w прое'кт | Projekt
+w отчёт | Bericht
+w коллекти'в | Kollektiv, Team
+w кома'ндировка | Dienstreise
+
+@lesson h2 | Arbeitsverben | Planen, besprechen, entscheiden: was man im Büro tut.
+w пла'нировать | planen
+w организова'ть | organisieren
+w руководи'ть | leiten
+w разрабо'тать | entwickeln
+w обсуди'ть | besprechen
+w реши'ть | entscheiden
+w зако'нчить | beenden
+w сде'лать | fertigmachen
+w подписа'ть | unterschreiben
+
+@lesson h3 | Vollendete Verben | Verben, die ein Ergebnis beschreiben: gelesen, geschrieben, genommen.
+w прочита'ть | durchlesen
+w написа'ть | schreiben (fertig)
+w взять | nehmen
+w сказа'ть | sagen
+w уви'деть | erblicken
+w посмотре'ть | anschauen
+w поня'ть | verstehen
+w вспо'мнить | sich erinnern
+w услы'шать | hören, vernehmen
+g Vollendete Verben und die Zukunft | Ein vollendetes Verb hat im Präsens keine Gegenwart: Mit denselben Endungen bedeutet es Zukunft. Я прочита́ю кни́гу = Ich werde das Buch (ganz) lesen. Я напишу́ письмо́ = Ich schreibe (und beende) den Brief. Mit бу́ду benutzt du dagegen immer das unvollendete Verb: Я бу́ду чита́ть. | Я прочита'ю кни'гу. = Ich werde das Buch fertig lesen. ; Я напишу' письмо'. = Ich werde den Brief schreiben (und fertig machen). ; Я куплю' биле'т. = Ich werde eine Fahrkarte kaufen. ; Он позвони'т. = Er wird anrufen.
+
+@lesson h4 | Unvollendete Partner | Die Gegenstücke: schreiben, geben, erzählen, fragen, antworten, bitten.
+w писа'ть | schreiben
+w дава'ть | geben (wiederholt)
+w расска'зывать | erzählen
+w рассказа'ть | erzählen (fertig)
+w спра'шивать | fragen
+w спроси'ть | fragen (einmal)
+w отвеча'ть | antworten
+w проси'ть | bitten
+w помога'ть | helfen
+g Wann welcher Aspekt? | Das unvollendete Verb (писа́ть) benutzt du für Dauer, Wiederholung und Gewohnheit: Я пишу́ ка́ждый день. Das vollendete (написа́ть) für ein einmaliges Ergebnis: Я написа́л письмо́. Fragen nach Dauer verlangen unvollendet: Что ты де́лал? Fragen nach Ergebnis vollendet: Что ты сде́лал? | Я пишу' ка'ждый день. = Ich schreibe jeden Tag. ; Я написа'л письмо'. = Ich habe einen Brief geschrieben. ; Что ты де'лал? = Was hast du gemacht? ; Что ты сде'лал? = Was hast du erledigt?
+
+@lesson h5 | Pläne schmieden | Was erledigst du morgen? Ein Gespräch mit vollendeten Verben.
+d plaene2
+A Что ты сде'лаешь за'втра? | Was wirst du morgen erledigen?
+B Я напишу' отчёт и позвоню' дире'ктору. | Ich schreibe den Bericht und rufe den Direktor an.
+A А пото'м? | Und dann?
+B Пото'м я куплю' биле'ты и прочита'ю кни'гу. | Dann kaufe ich Fahrkarten und lese das Buch aus.
+A Ты всё успе'ешь? | Schaffst du alles?
+B Наде'юсь. Я бу'ду рабо'тать весь день. | Ich hoffe. Ich werde den ganzen Tag arbeiten.
+A Тогда' я помогу' тебе'. | Dann helfe ich dir.
+B Спаси'бо, ты о'чень добр! | Danke, du bist sehr freundlich!
+
+@lesson h6 | Beruf und Karriere | Bewerbung, Lebenslauf, Gehalt: Wörter für die Arbeitssuche.
+w ка'рьера | Karriere
+w профе'ссия | Beruf
+w зарпла'та | Gehalt
+w вака'нсия | freie Stelle
+w резюме' | Lebenslauf
+w собесе'дование | Vorstellungsgespräch
+w о'пыт | Erfahrung
+w образова'ние | Ausbildung
+w специали'ст | Fachmann
+
+@lesson h7 | Vorstellungsgespräch | Ein Bewerbungsgespräch auf Russisch. Du bist der Bewerber.
+d gespraech
+A Здра'вствуйте! Расскажи'те о себе', пожа'луйста. | Guten Tag! Erzählen Sie bitte etwas über sich.
+B Меня' зову'т А'нна. Я инжене'р, мне три'дцать лет. | Ich heiße Anna. Ich bin Ingenieurin, ich bin dreißig.
+A Како'й у вас о'пыт рабо'ты? | Welche Berufserfahrung haben Sie?
+B Я рабо'таю семь лет на заво'де. | Ich arbeite seit sieben Jahren in einer Fabrik.
+A Почему' вы хоти'те рабо'тать у нас? | Warum möchten Sie bei uns arbeiten?
+B Потому' что э'то интере'сная фи'рма. | Weil das eine interessante Firma ist.
+A Каки'е языки' вы зна'ете? | Welche Sprachen sprechen Sie?
+B Я говорю' по-ру'сски, по-неме'цки и по-англи'йски. | Ich spreche Russisch, Deutsch und Englisch.
+
+@lesson h8 | Bank und Geld | Kredit, Überweisung, Steuern: Alles rund ums Geld.
+w вклад | Einlage
+w креди'т | Kredit
+w перево'д | Überweisung
+w платёж | Zahlung
+w проце'нт | Prozent
+w валю'та | Währung
+w нало'г | Steuer
+w эконо'мить | sparen
+w бога'тый | reich
+
+@lesson h9 | Ämter und Papiere | Antrag, Unterschrift, Bescheinigung: Behördendeutsch auf Russisch.
+w докуме'нт | Dokument
+w анке'та | Formular
+w заявле'ние | Antrag
+w по'дпись | Unterschrift
+w спра'вка | Bescheinigung
+w про'пуск | Ausweis, Passierschein
+w штраф | Bußgeld
+w зако'н | Gesetz
+w гражда'нин | Bürger
+g Genitiv Plural | Nach Mengen und Zahlen ab fünf steht der Genitiv Plural: Männlich oft -ов/-ей (пять рубле́й, мно́го друзе́й, лесо́в), weiblich und sächlich oft ohne Endung (мно́го книг, пять часо́в, не́сколько мест). | мно'го друзе'й = viele Freunde ; пять рубле'й = fünf Rubel ; мно'го книг = viele Bücher ; не'сколько мест = einige Plätze
+
+@lesson h10 | Auf dem Amt | Ein Gespräch am Schalter. Mit viel Geduld und noch mehr Stempel.
+d amt
+A Здра'вствуйте! Мне нужна' спра'вка. | Guten Tag! Ich brauche eine Bescheinigung.
+B Каки'е докуме'нты у вас есть? | Welche Dokumente haben Sie?
+A У меня' па'спорт и анке'та. | Ich habe einen Pass und ein Formular.
+B Запо'лните заявле'ние и поста'вьте по'дпись. | Füllen Sie den Antrag aus und unterschreiben Sie.
+A Где мне поста'вить по'дпись? | Wo soll ich unterschreiben?
+B Здесь, внизу'. | Hier unten.
+A Когда' бу'дет гото'ва спра'вка? | Wann ist die Bescheinigung fertig?
+B Че'рез три дня. | In drei Tagen.
+
+@lesson h11 | Medien | Zeitung, Radio, Fernsehen: so kommen die Nachrichten.
+w но'вость | Nachricht
+w телеви'дение | Fernsehen
+w ра'дио | Radio
+w статья' | Artikel
+w репортёр | Reporter
+w интервью' | Interview
+w рекла'ма | Werbung
+w кана'л | Kanal
+w ре'дакция | Redaktion
+
+@lesson h12 | Nachrichten | Eine kleine Nachrichtensendung. Lies sie wie eine Moderatorin.
+p В новостя'х говоря'т о пого'де. | In den Nachrichten wird über das Wetter gesprochen.
+p Президе'нт встре'тился с мини'страми. | Der Präsident hat sich mit den Ministern getroffen.
+p Заво'д откры'л но'вый цех. | Das Werk hat eine neue Halle eröffnet.
+p Цена' не'фти вы'росла. | Der Ölpreis ist gestiegen.
+p В Сиби'ри нача'лась зима'. | In Sibirien hat der Winter begonnen.
+p Журнали'сты беру'т интервью'. | Journalisten führen Interviews.
+p Спорт: на'ша кома'нда вы'играла! | Sport: Unser Team hat gewonnen!
+p До за'втра в эфи'ре! | Bis morgen auf Sendung!
+
+@lesson h13 | Staat und Gesellschaft | Regierung, Wahlen, Volk: Wörter, die man in Nachrichten ständig liest.
+w о'бщество | Gesellschaft
+w госуда'рство | Staat
+w прави'тельство | Regierung
+w президе'нт | Präsident
+w мини'стр | Minister
+w мэр | Bürgermeister
+w вы'боры | Wahlen
+w поли'тика | Politik
+w наро'д | Volk
+
+@lesson h14 | Wirtschaft | Öl, Gas, Gold: Wovon Sibirien lebt.
+w эконо'мика | Wirtschaft
+w промы'шленность | Industrie
+w торго'вля | Handel
+w заво'д | Fabrik, Werk
+w фа'брика | Fabrik
+w нефть | Erdöl
+w газ | Gas
+w у'голь | Kohle
+w зо'лото | Gold
+
+@lesson h15 | Jemand, etwas, niemand | Wer, was, niemand: Kleine Wörter, mit denen man alles andeutet.
+w никто' | niemand
+w ничто' | nichts
+w ничего' | nichts, macht nichts
+w не'который | mancher
+w друго'й | anderer
+w тако'й | solch, so ein
+w како'й-то | irgendein
+w кто-то | jemand
+w что-то | etwas
+g кто-то, что-то und ни…ничего | Mit -то wird aus кто und что „jemand“ und „etwas“: кто́-то, что́-то. Mit ни- bildest du Verneinungen, die immer mit не stehen: Никто́ не зна́ет, Я ничего́ не понима́ю („Ich verstehe nichts“). Ничего́ heißt auch „macht nichts“. | Кто-то звони'т. = Jemand ruft an. ; Я ничего' не зна'ю. = Ich weiß nichts. ; Никто' не прихо'дит. = Niemand kommt. ; Что-то случи'лось. = Etwas ist passiert.
+
+@lesson h16 | Relativsätze | Der Mann, der …, die Stadt, in der …: Sätze mit „der/die/das“.
+p Э'то челове'к, кото'рый зна'ет всё. | Das ist ein Mensch, der alles weiß.
+p Вот го'род, в кото'ром я живу'. | Hier ist die Stadt, in der ich wohne.
+p Кни'га, кото'рую я чита'ю, о'чень интере'сная. | Das Buch, das ich lese, ist sehr interessant.
+p Же'нщина, кото'рая рабо'тает здесь, моя' ма'ма. | Die Frau, die hier arbeitet, ist meine Mama.
+p Я зна'ю, что ты зна'ешь. | Ich weiß, dass du es weißt.
+p Мы ви'дели то, что хоте'ли. | Wir sahen, was wir wollten.
+p Никто' не зна'ет отве'та. | Niemand kennt die Antwort.
+p Что-то случи'лось. | Etwas ist passiert.
+
+@lesson h17 | Möglichkeiten | Wunsch, Chance, Entscheidung: Wörter fürs Hypothetische.
+w жела'ние | Wunsch
+w вариа'нт | Variante
+w возмо'жность | Möglichkeit
+w шанс | Chance
+w риск | Risiko
+w пробле'ма | Problem
+w реше'ние | Entscheidung
+w вы'бор | Auswahl, Wahl
+w результа'т | Ergebnis
+g Was wäre wenn: бы | Für „würde“ und „hätte“ nimmt das Russische бы und die Vergangenheitsform: Я бы пое́хал в Ирку́тск (Ich würde nach Irkutsk fahren). Mit е́сли бы („wenn“) beschreibst du eine unwahrscheinliche Bedingung: Е́сли бы я мог, я бы жил на Байка́ле. | Я бы пое'хал. = Ich würde fahren. ; Е'сли бы у меня' бы'ло вре'мя, я бы чита'л. = Wenn ich Zeit hätte, würde ich lesen. ; Я бы хоте'л чай. = Ich hätte gern einen Tee.
+
+@lesson h18 | Was wäre wenn | Ein Traum auf der Fahrt: Wenn ich Zeit hätte …
+d wenn
+A Что бы ты де'лал, е'сли бы у тебя' бы'ло вре'мя? | Was würdest du tun, wenn du Zeit hättest?
+B Я бы пое'хал в Ирку'тск. | Ich würde nach Irkutsk fahren.
+A А я бы пошёл в го'ры. | Und ich würde in die Berge gehen.
+B Е'сли бы у меня' бы'ли де'ньги, я бы купи'л биле'т. | Wenn ich Geld hätte, würde ich eine Fahrkarte kaufen.
+A Е'сли бы я мог, я бы жил на берегу' о'зера. | Wenn ich könnte, würde ich am Seeufer wohnen.
+B Э'то хоро'шая мечта'! | Das ist ein schöner Traum!
+A Да, ну'жно то'лько захоте'ть. | Ja, man muss es nur wollen.
+
+@lesson h19 | Wissenschaft | Forscher, Entdeckung, Technik: Wörter für Neugierige.
+w нау'ка | Wissenschaft
+w учёный | Wissenschaftler
+w откры'тие | Entdeckung
+w иссле'дование | Forschung
+w экспериме'нт | Experiment
+w те'хника | Technik
+w изобрете'ние | Erfindung
+w эне'ргия | Energie
+w ко'смос | Weltraum
+
+@lesson h20 | Umwelt | Klima, Müll, Naturschutz: Wörter, die jeden betreffen.
+w эколо'гия | Ökologie
+w загрязне'ние | Verschmutzung
+w му'сор | Müll
+w перерабо'тка | Recycling
+w защи'та | Schutz
+w кли'мат | Klima
+w запове'дник | Naturschutzgebiet
+w ресу'рсы | Ressourcen
+w охра'на | Bewachung, Schutz
+
+@lesson h21 | Natur und Umwelt | Ein Text über die sibirische Natur und den Umweltschutz.
+p Сиби'рь бога'та приро'дой. | Sibirien ist reich an Natur.
+p Здесь мно'го лесо'в, рек и озёр. | Hier gibt es viele Wälder, Flüsse und Seen.
+p Но загрязне'ние растёт. | Aber die Verschmutzung nimmt zu.
+p Лю'ди собира'ют му'сор на берегу'. | Die Leute sammeln Müll am Ufer.
+p Запове'дники защища'ют живо'тных. | Naturschutzgebiete schützen die Tiere.
+p Мы все хоти'м чи'стый во'здух. | Wir alle wollen saubere Luft.
+p Приро'да — на'ше бога'тство. | Die Natur ist unser Reichtum.
+
+@lesson h22 | Vor Chabarowsk | Ein Gespräch im Zug kurz vor der Ankunft. Noch zwei Stationen, dann ist das Meer da.
+d abschied
+A Ско'ро Хаба'ровск. Ты рад? | Bald Chabarowsk. Freust du dich?
+B Да, о'чень! Я хочу' уви'деть Аму'р. | Ja, sehr! Ich möchte den Amur sehen.
+A Говоря'т, э'то огро'мная река'. | Man sagt, das ist ein riesiger Fluss.
+B Да, и мост че'рез неё о'чень дли'нный. | Ja, und die Brücke über ihn ist sehr lang.
+A Что мы бу'дем де'лать в го'роде? | Was werden wir in der Stadt machen?
+B Гуля'ть, фотографи'ровать и есть. | Spazieren, fotografieren und essen.
+A А пото'м Владивосто'к! | Und dann Wladiwostok!
+B Не ве'рится, что мы почти' прие'хали. | Ich kann kaum glauben, dass wir fast angekommen sind.
+
+@lesson h23 | Wichtige Wörter | Kleine Verbindungswörter, die in jedem Text vorkommen.
+w ка'жется | es scheint
+w вообще' | überhaupt, im Allgemeinen
+w наприме'р | zum Beispiel
+w кро'ме | außer
+w вме'сто | anstelle von
+w во'зле | neben, bei
+w про'тив | gegen
+w благодаря' | dank
+w несмотря' | trotz (несмотря́ на)
+g Präpositionen mit dem Genitiv | Viele wichtige Präpositionen verlangen den Genitiv: кро́ме (außer), вме́сто (anstelle von), во́зле (neben), про́тив (gegen), для, без, у, от, до, из. Du hast sie auf dieser Reise schon oft gesehen. благодаря́ („dank“) verlangt dagegen den Dativ: благодаря́ тебе́. | вме'сто ча'я = anstelle von Tee ; кро'ме меня' = außer mir ; во'зле до'ма = neben dem Haus ; про'тив войны' = gegen den Krieg

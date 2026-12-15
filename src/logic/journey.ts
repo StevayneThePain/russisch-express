@@ -52,3 +52,17 @@ export function lessonTotals(p: Profile): { done: number; total: number } {
   }
   return { done, total }
 }
+
+/** Die nächste offene Lektion der Reise: erste freigeschaltete, noch nicht gespielte Lektion. */
+export function nextLesson(p: Profile): { stationIndex: number; station: Station; lessonIndex: number } | null {
+  for (let i = 0; i < stations.length; i++) {
+    if (!stationUnlocked(p, i)) break
+    const st = stations[i]
+    const idx = st.lessons.findIndex((l) => !lessonDone(p, l.id))
+    if (idx >= 0) return { stationIndex: i, station: st, lessonIndex: idx }
+  }
+  return null
+}
+
+/** Wie viele Lektionen einer Station sind geschafft? */
+export const stationProgress = (p: Profile, st: Station) => st.lessons.filter((l) => lessonDone(p, l.id)).length

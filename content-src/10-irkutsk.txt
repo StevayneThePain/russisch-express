@@ -1,0 +1,247 @@
+# Station 10: Irkutsk – Am Baikalsee: Natur, Tiere, Farben, Vergleiche, Ausflug
+@station irkutsk | Irkutsk | Ирку'тск | Am Baikalsee
+@after krasnojarsk
+@intro Irkutsk liegt nahe dem Baikal, dem tiefsten See der Erde. Hier lernst du Natur, Tiere, Farben, Beschreibungen und Vergleiche, dazu Ausflüge und Wegbeschreibungen.
+@boss Fischer Anton | 🎣 | Fischer Anton wirft seine Angel aus: „Wer Baikal-Omul will, muss Russisch können. Beschreibe, vergleiche, antworte – ohne Köder gibt es keine Fahrkarte.“ | Anton zieht einen glänzenden Omul aus dem Eimer und reicht ihn dir. „Du hast dir den Fang verdient!“
+@card Der Baikalsee | 🌊❄️🐟 | #1d6fa5 | #bfe3f0 | Приве'т из Ирку'тска! | Der Baikalsee ist der tiefste See der Erde: Er ist bis zu 1642 Meter tief und enthält etwa ein Fünftel des Süßwassers der Erde.
+
+@lesson i1 | Natur | Wald, Fluss, See: die großen Wörter der sibirischen Landschaft.
+w приро'да | Natur
+w лес | Wald
+w река' | Fluss
+w о'зеро | See
+w не'бо | Himmel
+w звезда' | Stern
+w трава' | Gras
+w де'рево | Baum
+w по'ле | Feld
+
+@lesson i2 | Der Baikal | Ein See, so groß wie ein Meer, und so klar, dass man bis auf den Grund schauen kann.
+w Байка'л | Baikal
+w глубо'кий | tief
+w глубина' | Tiefe
+w бе'рег | Ufer
+w волна' | Welle
+w лёд | Eis
+w о'стров | Insel
+w вид | Aussicht, Blick
+w дно | Grund, Boden
+
+@lesson i3 | Haustiere | Tiere auf dem Bauernhof. Der Bär sagt: Nur die Hühner sind nicht beleidigt.
+w живо'тное | Tier
+w ло'шадь | Pferd
+w коро'ва | Kuh
+w свинья' | Schwein
+w овца' | Schaf
+w коза' | Ziege
+w пти'ца | Vogel
+w мышь | Maus
+w пету'х | Hahn
+
+@lesson i4 | Wilde Tiere | Fuchs, Hase, Wolf – und ein Bär. Das ist fast ein Verwandter vom Bären im Spiegel.
+w медве'дь | Bär
+w волк | Wolf
+w лиса' | Fuchs
+w за'яц | Hase
+w оле'нь | Hirsch
+w бе'лка | Eichhörnchen
+w орёл | Adler
+w не'рпа | Baikalrobbe
+w рысь | Luchs
+g Das Objekt, wenn es lebt | Bei Lebewesen (männlich) entspricht der Akkusativ dem Genitiv: Я ви́жу медве́дя (nicht медве́дь), Он лю́бит во́лка. Bei weiblichen Wörtern gilt die normale Endung: Я ви́жу лису́. Gegenstände bleiben wie im Wörterbuch: Я ви́жу дом. | Я ви'жу медве'дя. = Ich sehe einen Bären. ; Он ви'дит за'йца. = Er sieht einen Hasen. ; Мы ви'дим лису'. = Wir sehen einen Fuchs. ; Я ви'жу дом. = Ich sehe ein Haus.
+
+@lesson i5 | Farben | Sieben Farben, die du jeden Tag brauchst. Der Baikal ist blau.
+w кра'сный | rot
+w си'ний | dunkelblau
+w зелёный | grün
+w жёлтый | gelb
+w бе'лый | weiß
+w чёрный | schwarz
+w се'рый | grau
+w голубо'й | hellblau
+w цвет | Farbe
+g си́ний: Adjektive auf -ний | Bei си́ний, после́дний, ли́шний wird die weibliche Form -яя, die sächliche -ее, die Mehrzahl -ие: си́няя ша́пка, си́нее не́бо, си́ние глаза́. Alle Farbadjektive passen sich dem Hauptwort an: кра́сная ма́рка, бе́лое молоко́. | си'нее не'бо = blauer Himmel ; кра'сная ша'пка = rote Mütze ; бе'лый снег = weißer Schnee ; зелёные дере'вья = grüne Bäume
+
+@lesson i6 | Noch mehr Farben | Rosa, Orange, Violett: die Farbpalette für Ausgeschlafene.
+w ро'зовый | rosa
+w ора'нжевый | orange
+w фиоле'товый | violett
+w кори'чневый | braun
+w золото'й | golden
+w сере'бряный | silbern
+w ра'дуга | Regenbogen
+w кра'ска | Farbe, Lack
+w я'ркий | grell, leuchtend
+
+@lesson i7 | Farben beschreiben | Welche Farbe hat was? Eine Runde Beschreibungen.
+p Не'бо си'нее, а трава' зелёная. | Der Himmel ist blau und das Gras ist grün.
+p У меня' кра'сная ша'пка. | Ich habe eine rote Mütze.
+p Э'то бе'лый снег. | Das ist weißer Schnee.
+p Её глаза' голубы'е. | Ihre Augen sind blau.
+p Мой дом жёлтый. | Mein Haus ist gelb.
+p Како'го цве'та твой шарф? | Welche Farbe hat dein Schal?
+p Он чёрный, а ша'пка се'рая. | Er ist schwarz und die Mütze ist grau.
+p Мне нра'вится кори'чневый цвет. | Mir gefällt Braun.
+
+@lesson i8 | Körper | Kopf, Nase, Ohren: ein kurzer Spaziergang vom Scheitel bis zur Sohle.
+w лицо' | Gesicht
+w глаз | Auge
+w во'лосы | Haare
+w нос | Nase
+w у'хо | Ohr
+w голова' | Kopf
+w нога' | Bein, Fuß
+w ше'я | Hals
+w спина' | Rücken
+
+@lesson i9 | Charakter | Klug, lustig, faul: Wie ist jemand?
+w у'мный | klug
+w весёлый | fröhlich
+w лени'вый | faul
+w си'льный | stark
+w споко'йный | ruhig
+w серьёзный | ernst
+w ве'жливый | höflich
+w смешно'й | lustig, komisch
+w ску'чный | langweilig
+
+@lesson i10 | Vergleichen | Größer, besser, schneller: Mit diesen Wörtern vergleichst du alles.
+w бо'льше | mehr, größer
+w ме'ньше | weniger, kleiner
+w лу'чше | besser
+w ху'же | schlechter
+w быстре'е | schneller
+w тепле'е | wärmer
+w холодне'е | kälter
+w чем | als
+w са'мый | am …sten, der …ste
+g Vergleichen: -ее und чем | Den Komparativ bildest du mit -ее (быстре́е, тепле́е, холодне́е). Danach folgt чем („als“): Он быстре́е, чем я. Unregelmäßig sind бо́льше, ме́ньше, лу́чше, ху́же. Der Superlativ geht mit са́мый: са́мый глубо́кий (der tiefste). | Он быстре'е, чем я. = Er ist schneller als ich. ; Здесь хо'лодно, там холодне'е. = Hier ist es kalt, dort kälter. ; Э'то лу'чше. = Das ist besser. ; са'мое глубо'кое о'зеро = der tiefste See
+
+@lesson i11 | Der Baikal | Ein kleiner Text über den Baikal. Lies ihn laut und stolz.
+p Байка'л — са'мое глубо'кое о'зеро в ми'ре. | Der Baikal ist der tiefste See der Welt.
+p Он о'чень чи'стый и холо'дный. | Er ist sehr sauber und kalt.
+p Зимо'й на Байка'ле лёд. | Im Winter liegt Eis auf dem Baikal.
+p Лёд голубо'й и про'зрачный. | Das Eis ist blau und durchsichtig.
+p Ле'том вода' то'же о'чень холо'дная. | Im Sommer ist das Wasser auch sehr kalt.
+p Здесь живёт не'рпа. | Hier lebt die Baikalrobbe.
+p В озе'ре мно'го ры'бы. | Im See gibt es viel Fisch.
+p Э'то са'мое краси'вое ме'сто в Сиби'ри. | Das ist der schönste Ort Sibiriens.
+
+@lesson i12 | Wanderung | Rucksack, Zelt, Lagerfeuer: alles, was ein Ausflug braucht.
+w похо'д | Wanderung
+w экску'рсия | Ausflug, Führung
+w тропа' | Pfad
+w пала'тка | Zelt
+w рюкза'к | Rucksack
+w фона'рь | Taschenlampe
+w костёр | Lagerfeuer
+w пикни'к | Picknick
+w компа'с | Kompass
+
+@lesson i13 | Fortbewegung | Gehen, fahren, fliegen, schwimmen: die Verben der Bewegung.
+w е'хать | fahren (in eine Richtung)
+w е'здить | fahren (hin und her, öfter)
+w плыть | schwimmen, segeln
+w лете'ть | fliegen
+w ходи'ть | gehen (öfter, hin und her)
+w бе'гать | laufen
+w пла'вать | schwimmen (ohne Ziel)
+w фотографи'ровать | fotografieren
+w ката'ться | fahren (zum Vergnügen)
+g Gehen: идти́ und ходи́ть | Für „gehen“ gibt es zwei Verben: идти́ (jetzt, in eine Richtung: Я иду́ в магази́н) und ходи́ть (öfter oder hin und zurück: Я хожу́ в шко́лу ка́ждый день). Mit „fahren“ genauso: е́хать (ein Ziel) und е́здить (öfter). | Я иду' в магази'н. = Ich gehe jetzt in den Laden. ; Я хожу' в шко'лу ка'ждый день. = Ich gehe jeden Tag zur Schule. ; Мы е'дем в Москву'. = Wir fahren nach Moskau. ; Мы е'здим в Москву' ча'сто. = Wir fahren oft nach Moskau.
+
+@lesson i14 | Ausflug zum See | Morgen geht's zum Baikal. Der Bär packt schon.
+d ausflug
+A Куда' мы е'дем за'втра? | Wohin fahren wir morgen?
+B На о'зеро. Мы бу'дем гуля'ть и пла'вать. | Zum See. Wir werden spazieren gehen und schwimmen.
+A Что мне взять с собо'й? | Was soll ich mitnehmen?
+B Ку'ртку, ша'пку и фона'рь. | Jacke, Mütze und Taschenlampe.
+A Я возьму' рюкза'к и па'латку. | Ich nehme einen Rucksack und ein Zelt mit.
+B Хорошо'. Мы вы'едем в семь часо'в. | Gut. Wir fahren um sieben Uhr los.
+A Пого'да бу'дет хоро'шая? | Wird das Wetter gut?
+B Да, за'втра бу'дет со'лнечно. | Ja, morgen wird es sonnig.
+
+@lesson i15 | Richtungen | Norden, Süden, links, rechts: Orientierung unter freiem Himmel.
+w се'вер | Norden
+w восто'к | Osten
+w за'пад | Westen
+w нале'во | nach links
+w напра'во | nach rechts
+w пря'мо | geradeaus
+w далеко' | weit
+w бли'зко | nah
+w вокру'г | ringsum
+
+@lesson i16 | Die Stadt Irkutsk | Eine Stadt an der Angara: Plätze, Kirchen und alte Holzhäuser.
+w Сиби'рь | Sibirien
+w Ангара' | Angara
+w у'лица | Straße
+w на'бережная | Uferpromenade
+w це'рковь | Kirche
+w собо'р | Kathedrale
+w пло'щадь | Platz
+w па'мятник | Denkmal
+w исто'рия | Geschichte
+
+@lesson i17 | Spaziergang durch Irkutsk | Ein Text über die Stadt. Lies mit, wie ein Stadtführer.
+p Ирку'тск — ста'рый сиби'рский го'род. | Irkutsk ist eine alte sibirische Stadt.
+p Он стои'т на реке' Ангаре'. | Sie liegt am Fluss Angara.
+p В це'нтре есть краси'вая це'рковь. | Im Zentrum gibt es eine schöne Kirche.
+p Мы гуля'ем по на'бережной. | Wir spazieren an der Uferpromenade entlang.
+p На пло'щади стои'т па'мятник. | Auf dem Platz steht ein Denkmal.
+p Здесь мно'го ста'рых дере'вянных домо'в. | Hier gibt es viele alte Holzhäuser.
+p Э'то о'чень интере'сная исто'рия. | Das ist eine sehr interessante Geschichte.
+
+@lesson i18 | Mehrzahl | Nicht mehr nur eins: die Mehrzahl, mit allen kleinen Tücken.
+w города' | Städte
+w дома' | Häuser
+w леса' | Wälder
+w острова' | Inseln
+w берега' | Ufer
+w го'ры | Berge
+w озёра | Seen
+w глаза' | Augen
+w во'лны | Wellen
+g Mehrzahl | Die Mehrzahl bildest du meist so: männlich und weiblich -ы/-и (го́ры, кни́ги, лю́ди), sächlich -а/-я (о́кна, моря́). Manche Wörter sind eigenwillig, vor allem männliche mit betontem -а: го́род → города́, дом → дома́, лес → леса́. Auch друг → друзья́ und ребёнок → де́ти. | го'род, города' = Stadt, Städte ; дом, дома' = Haus, Häuser ; о'зеро, озёра = See, Seen ; кни'га, кни'ги = Buch, Bücher
+
+@lesson i19 | Fisch und Boot | Boote, Schiffe, Fischer: alles, was auf dem Wasser fährt.
+w о'муль | Omul (Baikalfisch)
+w рыба'к | Fischer
+w лови'ть | fangen
+w сеть | Netz
+w уди'лка | Angel
+w ло'дка | Boot
+w кора'бль | Schiff
+w при'стань | Anlegestelle
+w парохо'д | Dampfer
+g Womit fahren? – на + Präpositiv | Mit Verkehrsmitteln sagst du на und den Präpositiv: на по'езде, на ло'дке, на авто'бусе. Und mit der Füße? Идти́ пешко́м („zu Fuß“). Der Instrumental (-ом/-ой) kommt bei с („mit jemandem“). | на по'езде = mit dem Zug ; на ло'дке = mit dem Boot ; на авто'бусе = mit dem Bus ; идти' пешко'м = zu Fuß gehen
+
+@lesson i20 | Auf dem Boot | Eine Bootsfahrt mit einem Fischer. Und mit viel Omul.
+d boot
+A Мы плывём на ло'дке? | Fahren wir mit dem Boot?
+B Да, рыба'к ждёт нас у при'стани. | Ja, der Fischer wartet an der Anlegestelle auf uns.
+A Здесь мно'го о'муля? | Gibt es hier viel Omul?
+B Да, э'то са'мая вку'сная ры'ба Байка'ла. | Ja, das ist der leckerste Fisch des Baikal.
+A А мо'жно лови'ть ры'бу? | Und darf man angeln?
+B Да, но осторо'жно: ло'дка не больша'я. | Ja, aber vorsichtig: Das Boot ist nicht groß.
+A Мне о'чень нра'вится э'то ме'сто! | Mir gefällt dieser Ort sehr!
+
+@lesson i21 | Schilder und Verbote | Schilder am See: Was ist erlaubt, was nicht?
+w опа'сно | gefährlich
+w осторо'жно | vorsichtig, Vorsicht
+w запрещено' | verboten
+w разрешено' | erlaubt
+w вход | Eingang
+w вы'ход | Ausgang
+w прохо'д | Durchgang
+w тупи'к | Sackgasse
+w пла'тный | kostenpflichtig
+
+@lesson i22 | Schilder am See | Ein Rundgang entlang der Schilder am Baikalufer.
+p Вход беспла'тный. | Der Eintritt ist frei.
+p Вход запрещён. | Eintritt verboten.
+p Осторо'жно, лёд! | Vorsicht, Eis!
+p Купа'ться запрещено'. | Baden verboten.
+p Разреша'ется фотографи'ровать. | Fotografieren erlaubt.
+p Пла'тный вход. | Kostenpflichtiger Eintritt.
+p Вы'ход там. | Der Ausgang ist dort.
