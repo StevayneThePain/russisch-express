@@ -1,8 +1,11 @@
 import { classify, gradeFrom, newCardRecord, reviewCard } from './srs'
 import { initialStreak, recordDayDone } from './streak'
 import { dayKey } from './time'
-import { SCHEMA_VERSION, type CardRecord, type DayStat, type ItemKind, type Profile, type Skill } from './types'
+import { SCHEMA_VERSION, type CardRecord, type ChestKind, type DayStat, type ItemKind, type Profile, type Skill } from './types'
 import { answerXp, DAILY_GOAL_XP, levelFor, roundBonus, rubelFor, starsFor, type XpClass } from './xp'
+
+export const DEFAULT_OWNED = ['o-ushanka', 't-standard', 'w-plazkart']
+export const DEFAULT_EQUIPPED = { outfit: 'o-ushanka', theme: 't-standard', wagon: 'w-plazkart' }
 
 export const newProfile = (now: number): Profile => ({
   schemaVersion: SCHEMA_VERSION,
@@ -15,6 +18,13 @@ export const newProfile = (now: number): Profile => ({
   lessons: {},
   daily: {},
   achievements: [],
+  claims: [],
+  chests: [],
+  owned: [...DEFAULT_OWNED],
+  equipped: { ...DEFAULT_EQUIPPED },
+  postcards: [],
+  bosses: {},
+  chestsOpened: 0,
 })
 
 /**
@@ -34,6 +44,13 @@ export function migrateProfile(raw: Partial<Profile> | null | undefined, now = D
     lessons: raw.lessons ?? {},
     daily: raw.daily ?? {},
     achievements: Array.isArray(raw.achievements) ? raw.achievements : [],
+    claims: Array.isArray(raw.claims) ? raw.claims : [],
+    chests: Array.isArray(raw.chests) ? raw.chests : [],
+    owned: [...new Set([...DEFAULT_OWNED, ...(Array.isArray(raw.owned) ? raw.owned : [])])],
+    equipped: { ...base.equipped, ...(raw.equipped ?? {}) },
+    postcards: Array.isArray(raw.postcards) ? raw.postcards : [],
+    bosses: raw.bosses ?? {},
+    chestsOpened: typeof raw.chestsOpened === 'number' ? raw.chestsOpened : 0,
     schemaVersion: SCHEMA_VERSION,
   }
 }
@@ -99,6 +116,8 @@ export function applyAnswer(
 
   const before = levelFor(profile.xp).level
   const day = profile.daily[today] ?? emptyDay()
+  const skill = parseKey(a.key).skill
+  const firstOk = a.firstTry && a.correct
   let next: Profile = {
     ...profile,
     xp: profile.xp + xp,
@@ -109,7 +128,11 @@ export function applyAnswer(
         ...day,
         xp: day.xp + xp,
         total: day.total + (a.firstTry ? 1 : 0),
-        correct: day.correct + (a.firstTry && a.correct ? 1 : 0),
+        correct: day.correct + (firstOk ? 1 : 0),
+        listen: (day.listen ?? 0) + (firstOk && skill === 'listen' ? 1 : 0),
+        write: (day.write ?? 0) + (firstOk && skill === 'write' ? 1 : 0),
+        due: (day.due ?? 0) + (firstOk && cls === 'due' ? 1 : 0),
+        combo: Math.max(day.combo ?? 0, a.correct ? a.combo + 1 : 0),
       },
     },
   }
@@ -163,7 +186,15 @@ export function applyRoundEnd(profile: Profile, r: RoundEndInput): { profile: Pr
     ...profile,
     xp: afterXp,
     rubel: profile.rubel + rubel,
-    daily: { ...profile.daily, [today]: { ...day, xp: day.xp + bonus, rounds: day.rounds + 1 } },
+    daily: {
+      ...profile.daily,
+      [today]: {
+        ...day,
+        xp: day.xp + bonus,
+        rounds: day.rounds + 1,
+        perfect: (day.perfect ?? 0) + (r.total >= 5 && r.firstTryCorrect === r.total ? 1 : 0),
+      },
+    },
   }
   if (r.lessonId) {
     const old = next.lessons[r.lessonId] ?? { rounds: 0, bestStars: 0 }
@@ -192,4 +223,27 @@ export function applyIntroduced(profile: Profile, keys: string[]): Profile {
   const have = new Set(profile.introduced)
   const fresh = keys.filter((k) => !have.has(k))
   return fresh.length ? { ...profile, introduced: [...profile.introduced, ...new Set(fresh)] } : profile
+}
+
+/** Belohnung für einen Boss-Kampf. */
+export type BossReward = { rubel: number; chest: ChestKind | null; postcard: boolean; firstWin: boolean }
+
+export function applyBoss(profile: Profile, stationId: string, won: boolean): { profile: Profile; reward: BossReward } {
+  const old = profile.bosses[stationId] ?? { wins: 0, attempts: 0 }
+  const bosses = { ...profile.bosses, [stationId]: { wins: old.wins + (won ? 1 : 0), attempts: old.attempts + 1 } }
+  if (!won) return { profile: { ...profile, bosses }, reward: { rubel: 0, chest: null, postcard: false, firstWin: false } }
+  const firstWin = old.wins === 0
+  const rubel = firstWin ? 40 : 12
+  const chest: ChestKind = firstWin ? 'silber' : 'bronze'
+  const postcard = !profile.postcards.includes(stationId)
+  return {
+    profile: {
+      ...profile,
+      bosses,
+      rubel: profile.rubel + rubel,
+      chests: [...profile.chests, chest],
+      postcards: postcard ? [...profile.postcards, stationId] : profile.postcards,
+    },
+    reward: { rubel, chest, postcard, firstWin },
+  }
 }

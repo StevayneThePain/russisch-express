@@ -1,0 +1,45 @@
+{
+  "_info": "Postkarten fürs Album: eine pro Station, freigeschaltet durch den Boss. 'ru' ist der Gruß auf der Karte, 'fact' ein kleiner Wissenshappen.",
+  "postcards": [
+    {
+      "stationId": "moskau",
+      "title": "Roter Platz",
+      "scene": "⛪🏰⛪",
+      "colors": ["#b3262d", "#f0a04b"],
+      "ru": "Приве́т из Москвы́!",
+      "fact": "Die bunte Basilius-Kathedrale am Roten Platz wurde im 16. Jahrhundert gebaut."
+    },
+    {
+      "stationId": "nischni",
+      "title": "Zusammenfluss von Oka und Wolga",
+      "scene": "🏰🌊⛵",
+      "colors": ["#1b6ca8", "#7fd1ae"],
+      "ru": "Приве́т из Ни́жнего Но́вгорода!",
+      "fact": "Hoch über dem Zusammenfluss von Oka und Wolga steht der Kreml von Nischni Nowgorod."
+    },
+    {
+      "stationId": "kasan",
+      "title": "Kasaner Kreml",
+      "scene": "🕌⛪🌙",
+      "colors": ["#0f8b8d", "#e9c46a"],
+      "ru": "Приве́т из Казани́!",
+      "fact": "Im Kasaner Kreml stehen die Kul-Scharif-Moschee und eine orthodoxe Kathedrale ganz nah beieinander."
+    },
+    {
+      "stationId": "perm",
+      "title": "An der Kama",
+      "scene": "🌲🍯🌾",
+      "colors": ["#2d6a4f", "#f4a261"],
+      "ru": "Приве́т из Перми́!",
+      "fact": "Perm liegt an der Kama, nicht weit vom Uralgebirge."
+    },
+    {
+      "stationId": "jekat",
+      "title": "Grenze Europa/Asien",
+      "scene": "🏔️🚂🌍",
+      "colors": ["#5a4fcf", "#f08cae"],
+      "ru": "Приве́т из Екатеринбу́рга!",
+      "fact": "In der Nähe von Jekaterinburg steht ein Obelisk genau an der Grenze zwischen Europa und Asien."
+    }
+  ]
+}

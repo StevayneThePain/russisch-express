@@ -3,6 +3,7 @@ import { speak, useVoiceStatus } from '../audio/tts'
 import { BackupError } from '../db/backup'
 import { exportBackupText, importBackupText, resetAll, updateSettings, useApp } from '../db/store'
 import { dayKey } from '../logic/time'
+import { Reference } from './Reference'
 
 function Toggle({ label, hint, value, onChange }: { label: string; hint?: string; value: boolean; onChange: (v: boolean) => void }) {
   return (
@@ -39,6 +40,7 @@ export function Settings() {
   const [msg, setMsg] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null)
   const [confirmReset, setConfirmReset] = useState(0)
   const fileRef = useRef<HTMLInputElement>(null)
+  const [page, setPage] = useState<'main' | 'ref'>('main')
 
   async function doExport() {
     try {
@@ -86,9 +88,13 @@ export function Settings() {
 
   const last = settings.lastBackupAt ? new Date(settings.lastBackupAt).toLocaleDateString('de-DE') : 'noch nie'
 
+  if (page === 'ref') return <Reference onBack={() => setPage('main')} />
+
   return (
     <div className="scroll">
       <h2 className="page-h">Mehr</h2>
+
+      <button className="note-card ref-link" onClick={() => setPage('ref')}>📒 Spickzettel: Alphabet, Grammatik, meine Wörter →</button>
 
       <section className="card">
         <h3 className="section-h">Ton</h3>
@@ -125,7 +131,25 @@ export function Settings() {
       </section>
 
       <section className="card">
+        <h3 className="section-h">Schreiben</h3>
+        <div className="muted small">Tastatur-Anordnung</div>
+        <div className="segmented" role="radiogroup" aria-label="Tastatur">
+          {([['abc', 'Raster (ABC)'], ['jcuken', 'Wie am Computer']] as const).map(([id, label]) => (
+            <button key={id} role="radio" aria-checked={settings.keyboard === id} className={settings.keyboard === id ? 'on' : ''} onClick={() => updateSettings({ keyboard: id })}>{label}</button>
+          ))}
+        </div>
+        <div className="muted small">Nachspuren</div>
+        <div className="segmented" role="radiogroup" aria-label="Schriftart zum Nachspuren">
+          {([['beide', 'Beides'], ['druck', 'Druckschrift'], ['schreib', 'Schreibschrift']] as const).map(([id, label]) => (
+            <button key={id} role="radio" aria-checked={settings.writeStyle === id} className={settings.writeStyle === id ? 'on' : ''} onClick={() => updateSettings({ writeStyle: id })}>{label}</button>
+          ))}
+        </div>
+        <p className="muted small">Beim Nachspuren wird geprüft, ob dein Strich die Form trifft. Die Strichrichtung und -reihenfolge prüft die App nicht.</p>
+      </section>
+
+      <section className="card">
         <h3 className="section-h">Aussehen</h3>
+        <Toggle label="Animationen und Konfetti" hint="Aus = ruhige Oberfläche ohne Bewegung." value={settings.anim} onChange={(v) => updateSettings({ anim: v })} />
         <div className="segmented" role="radiogroup" aria-label="Darstellung">
           {(['auto', 'hell', 'dunkel'] as const).map((t) => (
             <button key={t} role="radio" aria-checked={settings.theme === t} className={settings.theme === t ? 'on' : ''} onClick={() => updateSettings({ theme: t })}>
@@ -154,7 +178,7 @@ export function Settings() {
       <section className="card">
         <h3 className="section-h">Über die App</h3>
         <p className="muted small">
-          Russisch-Express · Version 0.1 (Etappe 1: Moskau). Kein Konto, kein Server, keine Tracker – alles bleibt auf deinem Gerät.
+          Russisch-Express · Version 0.4 (Moskau bis Jekaterinburg, mit Schreiben, Hören, Bossen und Laden). Kein Konto, kein Server, keine Tracker – alles bleibt auf deinem Gerät.
           Wörter, Betonung und Übersetzungen wurden mit KI erstellt und sorgfältig geprüft. Unsicheres würde hier mit ⚠️ markiert; trotzdem keine Gewähr – bei Zweifeln bitte in einem Wörterbuch nachschlagen.
           Die Lautschrift ist eine Lesehilfe für Deutsche, keine exakte Aussprache.
         </p>

@@ -1,16 +1,20 @@
 import { useEffect, useState } from 'react'
-import { stations } from '../content'
+import { postcardByStation, stations } from '../content'
 import { clearStreakEvent, useApp } from '../db/store'
+import { bossBeaten, bossReady, journeyFraction, lessonDone, lessonTotals, lessonUnlocked, stationDone, stationUnlocked } from '../logic/journey'
 import { dueCount } from '../logic/session'
 import { currentStreak, streakStatus } from '../logic/streak'
 import { DAILY_GOAL_XP, levelFor, rankFor } from '../logic/xp'
 import { Bear, type Mood } from './Bear'
 import { say } from './lines'
 import type { RoundMode } from './Round'
+import { Train } from './Train'
 
 const DAY = 86_400_000
 
-export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo: (tab: 'mehr') => void }) {
+export type TabId = 'reise' | 'aufgaben' | 'baer' | 'statistik' | 'mehr'
+
+export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo: (tab: TabId) => void }) {
   const app = useApp()
   const { profile, settings, today } = app
   const lv = levelFor(profile.xp)
@@ -19,6 +23,8 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
   const goalXp = profile.daily[today]?.xp ?? 0
   const goalPct = Math.min(100, (goalXp / DAILY_GOAL_XP) * 100)
   const due = dueCount(app.cards, new Set(profile.revanche), Date.now())
+  const frac = journeyFraction(profile)
+  const totals = lessonTotals(profile)
 
   const [talk, setTalk] = useState<{ mood: Mood; text: string }>({ mood: 'happy', text: '' })
   useEffect(() => {
@@ -27,6 +33,7 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
     else if (app.streakEvent === 'lost') setTalk({ mood: 'sad', text: say('streakLost') })
     else if (settings.muted) setTalk({ mood: 'sleepy', text: say('muted') })
     else if (status === 'atRisk' && streak >= 2) setTalk({ mood: 'think', text: `Dein Streak von ${streak} Tagen wartet auf heute!` })
+    else if (profile.chests.length > 0) setTalk({ mood: 'cheer', text: say('chest', { n: profile.chests.length }) })
     else if (lv.toNext <= 30 && profile.xp > 0) setTalk({ mood: 'cheer', text: say('almost', { n: lv.toNext }) })
     else if (streak >= 3) setTalk({ mood: 'cheer', text: say('streak', { n: streak }) })
     else setTalk({ mood: 'happy', text: say('welcome') })
@@ -72,6 +79,17 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
         <div className="muted small">{goalXp >= DAILY_GOAL_XP ? 'Streak für heute gesichert.' : 'Erreichst du das Tagesziel, wächst dein Streak.'}</div>
       </section>
 
+      {profile.chests.length > 0 && (
+        <button className="chest-card" onClick={() => goTo('aufgaben')}>
+          <span className="chest-ico" aria-hidden="true">🎁</span>
+          <span>
+            <b>{profile.chests.length === 1 ? 'Eine Truhe wartet' : `${profile.chests.length} Truhen warten`}</b>
+            <span className="muted small block">Tippen zum Öffnen</span>
+          </span>
+          <span className="go">▶</span>
+        </button>
+      )}
+
       {backupDue && (
         <button className="note-card" onClick={() => goTo('mehr')}>
           💾 Dein Fortschritt liegt nur auf diesem Gerät. Jetzt sichern →
@@ -88,39 +106,86 @@ export function Home({ onStart, goTo }: { onStart: (m: RoundMode) => void; goTo:
         </button>
       )}
 
-      {stations.map((s) => (
-        <section key={s.id} className={`station ${s.available ? '' : 'locked'}`}>
-          <div className="station-head">
-            <div>
-              <div className="station-name">{s.name} <span className="ru-inline">{s.ru}</span></div>
-              <div className="muted small">{s.theme}{s.available ? '' : ' · folgt später'}</div>
-            </div>
-            {!s.available && <span className="lock">🔒</span>}
+      <section className="journey" aria-label="Deine Reise">
+        <div className="journey-top">
+          <b>Moskau → Wladiwostok</b>
+          <span className="muted small">{totals.done}/{totals.total} Lektionen</span>
+        </div>
+        <div className="track">
+          <div className="rails" />
+          <div className="track-dots">
+            {stations.map((s, i) => (
+              <i key={s.id} className={stationUnlocked(profile, i) ? 'on' : ''} title={s.name} />
+            ))}
           </div>
-          {s.available && s.intro && <p className="muted small station-intro">{s.intro}</p>}
-          <ol className="lessons">
-            {s.lessons.map((l, i) => {
-              const prog = profile.lessons[l.id]
-              const prev = i === 0 ? true : (profile.lessons[s.lessons[i - 1].id]?.rounds ?? 0) > 0
-              const stars = prog?.bestStars ?? 0
-              return (
-                <li key={l.id}>
-                  <button className={`lesson ${prev ? '' : 'locked'} ${prog ? 'done' : prev ? 'next' : ''}`} disabled={!prev} onClick={() => onStart({ type: 'lesson', lessonId: l.id })}>
-                    <span className="node">{prev ? (prog ? '✓' : i + 1) : '🔒'}</span>
-                    <span className="lesson-text">
-                      <span className="lesson-title">{l.title}</span>
-                      <span className="muted small">{l.letters.length ? l.letters.map((c) => c.toUpperCase()).join(' ') : `${l.words.length} Wörter`}</span>
-                    </span>
-                    <span className="lesson-stars" aria-label={`${stars} Sterne`}>
-                      {[1, 2, 3].map((n) => <i key={n} className={n <= stars ? 'on' : ''}>★</i>)}
-                    </span>
-                  </button>
-                </li>
-              )
-            })}
-          </ol>
-        </section>
-      ))}
+          <div className="train-pos" style={{ left: `${frac * 100}%` }}>
+            <Train wagon={profile.equipped.wagon} size={30} />
+          </div>
+        </div>
+      </section>
+
+      {stations.map((s, si) => {
+        const open = stationUnlocked(profile, si)
+        const done = stationDone(profile, s)
+        const card = postcardByStation.get(s.id)
+        const prevName = si > 0 ? stations[si - 1].name : ''
+        return (
+          <section key={s.id} className={`station ${open ? '' : 'locked'}`}>
+            <div className="station-head">
+              <div>
+                <div className="station-name">{s.name} <span className="ru-inline">{s.ru}</span></div>
+                <div className="muted small">{s.theme}{!s.available ? ' · folgt später' : ''}</div>
+              </div>
+              {!open && <span className="lock">🔒</span>}
+              {open && done && <span className="lock" aria-label="Station geschafft">✅</span>}
+            </div>
+            {open && s.intro && <p className="muted small station-intro">{s.intro}</p>}
+            {s.available && !open && <p className="muted small">Schließe zuerst alle Lektionen von {prevName} ab.</p>}
+            {open && (
+              <ol className="lessons">
+                {s.lessons.map((l, i) => {
+                  const prog = profile.lessons[l.id]
+                  const unlocked = lessonUnlocked(profile, s, i)
+                  const stars = prog?.bestStars ?? 0
+                  const parts = [
+                    l.letters.length ? l.letters.map((c) => c.toUpperCase()).join(' ') : '',
+                    l.words.length ? `${l.words.length} Wörter` : '',
+                    l.phrases?.length ? `${l.phrases.length} Sätze` : '',
+                  ].filter(Boolean)
+                  return (
+                    <li key={l.id}>
+                      <button className={`lesson ${unlocked ? '' : 'locked'} ${lessonDone(profile, l.id) ? 'done' : unlocked ? 'next' : ''}`} disabled={!unlocked} onClick={() => onStart({ type: 'lesson', lessonId: l.id })}>
+                        <span className="node">{unlocked ? (prog ? '✓' : i + 1) : '🔒'}</span>
+                        <span className="lesson-text">
+                          <span className="lesson-title">{l.title}{l.grammar ? ' 📘' : ''}</span>
+                          <span className="muted small">{l.letters.length ? parts.slice(0, 1).join('') + (parts.length > 1 ? ' · ' + parts.slice(1).join(' · ') : '') : parts.join(' · ')}</span>
+                        </span>
+                        <span className="lesson-stars" aria-label={`${stars} Sterne`}>
+                          {[1, 2, 3].map((n) => <i key={n} className={n <= stars ? 'on' : ''}>★</i>)}
+                        </span>
+                      </button>
+                    </li>
+                  )
+                })}
+              </ol>
+            )}
+            {open && s.boss && (
+              <button className={`boss-card ${bossReady(profile, s) ? '' : 'locked'}`} disabled={!bossReady(profile, s)} onClick={() => onStart({ type: 'boss', stationId: s.id })}>
+                <span className="boss-emoji small" aria-hidden="true">{s.boss.emoji}</span>
+                <span className="lesson-text">
+                  <span className="lesson-title">Boss: {s.boss.name}</span>
+                  <span className="muted small">
+                    {bossReady(profile, s)
+                      ? bossBeaten(profile, s.id) ? 'Besiegt – nochmal kämpfen für Rubel und eine Bronze-Truhe' : 'Besiege ihn für Postkarte, Rubel und eine Silber-Truhe'
+                      : 'Schließe erst alle Lektionen ab'}
+                  </span>
+                </span>
+                {bossBeaten(profile, s.id) && card ? <span aria-label="Postkarte erhalten">💌</span> : <span>{bossReady(profile, s) ? '⚔️' : '🔒'}</span>}
+              </button>
+            )}
+          </section>
+        )
+      })}
     </div>
   )
 }

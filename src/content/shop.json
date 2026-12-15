@@ -1,0 +1,22 @@
+{
+  "_info": "Laden: nur Verschönerungen, nichts davon beeinflusst das Lernen. Preise in Rubel. 'price': 0 = von Anfang an dabei.",
+  "items": [
+    { "id": "o-ushanka", "kind": "outfit", "name": "Uschanka", "desc": "Die klassische Pelzmütze. Warm und stilsicher.", "price": 0 },
+    { "id": "o-sonne", "kind": "outfit", "name": "Sonnenbrille", "desc": "Cool bleiben, auch bei minus 30 Grad.", "price": 45 },
+    { "id": "o-winter", "kind": "outfit", "name": "Winterschal", "desc": "Gestreift, lang und kuschelig.", "price": 55 },
+    { "id": "o-schaffner", "kind": "outfit", "name": "Schaffner-Mütze", "desc": "Dienstmütze mit Stern. Der Bär kontrolliert jetzt dich.", "price": 80 },
+    { "id": "o-kosmonaut", "kind": "outfit", "name": "Kosmonaut", "desc": "Helm auf, Countdown läuft: Dawai!", "price": 140 },
+    { "id": "o-zar", "kind": "outfit", "name": "Zarenkrone", "desc": "Für alle, die es bis ganz nach oben schaffen.", "price": 220 },
+
+    { "id": "t-standard", "kind": "theme", "name": "Standard-Rot", "desc": "Das ursprüngliche Bahnhofs-Rot.", "price": 0, "accent": "#e5484d", "accent2": "#ff8a5b" },
+    { "id": "t-taiga", "kind": "theme", "name": "Taiga", "desc": "Tannengrün und Waldluft.", "price": 60, "accent": "#2f9e6e", "accent2": "#8bd17c" },
+    { "id": "t-nacht", "kind": "theme", "name": "Nachtzug", "desc": "Violett wie der Himmel über Sibirien.", "price": 60, "accent": "#7c5cff", "accent2": "#c18cff" },
+    { "id": "t-sonnenuntergang", "kind": "theme", "name": "Sonnenuntergang", "desc": "Orange bis Wladiwostok.", "price": 90, "accent": "#f08a24", "accent2": "#ffc857" },
+    { "id": "t-eis", "kind": "theme", "name": "Baikal-Eis", "desc": "Klares Blau wie der tiefste See der Welt.", "price": 90, "accent": "#2a8bd6", "accent2": "#7fd8ff" },
+
+    { "id": "w-plazkart", "kind": "wagon", "name": "Platzkart-Wagen", "desc": "Der Klassiker: Großraum, viel Tee, viele Geschichten.", "price": 0, "body": "#2f6db5", "roof": "#1d4a82", "emoji": "🍵" },
+    { "id": "w-speise", "kind": "wagon", "name": "Speisewagen", "desc": "Borschtsch to go.", "price": 60, "body": "#d9822b", "roof": "#8c4f12", "emoji": "🍲" },
+    { "id": "w-schlaf", "kind": "wagon", "name": "Schlafwagen", "desc": "Rumpel, rumpel, gute Nacht.", "price": 100, "body": "#4b3f8f", "roof": "#2c2461", "emoji": "🌙" },
+    { "id": "w-gold", "kind": "wagon", "name": "Goldener Wagen", "desc": "Nur für echte Zugchefs.", "price": 260, "body": "#d4a72c", "roof": "#8d6c0e", "emoji": "👑" }
+  ]
+}

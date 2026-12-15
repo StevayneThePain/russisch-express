@@ -14,10 +14,232 @@
         { "id": "m4", "title": "Falsche Freunde I", "letters": ["в", "н", "р"], "words": ["вот", "он", "она", "рот", "мотор", "нота"], "bear": "Vorsicht! Diese Buchstaben sehen aus wie Bekannte, sind aber Betrüger." },
         { "id": "m5", "title": "Falsche Freunde II", "letters": ["с", "у", "х"], "words": ["сок", "мост", "тут", "касса", "рука", "утка", "хор", "москва"], "bear": "Noch drei Betrüger. Danach kannst du „Москва“ lesen!" },
         { "id": "m6", "title": "Das tückische Е", "letters": ["е"], "words": ["нет", "метро", "море", "тема", "номер", "театр"], "bear": "Das letzte Gruppen-Mitglied. Danach liest du Schilder wie ein Profi." },
-        { "id": "m7", "title": "Schilder am Bahnhof", "letters": [], "words": ["ресторан", "сестра", "урок", "сумка"], "bear": "Letzte Prüfung vor der Abfahrt: echte Schilder!" }
-      ]
+        { "id": "m7", "title": "Schilder am Bahnhof", "letters": [], "words": ["ресторан", "сестра", "урок", "сумка"], "bear": "Letzte Prüfung vor der Abfahrt: echte Schilder!" },
+        {
+          "id": "m8",
+          "title": "Erste Sätze",
+          "letters": [],
+          "words": [],
+          "phrases": ["wot-mama", "tam-kot", "on-tut", "ona-tam", "kto-tam", "wot-kassa", "tut-metro", "net-tam-teatr"],
+          "bear": "Wörter kannst du. Jetzt bauen wir Sätze – und das geht in Russisch erstaunlich schnell.",
+          "grammar": {
+            "title": "Kein „ist“, kein „der/die/das“",
+            "text": "Im Russischen gibt es keine Artikel (der, die, das, ein). Und im Präsens lässt man „ist/sind“ einfach weg. Zwei Wörter reichen für einen ganzen Satz.",
+            "examples": [
+              { "ru": "Он тут.", "de": "Er (ist) hier." },
+              { "ru": "Там кот.", "de": "Dort (ist ein) Kater." }
+            ]
+          }
+        }
+      ],
+      "boss": {
+        "name": "Schaffner Iwan",
+        "emoji": "🎩",
+        "intro": "Schaffner Iwan versperrt die Zugtür: „Ohne Lesen keine Fahrt, Genosse!“ Drei Fehler, und er schickt dich zurück an den Bahnsteig.",
+        "win": "Iwan tippt an die Mütze und knipst deine Fahrkarte. „Gute Reise, Tourist!“"
+      }
     },
-    { "id": "nischni", "name": "Nischni Nowgorod", "ru": "Нижний Новгород", "theme": "Café", "available": false, "lessons": [] },
-    { "id": "perm", "name": "Perm", "ru": "Пермь", "theme": "Markt", "available": false, "lessons": [] }
+    {
+      "id": "nischni",
+      "name": "Nischni Nowgorod",
+      "ru": "Нижний Новгород",
+      "theme": "Im Café",
+      "available": true,
+      "intro": "Nischni Nowgorod: Hier fließen Oka und Wolga zusammen. Der Zug hat Aufenthalt – genug Zeit für ein Café. Du lernst acht neue Buchstaben und liest Speisekarten.",
+      "lessons": [
+        {
+          "id": "n1",
+          "title": "Б und Г",
+          "letters": ["б", "г"],
+          "words": ["бар", "банк", "банан", "гора", "вагон", "грамм"],
+          "bear": "Zwei neue Formen, aber vertraute Laute. B und G kennst du ja aus dem Deutschen.",
+          "grammar": {
+            "title": "Betonung entscheidet",
+            "text": "Im Russischen zählt die betonte Silbe: Unbetontes О klingt wie ein kurzes A, unbetontes Е wie ein kurzes I. Darum lernst du jedes Wort mit Betonungszeichen (´). Es steht über dem betonten Vokal, und die Lautschrift hilft dir dabei.",
+            "examples": [
+              { "ru": "гора́", "de": "Berg – gesprochen „ga-rá“" },
+              { "ru": "ваго́н", "de": "Waggon – gesprochen „wa-gón“" }
+            ]
+          }
+        },
+        { "id": "n2", "title": "Д und П", "letters": ["д", "п"], "words": ["дом", "да", "два", "друг", "город", "парк", "паспорт", "порт"], "bear": "Das Д sieht aus wie ein Häuschen – und „дом“ heißt Haus. Merk dir das!" },
+        { "id": "n3", "title": "Л und Ф", "letters": ["л", "ф"], "words": ["лампа", "фото", "флаг", "план", "клуб", "стол", "слон", "футбол"], "bear": "Zwei weitere Laute, die du kennst. Viele dieser Wörter sind Gäste aus dem Deutschen." },
+        { "id": "n4", "title": "З und И", "letters": ["з", "и"], "words": ["поезд", "билет", "виза", "такси", "лифт", "зима", "вода", "вино"], "bear": "Achtung beim З: Es summt wie ein deutsches S in „Sonne“, nicht wie „ts“." },
+        {
+          "id": "n5",
+          "title": "Das Café",
+          "letters": [],
+          "words": ["кафе", "кофе", "торт", "суп", "салат", "молоко", "пиво", "сахар"],
+          "bear": "Jetzt wird bestellt! Mit diesen Wörtern kommst du durch jede Speisekarte.",
+          "grammar": {
+            "title": "Männlich, weiblich, sächlich",
+            "text": "Das Geschlecht erkennst du meist an der Endung: Konsonant = männlich, -а/-я = weiblich, -о/-е = sächlich. Achtung: Es gibt Ausnahmen, z. B. ist „кофе“ (Kaffee) männlich.",
+            "examples": [
+              { "ru": "суп", "de": "männlich (Konsonant am Ende)" },
+              { "ru": "вода́", "de": "weiblich (-а)" },
+              { "ru": "молоко́", "de": "sächlich (-о)" }
+            ]
+          }
+        },
+        {
+          "id": "n6",
+          "title": "Wo ist …?",
+          "letters": [],
+          "words": [],
+          "phrases": ["gde-bar", "gde-bank", "gde-tualet", "gde-metro", "wot-kafe", "wot-bilet", "da-wot-poezd", "net-tam-park"],
+          "bear": "Fragen können ist Gold wert. „Где“ ist dein neues Lieblingswort.",
+          "grammar": {
+            "title": "Fragewörter",
+            "text": "„Где?“ heißt „wo?“, „кто?“ heißt „wer?“, „что?“ heißt „was?“. Auch hier fällt „ist“ weg: „Где банк?“ heißt wörtlich „Wo Bank?“.",
+            "examples": [
+              { "ru": "Где банк?", "de": "Wo ist die Bank?" },
+              { "ru": "Кто там?", "de": "Wer ist da?" }
+            ]
+          }
+        }
+      ],
+      "boss": {
+        "name": "Kellner Boris",
+        "emoji": "🍽️",
+        "intro": "Kellner Boris reicht dir die Speisekarte und verschränkt die Arme: „Bestellen darf nur, wer sie auch lesen kann!“ Drei Fehler, und er serviert dir nur Wasser.",
+        "win": "Boris verbeugt sich: „Die Rechnung geht aufs Haus. Und ein Honigkuchen für den Bären!“"
+      }
+    },
+    {
+      "id": "kasan",
+      "name": "Kasan",
+      "ru": "Казань",
+      "theme": "Hotel & Höflichkeit",
+      "available": true,
+      "intro": "Kasan, die Hauptstadt von Tatarstan. Heute Nacht bleibst du im Hotel. Du lernst die schwierigen Zischlaute und die wichtigsten Höflichkeitswörter.",
+      "lessons": [
+        { "id": "k1", "title": "Ш und Ж", "letters": ["ш", "ж"], "words": ["шарф", "шапка", "душ", "шкаф", "жена", "журнал", "багаж", "гараж"], "bear": "Zischlaute! Ш ist hart und dick, Ж summt wie das G in „Garage“." },
+        { "id": "k2", "title": "Ч und Щ", "letters": ["ч", "щ"], "words": ["час", "чек", "чемодан", "борщ", "щи", "плащ", "шоколад", "почта"], "bear": "Ч wie „Tschüss“, Щ wie ein langes weiches „sch“. Das Щ hat ein Schwänzchen – merk dir das." },
+        { "id": "k3", "title": "Kurzes Й", "letters": ["й"], "words": ["чай", "май", "музей", "трамвай", "чайка", "стой"], "bear": "Das Й ist ein И mit Häkchen und klingt wie das „i“ in „Mai“." },
+        { "id": "k4", "title": "Höflichkeiten", "letters": [], "words": [], "phrases": ["privet", "poka", "zdravstvuyte", "spasibo", "pozhaluysta", "izvinite"], "bear": "Mit diesen sechs Wörtern öffnest du in Russland jede Tür." },
+        {
+          "id": "k5",
+          "title": "Im Hotel",
+          "letters": [],
+          "words": [],
+          "phrases": ["odin-chay", "odin-kofe", "gde-moy-nomer", "wot-moy-chemodan", "gde-dush", "mne-nuzhen-nomer"],
+          "bear": "Koffer abstellen, Zimmer finden, Tee bestellen – das Hotel gehört dir.",
+          "grammar": {
+            "title": "Höflich bitten",
+            "text": "Mit „пожалуйста“ (bitte) wird jede Bitte höflich. Das Wort „один“ (ein/eins) ändert sich mit dem Geschlecht: один чай (männlich), одна вода (weiblich), одно яблоко (sächlich).",
+            "examples": [
+              { "ru": "Оди́н чай, пожа́луйста.", "de": "Einen Tee, bitte." },
+              { "ru": "Мне ну́жен но́мер.", "de": "Ich brauche ein Zimmer." }
+            ]
+          }
+        }
+      ],
+      "boss": {
+        "name": "Rezeptionistin Galina",
+        "emoji": "🗝️",
+        "intro": "Galina hält deinen Zimmerschlüssel hoch: „Erst den Anmeldezettel lesen, dann schlafen.“ Drei Fehler, und du schläfst im Flur.",
+        "win": "Galina schiebt dir den Schlüssel hin und flüstert: „Zimmer 7. Und der Bär bekommt eine Extra-Decke.“"
+      }
+    },
+    {
+      "id": "perm",
+      "name": "Perm",
+      "ru": "Пермь",
+      "theme": "Auf dem Markt",
+      "available": true,
+      "intro": "Perm liegt an der Kama, einem Nebenfluss der Wolga. Auf dem Markt duftet es nach Brot und Honig – dem Bären läuft das Wasser im Mund zusammen. Hier lernst du die letzten Buchstaben mit eigenem Laut.",
+      "lessons": [
+        { "id": "p1", "title": "Ц und Ы", "letters": ["ц", "ы"], "words": ["цена", "центр", "цирк", "цветок", "сыр", "рыба", "рынок", "фрукты"], "bear": "Ц klingt wie das deutsche Z. Das Ы ist ein dunkles i – am besten, du hörst es dir mehrmals an." },
+        { "id": "p2", "title": "Э und Ю", "letters": ["э", "ю"], "words": ["это", "эхо", "экран", "юг", "меню", "ключ", "юбка", "блюдо"], "bear": "Э ist das gespiegelte E – und „это“ heißt „das ist“. Ein Wort, das du ständig brauchst!" },
+        { "id": "p3", "title": "Я und Ё", "letters": ["я", "ё"], "words": ["я", "моя", "яблоко", "ягода", "мёд", "ёлка", "тётя", "всё"], "bear": "Я heißt „ich“, und Ё ist das Jo. „Мёд“ – Honig! Das Wort lernst du bestimmt als Erstes." },
+        {
+          "id": "p4",
+          "title": "Ich, du, wir",
+          "letters": [],
+          "words": ["ты", "мы", "вы"],
+          "bear": "Mit „ты“ und „вы“ unterscheidest du Freunde von Fremden. Wie praktisch.",
+          "grammar": {
+            "title": "Wer? – Die Pronomen",
+            "text": "я = ich, ты = du, он = er, она = sie, мы = wir, вы = ihr / Sie (höflich), они = sie (Mehrzahl). Zu Freunden sagt man „ты“, zu Fremden und aus Höflichkeit „вы“.",
+            "examples": [
+              { "ru": "Я тут.", "de": "Ich bin hier." },
+              { "ru": "Вы там.", "de": "Sie sind dort." }
+            ]
+          }
+        },
+        { "id": "p5", "title": "Marktstand", "letters": [], "words": ["пирог", "мясо", "масло", "яйцо", "хлеб", "помидор", "картошка", "огурец"], "bear": "Brot, Butter, Eier, Gurken. Der Bär hat schon einen Einkaufswagen." },
+        {
+          "id": "p6",
+          "title": "Auf dem Markt",
+          "letters": [],
+          "words": [],
+          "phrases": ["eto-rynok", "eto-myod", "eto-ne-syr", "ya-lyublyu-myod", "vot-menyu", "gde-rynok", "eto-moya-sumka", "my-lyubim-hleb"],
+          "bear": "Jetzt bildest du richtige Sätze, mit „это“, „не“ und sogar einem Verb: „люблю“ (ich liebe).",
+          "grammar": {
+            "title": "Verneinen: не und нет",
+            "text": "„не“ steht direkt vor dem Wort, das verneint wird: Это не сыр. „нет“ bedeutet „nein“ (und „es gibt nicht“).",
+            "examples": [
+              { "ru": "Э́то не сыр.", "de": "Das ist kein Käse." },
+              { "ru": "Нет, э́то ма́сло.", "de": "Nein, das ist Butter." }
+            ]
+          }
+        }
+      ],
+      "boss": {
+        "name": "Babuschka Nina",
+        "emoji": "👵",
+        "intro": "Babuschka Nina verkauft den besten Honig in Perm – aber nur an Leute, die das Preisschild lesen können. Drei Fehler, und sie behält den Honig!",
+        "win": "Nina drückt dem Bären ein Honigglas in die Pfoten: „Für den Weg. Und für dich ein Piroschok!“"
+      }
+    },
+    {
+      "id": "jekat",
+      "name": "Jekaterinburg",
+      "ru": "Екатеринбург",
+      "theme": "Bahn & Zahlen",
+      "available": true,
+      "intro": "Jekaterinburg: In der Nähe steht ein Obelisk an der Grenze zwischen Europa und Asien. Dein Zug fährt gleich weiter. Zeit für die letzten beiden Zeichen, die Zahlen und alles rund um den Bahnhof.",
+      "lessons": [
+        {
+          "id": "e1",
+          "title": "Das Zeichen Ь",
+          "letters": ["ь"],
+          "words": ["мать", "дочь", "день", "соль", "рубль", "фильм", "письмо", "семья"],
+          "bear": "Das Ь hat keinen Laut. Es macht nur den Buchstaben davor weich. Ein stiller Helfer.",
+          "grammar": {
+            "title": "Ь und das Geschlecht",
+            "text": "Bei Wörtern auf -ь musst du das Geschlecht einzeln lernen. Weiblich sind z. B. мать, дочь und соль. Männlich sind z. B. день und рубль.",
+            "examples": [
+              { "ru": "мать, дочь, соль", "de": "weiblich" },
+              { "ru": "день, рубль", "de": "männlich" }
+            ]
+          }
+        },
+        { "id": "e2", "title": "Das Zeichen Ъ", "letters": ["ъ"], "words": ["подъезд", "въезд", "объект", "объявление"], "bear": "Das Ъ ist superselten – aber auf Bahnhöfen liest du es ständig, zum Beispiel in „объявление“." },
+        { "id": "e3", "title": "Zahlen 1–5", "letters": [], "words": ["один", "три", "четыре", "пять", "шесть"], "bear": "Zahlen sind Gold wert: für Fahrkarten, Preise und Gleise." },
+        { "id": "e4", "title": "Zahlen 6–10", "letters": [], "words": ["семь", "восемь", "девять", "десять", "ноль"], "bear": "Noch fünf Zahlen, dann kannst du bis zehn zählen – und bezahlen!" },
+        { "id": "e5", "title": "Am Bahnhof", "letters": [], "words": ["вокзал", "платформа", "место", "путь", "время", "расписание", "отправление", "прибытие"], "bear": "Fahrplan, Abfahrt, Ankunft: Die wichtigsten Bahnhofsschilder, bevor es weitergeht." },
+        {
+          "id": "e6",
+          "title": "Fahrkarte kaufen",
+          "letters": [],
+          "words": [],
+          "phrases": ["kasse-1", "kasse-2", "kasse-3", "kasse-4", "durchsage-1", "durchsage-2", "durchsage-3"],
+          "bear": "Ein Dialog am Schalter und drei Durchsagen. Hör genau hin: Das ist echtes Russisch."
+        }
+      ],
+      "boss": {
+        "name": "Bahnhofsvorsteher Pjotr",
+        "emoji": "🚉",
+        "intro": "Pjotr hebt die Kelle: „Der Zug fährt nur ab, wenn jemand den Fahrplan versteht!“ Drei Fehler, und er pfeift Abfahrt – ohne dich.",
+        "win": "Pjotr pfeift dreimal und salutiert: „Frei Fahrt bis Sibirien!“"
+      }
+    },
+    { "id": "omsk", "name": "Omsk", "ru": "Омск", "theme": "Zahlen & Preise", "available": false, "lessons": [] },
+    { "id": "nowosibirsk", "name": "Nowosibirsk", "ru": "Новосибирск", "theme": "Zeit & Uhr", "available": false, "lessons": [] },
+    { "id": "irkutsk", "name": "Irkutsk", "ru": "Иркутск", "theme": "Am Baikalsee", "available": false, "lessons": [] },
+    { "id": "ulan-ude", "name": "Ulan-Ude", "ru": "Улан-Удэ", "theme": "Gespräche", "available": false, "lessons": [] },
+    { "id": "chabarowsk", "name": "Chabarowsk", "ru": "Хабаровск", "theme": "Unterwegs", "available": false, "lessons": [] },
+    { "id": "wladiwostok", "name": "Wladiwostok", "ru": "Владивосток", "theme": "Endstation", "available": false, "lessons": [] }
   ]
 }

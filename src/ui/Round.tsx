@@ -1,20 +1,27 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { speak, stopSpeaking, useVoiceStatus } from '../audio/tts'
 import { sfx } from '../audio/sfx'
-import { letterById, lessonById, wordById } from '../content'
-import { answerCard, finishRound, introduce, roundCtx, useApp } from '../db/store'
-import { retryExercise, shuffle, type ChoiceEx, type Exercise, type MatchEx } from '../logic/exercises'
-import type { AnswerResult, RoundEndResult } from '../logic/progress'
-import { buildLessonRound, buildPracticeRound, type RoundPlan } from '../logic/session'
+import { letterById, lessonById, phraseById, postcardByStation, stationById, stripStress, wordById, type Phrase } from '../content'
+import { answerCard, finishBoss, finishRound, introduce, roundCtx, useApp } from '../db/store'
+import { retryExercise, shuffle, type BuildEx, type ChoiceEx, type Exercise, type MatchEx, type TraceEx, type TypeEx } from '../logic/exercises'
+import type { AnswerResult, BossReward, RoundEndResult } from '../logic/progress'
+import { buildBossRound, buildLessonRound, buildPracticeRound, type RoundPlan } from '../logic/session'
+import type { TraceScore } from '../logic/trace'
 import { comboMultiplier, levelFor, rankFor } from '../logic/xp'
 import { Bear, type Mood } from './Bear'
 import { Confetti } from './Confetti'
+import { Keyboard } from './Keyboard'
 import { say } from './lines'
+import { Postcard } from './Postcard'
+import { TraceCanvas, type TraceHandle } from './TraceCanvas'
 
-export type RoundMode = { type: 'lesson'; lessonId: string } | { type: 'practice' }
+export type RoundMode = { type: 'lesson'; lessonId: string } | { type: 'practice' } | { type: 'boss'; stationId: string }
 
 type Recorded = AnswerResult & { firstTry: boolean; correct: boolean }
-type Totals = { total: number; firstCorrect: number; xp: number; maxCombo: number }
+type RecordFn = (key: string, correct: boolean, ms: number) => Recorded
+type Totals = { total: number; firstCorrect: number; xp: number; maxCombo: number; lost?: boolean }
+
+const BOSS_LIVES = 3
 
 /* ───────────────────────── Rahmen: Vorbereiten, Vorstellung, Spiel, Ergebnis ───────────────────────── */
 
@@ -24,19 +31,26 @@ export function Round({ mode, onExit, onAgain }: { mode: RoundMode; onExit: () =
   const listenOk = !app.settings.muted && voice === 'ok'
   const settled = app.settings.muted || voice !== 'checking'
   const [plan, setPlan] = useState<RoundPlan | null>(null)
-  const [phase, setPhase] = useState<'intro' | 'play' | 'result'>('intro')
+  const [phase, setPhase] = useState<'bossintro' | 'intro' | 'play' | 'result'>('intro')
   const [totals, setTotals] = useState<Totals | null>(null)
 
   useEffect(() => {
     if (plan || !settled) return
-    const p = mode.type === 'lesson' ? buildLessonRound(mode.lessonId, roundCtx(listenOk)) : buildPracticeRound(roundCtx(listenOk))
+    const ctx = roundCtx(listenOk)
+    const p = mode.type === 'lesson' ? buildLessonRound(mode.lessonId, ctx) : mode.type === 'boss' ? buildBossRound(mode.stationId, ctx) : buildPracticeRound(ctx)
     setPlan(p)
-    setPhase(p.newLetters.length + p.newWords.length > 0 ? 'intro' : 'play')
+    setPhase(mode.type === 'boss' ? 'bossintro' : p.newLetters.length + p.newWords.length + p.newPhrases.length > 0 ? 'intro' : 'play')
   }, [plan, settled, listenOk, mode])
 
   useEffect(() => () => stopSpeaking(), [])
 
-  if (!plan) return <div className="center-screen"><Bear mood="think" size={120} /><p className="muted">Ich suche die passenden Aufgaben …</p></div>
+  if (!plan)
+    return (
+      <div className="center-screen">
+        <Bear mood="think" size={120} />
+        <p className="muted">Ich suche die passenden Aufgaben …</p>
+      </div>
+    )
 
   if (plan.exercises.length === 0)
     return (
@@ -48,18 +62,46 @@ export function Round({ mode, onExit, onAgain }: { mode: RoundMode; onExit: () =
       </div>
     )
 
-  if (phase === 'intro')
+  if (phase === 'bossintro' && mode.type === 'boss') {
+    const boss = stationById.get(mode.stationId)?.boss
+    return (
+      <div className="screen round-screen">
+        <header className="round-top">
+          <button className="icon-btn" onClick={onExit} aria-label="Schließen">✕</button>
+          <div className="round-title">Boss-Kampf</div>
+        </header>
+        <div className="scroll center boss-intro">
+          <div className="boss-emoji" aria-hidden="true">{boss?.emoji}</div>
+          <h2>{boss?.name}</h2>
+          <p className="bubble wide">{boss?.intro}</p>
+          <div className="boss-rules">
+            <span>❤️❤️❤️ Drei Leben</span>
+            <span>🎯 {plan.exercises.length} Aufgaben, nur Wiederholung</span>
+          </div>
+          <Bear mood="think" size={96} />
+        </div>
+        <footer className="bottom-bar">
+          <button className="btn primary big" onClick={() => { sfx('tap'); setPhase('play') }}>Kampf beginnen</button>
+        </footer>
+      </div>
+    )
+  }
+
+  if (phase === 'intro' && mode.type !== 'boss')
     return (
       <Intro
         plan={plan}
-        title={mode.type === 'lesson' ? lessonById.get(mode.lessonId)?.title ?? '' : ''}
-        bear={mode.type === 'lesson' ? lessonById.get(mode.lessonId)?.bear ?? '' : ''}
+        lessonId={mode.type === 'lesson' ? mode.lessonId : undefined}
         voiceOk={listenOk || (voice === 'ok' && !app.settings.muted)}
         voiceStatus={voice}
         muted={app.settings.muted}
         onExit={onExit}
         onStart={() => {
-          introduce([...plan.newLetters.map((l) => `letter:${l.id}`), ...plan.newWords.map((w) => `word:${w.id}`)])
+          introduce([
+            ...plan.newLetters.map((l) => `letter:${l.id}`),
+            ...plan.newWords.map((w) => `word:${w.id}`),
+            ...plan.newPhrases.map((p) => `phrase:${p.id}`),
+          ])
           setPhase('play')
         }}
       />
@@ -70,6 +112,7 @@ export function Round({ mode, onExit, onAgain }: { mode: RoundMode; onExit: () =
       <Play
         plan={plan}
         voiceOk={listenOk}
+        boss={mode.type === 'boss' ? mode.stationId : undefined}
         onExit={onExit}
         onFinish={(t) => {
           setTotals(t)
@@ -78,15 +121,37 @@ export function Round({ mode, onExit, onAgain }: { mode: RoundMode; onExit: () =
       />
     )
 
+  if (mode.type === 'boss') return <BossResult stationId={mode.stationId} totals={totals!} onExit={onExit} onAgain={onAgain} />
   return <Result mode={mode} totals={totals!} onExit={onExit} onAgain={onAgain} />
 }
 
 /* ───────────────────────── Vorstellung neuer Inhalte ───────────────────────── */
 
+function PhraseList({ phrases, voiceOk, slowRate }: { phrases: Phrase[]; voiceOk: boolean; slowRate: number }) {
+  return (
+    <ul className="intro-words">
+      {phrases.map((p) => (
+        <li key={p.id} className={p.dialog ? `dialog sp-${p.speaker ?? 'x'}` : ''}>
+          <div>
+            {p.speaker && <span className="speaker-tag">{p.speaker === 'A' ? 'Du' : 'Gegenüber'}</span>}
+            <div className="ru">{p.ru}</div>
+            <div className="muted small">[{p.say}] · {p.de}</div>
+          </div>
+          {voiceOk && (
+            <div className="row-gap">
+              <button className="icon-btn" aria-label="Anhören" onClick={() => speak(p.tts)}>🔊</button>
+              <button className="icon-btn" aria-label="Langsam anhören" onClick={() => speak(p.tts, { slow: true, slowRate })}>🐢</button>
+            </div>
+          )}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function Intro(props: {
   plan: RoundPlan
-  title: string
-  bear: string
+  lessonId?: string
   voiceOk: boolean
   voiceStatus: string
   muted: boolean
@@ -95,24 +160,43 @@ function Intro(props: {
 }) {
   const { plan } = props
   const app = useApp()
+  const lesson = props.lessonId ? lessonById.get(props.lessonId) : undefined
   return (
     <div className="screen round-screen">
       <header className="round-top">
         <button className="icon-btn" onClick={props.onExit} aria-label="Schließen">✕</button>
-        <div className="round-title">{props.title}</div>
+        <div className="round-title">{lesson?.title ?? ''}</div>
       </header>
       <div className="scroll">
         <div className="bear-row">
           <Bear mood="happy" size={72} />
-          <div className="bubble">{props.bear || 'Neu für dich:'}</div>
+          <div className="bubble">{lesson?.bear || 'Neu für dich:'}</div>
         </div>
+        {lesson?.grammar && (
+          <section className="grammar-card">
+            <h3 className="section-h">Kleine Grammatik</h3>
+            <div className="grammar-title">{lesson.grammar.title}</div>
+            <p>{lesson.grammar.text}</p>
+            <ul className="grammar-ex">
+              {lesson.grammar.examples.map((e) => (
+                <li key={e.ru}>
+                  <span className="ru">{e.ru}</span>
+                  <span className="muted small">{e.de}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         {plan.newLetters.length > 0 && (
           <section>
             <h3 className="section-h">Neue Buchstaben</h3>
             <div className="intro-letters">
               {plan.newLetters.map((l) => (
                 <div key={l.id} className={`intro-letter ${l.kind === 'falscher-freund' ? 'trap' : ''}`}>
-                  <div className="big-letter">{l.upper} {l.lower}</div>
+                  <div className="big-letter">
+                    {l.upper} {l.lower}
+                    <span className="cursive-form" aria-label="Schreibschrift">{l.upper} {l.lower}</span>
+                  </div>
                   <div className="sound">„{l.sound}“</div>
                   <div className="hint">{l.hint}</div>
                 </div>
@@ -128,7 +212,7 @@ function Intro(props: {
                 <li key={w.id}>
                   <div>
                     <div className="ru">{w.ru}</div>
-                    <div className="muted small">[{w.say}] · {w.de}</div>
+                    <div className="muted small">[{w.say}] · {w.de}{w.geprueft ? '' : ' ⚠️'}</div>
                   </div>
                   {props.voiceOk && (
                     <div className="row-gap">
@@ -139,6 +223,12 @@ function Intro(props: {
                 </li>
               ))}
             </ul>
+          </section>
+        )}
+        {plan.newPhrases.length > 0 && (
+          <section>
+            <h3 className="section-h">{plan.newPhrases.some((p) => p.dialog) ? 'Neue Sätze und Gespräche' : 'Neue Sätze'}</h3>
+            <PhraseList phrases={plan.newPhrases} voiceOk={props.voiceOk} slowRate={app.settings.slowRate} />
           </section>
         )}
         {props.muted && <p className="note">🔇 Stumm-Modus: Hörübungen werden übersprungen.</p>}
@@ -155,23 +245,26 @@ function Intro(props: {
 
 /* ───────────────────────── Das Spiel ───────────────────────── */
 
-function Play({ plan, voiceOk, onFinish, onExit }: { plan: RoundPlan; voiceOk: boolean; onFinish: (t: Totals) => void; onExit: () => void }) {
+function Play({ plan, voiceOk, boss, onFinish, onExit }: { plan: RoundPlan; voiceOk: boolean; boss?: string; onFinish: (t: Totals) => void; onExit: () => void }) {
   const app = useApp()
+  const bossInfo = boss ? stationById.get(boss)?.boss : undefined
   const [queue, setQueue] = useState<Exercise[]>(plan.exercises)
   const [idx, setIdx] = useState(0)
   const [combo, setCombo] = useState(0)
   const [xpShown, setXpShown] = useState(0)
+  const [lives, setLives] = useState(boss ? BOSS_LIVES : 0)
   const [confirmExit, setConfirmExit] = useState(false)
   const [floatXp, setFloatXp] = useState<{ n: number; id: number } | null>(null)
   const attempted = useRef(new Set<string>())
   const comboRef = useRef(0)
   const idxRef = useRef(0)
+  const livesRef = useRef(boss ? BOSS_LIVES : 0)
   const totals = useRef<Totals>({ total: 0, firstCorrect: 0, xp: 0, maxCombo: 0 })
   const floatId = useRef(0)
 
   idxRef.current = idx
 
-  function record(key: string, correct: boolean, ms: number): Recorded {
+  const record: RecordFn = (key, correct, ms) => {
     const firstTry = !attempted.current.has(key)
     attempted.current.add(key)
     const res = answerCard({ key, correct, ms, combo: comboRef.current, firstTry })
@@ -181,6 +274,10 @@ function Play({ plan, voiceOk, onFinish, onExit }: { plan: RoundPlan; voiceOk: b
     if (firstTry) {
       t.total += 1
       if (correct) t.firstCorrect += 1
+      if (!correct && boss) {
+        livesRef.current -= 1
+        setLives(livesRef.current)
+      }
     }
     t.xp += res.xp
     t.maxCombo = Math.max(t.maxCombo, comboRef.current)
@@ -191,8 +288,9 @@ function Play({ plan, voiceOk, onFinish, onExit }: { plan: RoundPlan; voiceOk: b
     return { ...res, firstTry, correct }
   }
 
-  function requeue(ex: ChoiceEx) {
-    const retry = retryExercise(ex, plan.known, Math.random)
+  function requeue(ex: Exercise) {
+    if (boss) return // im Boss-Kampf gibt es keine zweite Chance
+    const retry = retryExercise(ex, plan.known, Math.random, { style: app.settings.writeStyle, audioOk: voiceOk })
     if (!retry) return
     setQueue((q) => {
       const at = Math.min(idxRef.current + 3, q.length)
@@ -201,12 +299,15 @@ function Play({ plan, voiceOk, onFinish, onExit }: { plan: RoundPlan; voiceOk: b
   }
 
   function next() {
-    if (idxRef.current + 1 >= queue.length) onFinish(totals.current)
+    if (boss && livesRef.current <= 0) onFinish({ ...totals.current, lost: true })
+    else if (idxRef.current + 1 >= queue.length) onFinish(totals.current)
     else setIdx(idxRef.current + 1)
   }
 
   const ex = queue[idx]
   const mult = comboMultiplier(combo + 1)
+  const common = { record, next, requeue, voiceOk, slowRate: app.settings.slowRate }
+  const bossHp = Math.max(0, ((queue.length - idx) / queue.length) * 100)
 
   return (
     <div className="screen round-screen">
@@ -217,23 +318,34 @@ function Play({ plan, voiceOk, onFinish, onExit }: { plan: RoundPlan; voiceOk: b
         </div>
         <div className="chip xp-chip">⭐ {xpShown}</div>
       </header>
+      {boss && (
+        <div className="boss-hud">
+          <span className="boss-mini" aria-hidden="true">{bossInfo?.emoji}</span>
+          <div className="boss-hp" role="img" aria-label={`${bossInfo?.name}: ${Math.round(bossHp)} Prozent Leben`}>
+            <div className="boss-hp-fill" style={{ width: `${bossHp}%` }} />
+          </div>
+          <span className="hearts" aria-label={`${lives} Leben`}>
+            {Array.from({ length: BOSS_LIVES }, (_, i) => <i key={i} className={i < lives ? 'on' : ''}>❤</i>)}
+          </span>
+        </div>
+      )}
       <div className="combo-row">
         {combo >= 3 ? <span className="combo-badge">🔥 Combo ×{mult}</span> : <span className="combo-badge ghost">&nbsp;</span>}
         {floatXp && <span key={floatXp.id} className="xp-float">+{floatXp.n} XP</span>}
       </div>
 
-      {ex.type === 'choice' ? (
-        <ChoiceView key={ex.id} ex={ex} record={record} next={next} requeue={requeue} voiceOk={voiceOk} slowRate={app.settings.slowRate} />
-      ) : (
-        <MatchView key={ex.id} ex={ex} record={record} next={next} />
-      )}
+      {ex.type === 'choice' && <ChoiceView key={ex.id} ex={ex} {...common} />}
+      {ex.type === 'match' && <MatchView key={ex.id} ex={ex} record={record} next={next} />}
+      {ex.type === 'trace' && <TraceView key={ex.id} ex={ex} {...common} />}
+      {ex.type === 'build' && <BuildView key={ex.id} ex={ex} {...common} />}
+      {ex.type === 'type' && <TypeView key={ex.id} ex={ex} {...common} />}
 
       {confirmExit && (
         <div className="modal-back" role="dialog" aria-modal="true">
           <div className="modal">
             <Bear mood="sad" size={88} />
-            <h3>Runde abbrechen?</h3>
-            <p className="muted">Was du schon beantwortet hast, bleibt gespeichert. Nur der Rundenbonus fehlt.</p>
+            <h3>{boss ? 'Kampf aufgeben?' : 'Runde abbrechen?'}</h3>
+            <p className="muted">{boss ? 'Der Boss zählt das als Niederlage. Was du beantwortet hast, bleibt gespeichert.' : 'Was du schon beantwortet hast, bleibt gespeichert. Nur der Rundenbonus fehlt.'}</p>
             <button className="btn primary" onClick={() => setConfirmExit(false)}>Weiterspielen</button>
             <button className="btn ghost" onClick={onExit}>Abbrechen</button>
           </div>
@@ -243,22 +355,49 @@ function Play({ plan, voiceOk, onFinish, onExit }: { plan: RoundPlan; voiceOk: b
   )
 }
 
-/* ───────────────────────── Aufgabe mit Auswahl ───────────────────────── */
-
-function ChoiceView(props: {
-  ex: ChoiceEx
-  record: (key: string, correct: boolean, ms: number) => Recorded
+type ViewProps<E> = {
+  ex: E
+  record: RecordFn
   next: () => void
-  requeue: (ex: ChoiceEx) => void
+  requeue: (ex: Exercise) => void
   voiceOk: boolean
   slowRate: number
-}) {
+}
+
+/** Untere Rückmeldung nach einer Antwort. */
+function Sheet({ res, line, feedback, onNext, extra }: { res: Recorded; line: string; feedback: ReactNode; onNext: () => void; extra?: ReactNode }) {
+  const mood: Mood = res.correct ? 'cheer' : 'sad'
+  return (
+    <div className={`sheet ${res.correct ? 'good' : 'bad'}`} role="status">
+      <div className="sheet-head">
+        <Bear mood={mood} size={56} />
+        <div>
+          <div className="sheet-title">{res.correct ? 'Richtig!' : 'Nicht ganz …'} {res.xp > 0 && <span className="xp-tag">+{res.xp} XP</span>}</div>
+          <div className="muted small">{line}</div>
+        </div>
+      </div>
+      <div className="sheet-text">{feedback}</div>
+      {extra}
+      {!res.correct && <div className="muted small">Das kommt gleich noch einmal – als Revanche.</div>}
+      {res.leveledUp && <div className="levelup">🎉 Level {res.level}!</div>}
+      <button className="btn primary big" onClick={onNext}>Weiter</button>
+    </div>
+  )
+}
+
+const lineFor = (r: Recorded) => say(r.correct ? (r.leveledUp ? 'levelUp' : 'correct') : 'wrong')
+
+/* ───────────────────────── Aufgabe mit Auswahl ───────────────────────── */
+
+const RU_OPTION: ChoiceEx['variant'][] = ['meaning-word', 'listen-word', 'sound-letter', 'listen-letter', 'meaning-phrase']
+
+function ChoiceView(props: ViewProps<ChoiceEx>) {
   const { ex } = props
   const [sel, setSel] = useState<string | null>(null)
   const [res, setRes] = useState<Recorded | null>(null)
   const [line, setLine] = useState('')
   const t0 = useRef(performance.now())
-  const isListen = ex.variant === 'listen-word'
+  const isListen = ex.variant.startsWith('listen')
   const timer = useRef<number | undefined>(undefined)
 
   useEffect(() => {
@@ -277,14 +416,14 @@ function ChoiceView(props: {
     const r = props.record(ex.cardKey, correct, performance.now() - t0.current)
     setSel(id)
     setRes(r)
-    setLine(say(correct ? (r.leveledUp ? 'levelUp' : 'correct') : 'wrong'))
+    setLine(lineFor(r))
     if (!correct && r.firstTry) props.requeue(ex)
     if (props.voiceOk && ex.audio && !isListen) speak(ex.audio)
     if (correct) timer.current = window.setTimeout(props.next, 1400)
   }
 
-  const mood: Mood = !res ? 'think' : res.correct ? 'cheer' : 'sad'
   const short = ex.options.every((o) => o.label.length <= 5)
+  const long = ex.main.length > 14
 
   return (
     <>
@@ -292,14 +431,14 @@ function ChoiceView(props: {
         <div className="question">{ex.question}</div>
         {isListen ? (
           <div className="listen-box">
-            <button className="speaker-xl" onClick={() => speak(ex.audio ?? '')} aria-label="Wort anhören">🔊</button>
+            <button className="speaker-xl" onClick={() => speak(ex.audio ?? '')} aria-label="Anhören">🔊</button>
             <button className="btn ghost" onClick={() => speak(ex.audio ?? '', { slow: true, slowRate: props.slowRate })}>🐢 Langsam</button>
           </div>
         ) : (
-          <div className={`prompt ${ex.sign ? 'sign' : ''} ${ex.variant === 'letter-sound' ? 'letter' : ''}`}>
-            <div className="prompt-main">{ex.main}</div>
+          <div className={`prompt ${ex.sign ? 'sign' : ''} ${ex.variant === 'letter-sound' || ex.variant === 'letter-role' ? 'letter' : ''}`}>
+            <div className={`prompt-main ${long ? 'long' : ''}`}>{ex.main}</div>
             {ex.sub && <div className="prompt-sub">{ex.sub}</div>}
-            {props.voiceOk && ex.audio && ex.variant !== 'meaning-word' && (
+            {props.voiceOk && ex.audio && ex.variant !== 'meaning-word' && ex.variant !== 'meaning-phrase' && (
               <button className="icon-btn speaker-sm" onClick={() => speak(ex.audio!)} aria-label="Anhören">🔊</button>
             )}
           </div>
@@ -308,40 +447,256 @@ function ChoiceView(props: {
           {ex.options.map((o) => {
             const cls = sel ? (o.id === ex.answerId ? 'right' : o.id === sel ? 'wrong' : 'dim') : ''
             return (
-              <button key={o.id} className={`option ${cls} ${ex.variant === 'meaning-word' || ex.variant === 'listen-word' || ex.variant === 'sound-letter' ? 'ru' : ''}`} disabled={!!sel} onClick={() => pick(o.id)}>
+              <button key={o.id} className={`option ${cls} ${RU_OPTION.includes(ex.variant) ? 'ru' : ''}`} disabled={!!sel} onClick={() => pick(o.id)}>
                 {o.label}
               </button>
             )
           })}
         </div>
       </div>
+      {res && <Sheet res={res} line={line} feedback={ex.feedback} onNext={() => { window.clearTimeout(timer.current); props.next() }} />}
+    </>
+  )
+}
 
-      {res && (
-        <div className={`sheet ${res.correct ? 'good' : 'bad'}`} role="status">
-          <div className="sheet-head">
-            <Bear mood={mood} size={56} />
-            <div>
-              <div className="sheet-title">{res.correct ? 'Richtig!' : 'Nicht ganz …'} {res.xp > 0 && <span className="xp-tag">+{res.xp} XP</span>}</div>
-              <div className="muted small">{line}</div>
+/* ───────────────────────── Schreiben: Nachspuren ───────────────────────── */
+
+function TraceView(props: ViewProps<TraceEx>) {
+  const { ex } = props
+  const handle = useRef<TraceHandle>(null)
+  const [ink, setInk] = useState(false)
+  const [phase, setPhase] = useState<'draw' | 'rate' | 'done'>('draw')
+  const [res, setRes] = useState<Recorded | null>(null)
+  const [score, setScore] = useState<TraceScore | null>(null)
+  const [line, setLine] = useState('')
+  const t0 = useRef(performance.now())
+
+  function settle(correct: boolean) {
+    const r = props.record(ex.cardKey, correct, performance.now() - t0.current)
+    setRes(r)
+    setLine(lineFor(r))
+    setPhase('done')
+    if (!correct && r.firstTry) props.requeue(ex)
+  }
+
+  function check() {
+    const h = handle.current
+    if (!h) return
+    if (ex.assist === 'guide') {
+      const s = h.evaluate()
+      setScore(s)
+      settle(s.passed)
+    } else {
+      h.reveal()
+      setPhase('rate')
+    }
+  }
+
+  const hint =
+    score && res && !res.correct
+      ? score.precision < 0.6
+        ? 'Der Strich ging oft neben die Vorlage. Fahre die graue Linie langsam nach.'
+        : 'Es fehlten noch Teile des Buchstabens. Fahre die ganze Form nach.'
+      : null
+
+  return (
+    <>
+      <div className="scroll exercise">
+        <div className="question">{ex.question}</div>
+        <div className="trace-sound">„{ex.sound}“</div>
+        <TraceCanvas ref={handle} glyph={ex.glyph} style={ex.style} assist={ex.assist} disabled={phase !== 'draw'} onInk={setInk} />
+        {phase === 'draw' && (
+          <div className="row-gap trace-actions">
+            <button className="btn" onClick={() => handle.current?.clear()} disabled={!ink}>↺ Neu</button>
+            <button className="btn primary grow" onClick={check} disabled={!ink}>{ex.assist === 'guide' ? 'Fertig' : 'Vergleichen'}</button>
+          </div>
+        )}
+        {phase === 'draw' && <p className="muted small center">{ex.assist === 'guide' ? 'Mit dem Finger über die graue Form fahren. Die Strichfolge wird nicht geprüft.' : 'Schreibe den Buchstaben ohne Vorlage. Danach siehst du sie zum Vergleichen.'}</p>}
+        {phase === 'rate' && (
+          <div className="rate-box">
+            <p className="center"><b>Sieht dein Buchstabe so ähnlich aus?</b></p>
+            <div className="row-gap">
+              <button className="btn grow good-btn" onClick={() => settle(true)}>✓ Ja, passt</button>
+              <button className="btn grow bad-btn" onClick={() => settle(false)}>✗ Nicht ganz</button>
             </div>
           </div>
-          <div className="sheet-text">{ex.feedback}</div>
-          {!res.correct && <div className="muted small">Das kommt gleich noch einmal – als Revanche.</div>}
-          {res.leveledUp && <div className="levelup">🎉 Level {res.level}!</div>}
-          <button className="btn primary big" onClick={() => { window.clearTimeout(timer.current); props.next() }}>Weiter</button>
+        )}
+      </div>
+      {res && (
+        <Sheet
+          res={res}
+          line={line}
+          feedback={ex.feedback}
+          extra={
+            <>
+              {score && <div className="muted small">Genauigkeit: {Math.round(Math.min(score.coverage, score.precision) * 100)} %{hint ? ` · ${hint}` : ''}</div>}
+            </>
+          }
+          onNext={props.next}
+        />
+      )}
+    </>
+  )
+}
+
+/* ───────────────────────── Schreiben: Kacheln ───────────────────────── */
+
+function BuildView(props: ViewProps<BuildEx>) {
+  const { ex } = props
+  const [placed, setPlaced] = useState<number[]>([])
+  const [res, setRes] = useState<Recorded | null>(null)
+  const [line, setLine] = useState('')
+  const t0 = useRef(performance.now())
+  const isWord = ex.joiner === ''
+  const norm = (s: string) => stripStress(s).toLowerCase()
+
+  useEffect(() => {
+    t0.current = performance.now()
+  }, [ex.id])
+
+  function check() {
+    const got = placed.map((i) => ex.tiles[i].label)
+    const correct = got.length === ex.target.length && got.every((g, i) => norm(g) === norm(ex.target[i]))
+    const r = props.record(ex.cardKey, correct, performance.now() - t0.current)
+    setRes(r)
+    setLine(lineFor(r))
+    if (!correct && r.firstTry) props.requeue(ex)
+    if (props.voiceOk && ex.audio) speak(ex.audio)
+  }
+
+  const done = !!res
+  return (
+    <>
+      <div className="scroll exercise">
+        <div className="question">{ex.question}</div>
+        <div className="prompt">
+          <div className={`prompt-main ${ex.prompt.length > 14 ? 'long' : ''}`}>{ex.prompt}</div>
+          {props.voiceOk && ex.audio && (
+            <button className="icon-btn speaker-sm" onClick={() => speak(ex.audio!)} aria-label="Anhören">🔊</button>
+          )}
+        </div>
+        <div className={`answer-row ${res ? (res.correct ? 'right' : 'wrong') : ''}`} aria-label="Dein Wort">
+          {placed.length === 0 && <span className="muted small placeholder">Tippe die Kacheln in der richtigen Reihenfolge an</span>}
+          {placed.map((i, n) => (
+            <button key={i} className="tile-btn placed ru" disabled={done} onClick={() => { sfx('tap'); setPlaced(placed.filter((_, k) => k !== n)) }}>
+              {ex.tiles[i].label}
+            </button>
+          ))}
+        </div>
+        <div className={`tile-pool ${isWord ? 'letters' : 'words'}`}>
+          {ex.tiles.map((t, i) => (
+            <button key={t.id} className="tile-btn ru" disabled={done || placed.includes(i)} onClick={() => { sfx('tap'); setPlaced([...placed, i]) }}>
+              {t.label}
+            </button>
+          ))}
+        </div>
+        {!done && (
+          <div className="row-gap trace-actions">
+            <button className="btn" onClick={() => setPlaced([])} disabled={placed.length === 0}>↺ Neu</button>
+            <button className="btn primary grow" onClick={check} disabled={placed.length === 0}>Prüfen</button>
+          </div>
+        )}
+      </div>
+      {res && <Sheet res={res} line={line} feedback={ex.feedback} onNext={props.next} />}
+    </>
+  )
+}
+
+/* ───────────────────────── Schreiben: Tastatur ───────────────────────── */
+
+function TypeView(props: ViewProps<TypeEx>) {
+  const { ex } = props
+  const app = useApp()
+  const [text, setText] = useState('')
+  const [res, setRes] = useState<Recorded | null>(null)
+  const [line, setLine] = useState('')
+  const t0 = useRef(performance.now())
+  const textRef = useRef('')
+  const doneRef = useRef(false)
+  textRef.current = text
+
+  useEffect(() => {
+    t0.current = performance.now()
+    if (ex.promptKind === 'audio' && props.voiceOk) {
+      const t = window.setTimeout(() => speak(ex.audio ?? ''), 300)
+      return () => window.clearTimeout(t)
+    }
+  }, [ex.id, ex.promptKind, ex.audio, props.voiceOk])
+
+  function check() {
+    if (doneRef.current || !textRef.current) return
+    doneRef.current = true
+    const correct = textRef.current === ex.answer
+    const r = props.record(ex.cardKey, correct, performance.now() - t0.current)
+    setRes(r)
+    setLine(lineFor(r))
+    if (!correct && r.firstTry) props.requeue(ex)
+    if (props.voiceOk && ex.audio && ex.promptKind !== 'audio') speak(ex.audio)
+  }
+
+  const add = (c: string) => {
+    if (doneRef.current || textRef.current.length >= 24) return
+    sfx('tap')
+    setText((t) => t + c)
+  }
+  const back = () => {
+    if (!doneRef.current) setText((t) => t.slice(0, -1))
+  }
+
+  // Auch mit einer echten Tastatur (am PC) tippen
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return
+      if (e.key === 'Backspace') back()
+      else if (e.key === 'Enter') check()
+      else if (e.key.length === 1 && ex.keys.includes(e.key.toLowerCase())) add(e.key.toLowerCase())
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ex])
+
+  const chars = [...text]
+  return (
+    <>
+      <div className="scroll exercise">
+        <div className="question">{ex.question}</div>
+        {ex.promptKind === 'audio' ? (
+          <div className="listen-box">
+            <button className="speaker-xl" onClick={() => speak(ex.audio ?? '')} aria-label="Anhören">🔊</button>
+            <button className="btn ghost" onClick={() => speak(ex.audio ?? '', { slow: true, slowRate: props.slowRate })}>🐢 Langsam</button>
+          </div>
+        ) : (
+          <div className="prompt">
+            <div className={`prompt-main ${ex.prompt.length > 14 ? 'long' : ''}`}>{ex.prompt}</div>
+            {props.voiceOk && ex.audio && <button className="icon-btn speaker-sm" onClick={() => speak(ex.audio!)} aria-label="Anhören">🔊</button>}
+          </div>
+        )}
+        <div className={`typed ${res ? (res.correct ? 'right' : 'wrong') : ''}`} aria-live="polite">
+          {chars.length === 0 && <span className="muted small placeholder">Tippe das Wort mit der Tastatur unten</span>}
+          {chars.map((c, i) => (
+            <span key={i} className={res ? (c === ex.answer[i] ? 'ok' : 'bad') : ''}>{c}</span>
+          ))}
+          {!res && <i className="caret" aria-hidden="true" />}
+        </div>
+        {res && !res.correct && (
+          <div className="correct-answer">Richtig: <span className="ru">{[...ex.answer].join('')}</span></div>
+        )}
+      </div>
+      {!res && (
+        <div className="kb-area">
+          <Keyboard keys={ex.keys} layout={app.settings.keyboard} onKey={add} onBack={back} />
+          <button className="btn primary big" onClick={check} disabled={text.length === 0}>Prüfen</button>
         </div>
       )}
+      {res && <Sheet res={res} line={line} feedback={ex.feedback} onNext={props.next} />}
     </>
   )
 }
 
 /* ───────────────────────── Zuordnen gegen die Zeit ───────────────────────── */
 
-function MatchView(props: {
-  ex: MatchEx
-  record: (key: string, correct: boolean, ms: number) => Recorded
-  next: () => void
-}) {
+function MatchView(props: { ex: MatchEx; record: RecordFn; next: () => void }) {
   const { ex } = props
   const lefts = useMemo(() => shuffle(ex.pairs, Math.random), [ex])
   const rights = useMemo(() => shuffle(ex.pairs, Math.random), [ex])
@@ -507,6 +862,53 @@ function Result({ mode, totals, onExit, onAgain }: { mode: RoundMode; totals: To
   )
 }
 
+function BossResult({ stationId, totals, onExit, onAgain }: { stationId: string; totals: Totals; onExit: () => void; onAgain: () => void }) {
+  const st = stationById.get(stationId)
+  const boss = st?.boss
+  const card = postcardByStation.get(stationId)
+  const won = !totals.lost
+  const [reward, setReward] = useState<BossReward | null>(null)
+  const done = useRef(false)
+
+  useEffect(() => {
+    if (done.current) return
+    done.current = true
+    if (won) finishRound({ total: totals.total, firstTryCorrect: totals.firstCorrect })
+    setReward(finishBoss(stationId, won))
+    sfx(won ? 'levelup' : 'wrong')
+  }, [stationId, totals, won])
+
+  if (!reward) return null
+  return (
+    <div className="screen result-screen">
+      {won && <Confetti />}
+      <div className="scroll center">
+        <div className="boss-emoji small" aria-hidden="true">{boss?.emoji}</div>
+        <Bear mood={won ? 'cheer' : 'sad'} size={112} />
+        <h2>{won ? `${boss?.name} besiegt!` : `${boss?.name} war stärker`}</h2>
+        <p className="bubble wide">{won ? boss?.win : 'Keine Sorge: Der Boss fragt nur, was du schon geübt hast. Spiel ein paar Wiederholungen und versuch es noch einmal.'}</p>
+        {won && (
+          <div className="stat-row">
+            <div className="stat"><b>{totals.firstCorrect}/{totals.total}</b><span>auf Anhieb</span></div>
+            <div className="stat"><b>+{reward.rubel} ₽</b><span>Rubel</span></div>
+            <div className="stat"><b>{reward.chest ? '🎁' : '–'}</b><span>{reward.chest ? `${reward.chest === 'silber' ? 'Silber' : 'Bronze'}-Truhe` : 'Truhe'}</span></div>
+          </div>
+        )}
+        {won && reward.postcard && card && (
+          <>
+            <p className="levelup">💌 Neue Postkarte fürs Album!</p>
+            <Postcard card={card} />
+          </>
+        )}
+      </div>
+      <footer className="bottom-bar">
+        {!won && <button className="btn primary big" onClick={onAgain}>Nochmal kämpfen</button>}
+        <button className={`btn ${won ? 'primary big' : 'ghost'}`} onClick={onExit}>{won ? 'Weiter reisen' : 'Zurück'}</button>
+      </footer>
+    </div>
+  )
+}
+
 // Hilfsfunktionen für andere Bildschirme
 export const itemLabel = (key: string): string => {
   const [, kind, ...rest] = key.split(':')
@@ -515,5 +917,6 @@ export const itemLabel = (key: string): string => {
     const l = letterById.get(id)
     return l ? `${l.upper} ${l.lower}` : id
   }
+  if (kind === 'phrase') return phraseById.get(id)?.ru ?? id
   return wordById.get(id)?.ru ?? id
 }

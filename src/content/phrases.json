@@ -1,0 +1,53 @@
+{
+  "_info": "Sätze und kurze Dialoge. 'ru' mit Betonungszeichen, 'tts' ohne. 'dialog' + 'speaker' gruppieren ein Gespräch (A = du, B = Gegenüber). 'geprueft': true = von Hand kontrolliert.",
+  "phrases": [
+    { "id": "wot-mama", "ru": "Вот ма́ма.", "tts": "Вот мама.", "say": "wot má-ma", "de": "Hier ist Mama.", "geprueft": true },
+    { "id": "tam-kot", "ru": "Там кот.", "tts": "Там кот.", "say": "tam kot", "de": "Dort ist ein Kater.", "geprueft": true },
+    { "id": "on-tut", "ru": "Он тут.", "tts": "Он тут.", "say": "on tut", "de": "Er ist hier.", "geprueft": true },
+    { "id": "ona-tam", "ru": "Она́ там.", "tts": "Она там.", "say": "a-ná tam", "de": "Sie ist dort.", "geprueft": true },
+    { "id": "kto-tam", "ru": "Кто там?", "tts": "Кто там?", "say": "kto tam", "de": "Wer ist da?", "geprueft": true },
+    { "id": "wot-kassa", "ru": "Вот ка́сса.", "tts": "Вот касса.", "say": "wot ká-ssa", "de": "Hier ist der Fahrkartenschalter.", "geprueft": true },
+    { "id": "tut-metro", "ru": "Тут метро́.", "tts": "Тут метро.", "say": "tut mji-tró", "de": "Hier ist die Metro.", "geprueft": true },
+    { "id": "net-tam-teatr", "ru": "Нет, там теа́тр.", "tts": "Нет, там театр.", "say": "njet, tam tji-átr", "de": "Nein, dort ist ein Theater.", "geprueft": true },
+
+    { "id": "gde-bar", "ru": "Где бар?", "tts": "Где бар?", "say": "gdje bar", "de": "Wo ist die Bar?", "geprueft": true },
+    { "id": "gde-bank", "ru": "Где банк?", "tts": "Где банк?", "say": "gdje bank", "de": "Wo ist die Bank?", "geprueft": true },
+    { "id": "gde-tualet", "ru": "Где туале́т?", "tts": "Где туалет?", "say": "gdje tu-a-ljét", "de": "Wo ist die Toilette?", "geprueft": true },
+    { "id": "gde-metro", "ru": "Где метро́?", "tts": "Где метро?", "say": "gdje mji-tró", "de": "Wo ist die Metro?", "geprueft": true },
+    { "id": "wot-kafe", "ru": "Вот кафе́.", "tts": "Вот кафе.", "say": "wot ka-fé", "de": "Hier ist ein Café.", "geprueft": true },
+    { "id": "wot-bilet", "ru": "Вот биле́т.", "tts": "Вот билет.", "say": "wot bji-ljét", "de": "Hier ist die Fahrkarte.", "geprueft": true },
+    { "id": "da-wot-poezd", "ru": "Да, вот по́езд.", "tts": "Да, вот поезд.", "say": "da, wot pó-jist", "de": "Ja, hier ist der Zug.", "geprueft": true },
+    { "id": "net-tam-park", "ru": "Нет, там парк.", "tts": "Нет, там парк.", "say": "njet, tam park", "de": "Nein, dort ist ein Park.", "geprueft": true },
+
+    { "id": "privet", "ru": "Приве́т!", "tts": "Привет!", "say": "pri-wjét", "de": "Hallo! (unter Freunden)", "geprueft": true },
+    { "id": "poka", "ru": "Пока́!", "tts": "Пока!", "say": "pa-ká", "de": "Tschüss! (unter Freunden)", "geprueft": true },
+    { "id": "zdravstvuyte", "ru": "Здра́вствуйте!", "tts": "Здравствуйте!", "say": "zdrá-stwuj-tje", "de": "Guten Tag! (höflich)", "geprueft": true },
+    { "id": "spasibo", "ru": "Спаси́бо!", "tts": "Спасибо!", "say": "spa-sí-ba", "de": "Danke!", "geprueft": true },
+    { "id": "pozhaluysta", "ru": "Пожа́луйста!", "tts": "Пожалуйста!", "say": "pa-zhá-lu-sta", "de": "Bitte! (auch: Gern geschehen!)", "geprueft": true },
+    { "id": "izvinite", "ru": "Извини́те!", "tts": "Извините!", "say": "iz-wji-ní-tje", "de": "Entschuldigung! (höflich)", "geprueft": true },
+
+    { "id": "odin-chay", "ru": "Оди́н чай, пожа́луйста.", "tts": "Один чай, пожалуйста.", "say": "a-dín tschaj, pa-zhá-lu-sta", "de": "Einen Tee, bitte.", "geprueft": true },
+    { "id": "odin-kofe", "ru": "Оди́н ко́фе, пожа́луйста.", "tts": "Один кофе, пожалуйста.", "say": "a-dín kó-fje, pa-zhá-lu-sta", "de": "Einen Kaffee, bitte.", "geprueft": true },
+    { "id": "gde-moy-nomer", "ru": "Где мой но́мер?", "tts": "Где мой номер?", "say": "gdje moj nó-mjir", "de": "Wo ist mein Zimmer?", "geprueft": true },
+    { "id": "wot-moy-chemodan", "ru": "Вот мой чемода́н.", "tts": "Вот мой чемодан.", "say": "wot moj tschi-ma-dán", "de": "Hier ist mein Koffer.", "geprueft": true },
+    { "id": "gde-dush", "ru": "Где душ?", "tts": "Где душ?", "say": "gdje dusch", "de": "Wo ist die Dusche?", "geprueft": true },
+    { "id": "mne-nuzhen-nomer", "ru": "Мне ну́жен но́мер.", "tts": "Мне нужен номер.", "say": "mnje nú-zhin nó-mjir", "de": "Ich brauche ein Zimmer.", "geprueft": true },
+
+    { "id": "eto-rynok", "ru": "Э́то ры́нок.", "tts": "Это рынок.", "say": "é-ta rḯ-nak", "de": "Das ist ein Markt.", "geprueft": true },
+    { "id": "eto-myod", "ru": "Э́то мёд.", "tts": "Это мёд.", "say": "é-ta mjot", "de": "Das ist Honig.", "geprueft": true },
+    { "id": "eto-ne-syr", "ru": "Э́то не сыр, э́то ма́сло.", "tts": "Это не сыр, это масло.", "say": "é-ta nje sïr, é-ta má-sla", "de": "Das ist kein Käse, das ist Butter.", "geprueft": true },
+    { "id": "ya-lyublyu-myod", "ru": "Я люблю́ мёд.", "tts": "Я люблю мёд.", "say": "ja ljub-ljú mjot", "de": "Ich liebe Honig.", "geprueft": true },
+    { "id": "vot-menyu", "ru": "Вот меню́.", "tts": "Вот меню.", "say": "wot mji-njú", "de": "Hier ist die Speisekarte.", "geprueft": true },
+    { "id": "gde-rynok", "ru": "Где ры́нок?", "tts": "Где рынок?", "say": "gdje rḯ-nak", "de": "Wo ist der Markt?", "geprueft": true },
+    { "id": "eto-moya-sumka", "ru": "Э́то моя́ су́мка.", "tts": "Это моя сумка.", "say": "é-ta ma-já súm-ka", "de": "Das ist meine Tasche.", "geprueft": true },
+    { "id": "my-lyubim-hleb", "ru": "Мы лю́бим хлеб.", "tts": "Мы любим хлеб.", "say": "mï ljú-bjim chljep", "de": "Wir lieben Brot.", "geprueft": true },
+
+    { "id": "kasse-1", "ru": "Оди́н биле́т, пожа́луйста.", "tts": "Один билет, пожалуйста.", "say": "a-dín bji-ljét, pa-zhá-lu-sta", "de": "Eine Fahrkarte, bitte.", "dialog": "kasse", "speaker": "A", "geprueft": true },
+    { "id": "kasse-2", "ru": "Куда́?", "tts": "Куда?", "say": "ku-dá", "de": "Wohin?", "dialog": "kasse", "speaker": "B", "geprueft": true },
+    { "id": "kasse-3", "ru": "Во Владивосто́к.", "tts": "Во Владивосток.", "say": "wa Wla-di-wa-stók", "de": "Nach Wladiwostok.", "dialog": "kasse", "speaker": "A", "geprueft": true },
+    { "id": "kasse-4", "ru": "Пожа́луйста. Платфо́рма три.", "tts": "Пожалуйста. Платформа три.", "say": "pa-zhá-lu-sta. plat-fór-ma tri", "de": "Bitte sehr. Bahnsteig drei.", "dialog": "kasse", "speaker": "B", "geprueft": true },
+    { "id": "durchsage-1", "ru": "Внима́ние!", "tts": "Внимание!", "say": "wni-má-nji-je", "de": "Achtung!", "dialog": "durchsage", "geprueft": true },
+    { "id": "durchsage-2", "ru": "По́езд на Владивосто́к отправля́ется.", "tts": "Поезд на Владивосток отправляется.", "say": "pó-jist na Wla-di-wa-stók at-prav-ljá-ji-tsa", "de": "Der Zug nach Wladiwostok fährt ab.", "dialog": "durchsage", "geprueft": true },
+    { "id": "durchsage-3", "ru": "По́езд прибыва́ет.", "tts": "Поезд прибывает.", "say": "pó-jist pri-bï-wá-jit", "de": "Der Zug kommt an.", "dialog": "durchsage", "geprueft": true }
+  ]
+}

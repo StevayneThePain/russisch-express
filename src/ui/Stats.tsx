@@ -1,12 +1,12 @@
 import { useMemo } from 'react'
-import { letters, words } from '../content'
+import { letters, phrases, words } from '../content'
 import { useApp } from '../db/store'
-import { masteryOf, type Mastery } from '../logic/srs'
+import { cardKey, masteryOf, type Mastery } from '../logic/srs'
 import { addDays } from '../logic/time'
 import type { Skill } from '../logic/types'
 import { itemLabel } from './Round'
 
-const SKILLS: { id: Skill | 'write'; label: string; icon: string }[] = [
+const SKILLS: { id: Skill; label: string; icon: string }[] = [
   { id: 'read', label: 'Lesen', icon: '👀' },
   { id: 'write', label: 'Schreiben', icon: '✍️' },
   { id: 'listen', label: 'Hören', icon: '👂' },
@@ -31,10 +31,25 @@ export function Stats() {
     [cards],
   )
 
+  /** Pro Buchstabe: schwächster Stand über Lesen, Schreiben, Hören. */
+  const alphabet = useMemo(
+    () =>
+      letters.map((l) => {
+        if (!profile.introduced.includes(`letter:${l.id}`)) return { l, state: 'unbekannt' as const }
+        const ms = (['read', 'write', 'listen'] as const)
+          .map((s) => cards.get(cardKey(s, 'letter', l.id)))
+          .filter((c): c is NonNullable<typeof c> => !!c)
+          .map(masteryOf)
+        const state = ms.includes('wackelt') ? 'wackelt' : ms.length && ms.every((m) => m === 'sitzt') ? 'sitzt' : 'neu'
+        return { l, state: state as Mastery }
+      }),
+    [cards, profile.introduced],
+  )
+
   const days = useMemo(() => Array.from({ length: 14 }, (_, i) => addDays(today, i - 13)), [today])
   const maxXp = Math.max(40, ...days.map((d) => profile.daily[d]?.xp ?? 0))
   const learnedLetters = profile.introduced.filter((k) => k.startsWith('letter:')).length
-  const learnedWords = profile.introduced.filter((k) => k.startsWith('word:')).length
+  const learnedWords = profile.introduced.filter((k) => k.startsWith('word:') || k.startsWith('phrase:')).length
   const totalAnswers = Object.values(profile.daily).reduce((n, d) => n + d.total, 0)
   const totalCorrect = Object.values(profile.daily).reduce((n, d) => n + d.correct, 0)
 
@@ -43,7 +58,7 @@ export function Stats() {
       <h2 className="page-h">Statistik</h2>
       <section className="stat-row wrap">
         <div className="stat"><b>{learnedLetters}/{letters.length}</b><span>Buchstaben</span></div>
-        <div className="stat"><b>{learnedWords}/{words.length}</b><span>Wörter</span></div>
+        <div className="stat"><b>{learnedWords}/{words.length + phrases.length}</b><span>Wörter & Sätze</span></div>
         <div className="stat"><b>{totalAnswers ? Math.round((totalCorrect / totalAnswers) * 100) : 0} %</b><span>auf Anhieb</span></div>
       </section>
 
@@ -55,9 +70,7 @@ export function Stats() {
           return (
             <div key={s.id} className="skill-row">
               <div className="skill-name">{s.icon} {s.label}</div>
-              {s.id === 'write' ? (
-                <div className="muted small">Kommt in Etappe 2.</div>
-              ) : total === 0 ? (
+              {total === 0 ? (
                 <div className="muted small">Noch nichts geübt.</div>
               ) : (
                 <>
@@ -72,6 +85,18 @@ export function Stats() {
             </div>
           )
         })}
+      </section>
+
+      <section>
+        <h3 className="section-h">Alphabet-Karte</h3>
+        <ul className="alpha-map" aria-label="Stand pro Buchstabe">
+          {alphabet.map(({ l, state }) => (
+            <li key={l.id} className={`am am-${state}`} title={`${l.upper}${l.lower}: ${state === 'unbekannt' ? 'noch nicht gelernt' : state}`}>
+              <span>{l.upper}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="muted small">Grün sitzt, orange wackelt, grau neu oder noch nicht gelernt.</p>
       </section>
 
       <section>
@@ -98,7 +123,7 @@ export function Stats() {
             {weak.map((c) => (
               <li key={c.key}>
                 <span className="ru">{itemLabel(c.key)}</span>
-                <span className="muted small">{c.skill === 'listen' ? '👂' : '👀'} hält ca. {Math.max(1, Math.round(c.stability))} {Math.round(c.stability) <= 1 ? 'Tag' : 'Tage'}{c.lapses > 0 ? ` · ${c.lapses}× falsch` : ''}</span>
+                <span className="muted small">{c.skill === 'listen' ? '👂' : c.skill === 'write' ? '✍️' : '👀'} hält ca. {Math.max(1, Math.round(c.stability))} {Math.round(c.stability) <= 1 ? 'Tag' : 'Tage'}{c.lapses > 0 ? ` · ${c.lapses}× falsch` : ''}</span>
               </li>
             ))}
           </ul>

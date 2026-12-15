@@ -32,7 +32,7 @@ describe('Lektionsrunde', () => {
     expect(plan.newLetters.map((l) => l.id)).toEqual(['а', 'м', 'к'])
     expect(plan.newWords.map((w) => w.id)).toEqual(['мама', 'мак', 'как'])
     expect(plan.exercises.length).toBeGreaterThanOrEqual(6)
-    expect(plan.exercises.length).toBeLessThanOrEqual(13)
+    expect(plan.exercises.length).toBeLessThanOrEqual(18)
     for (const ex of choices(plan.exercises)) {
       expect(ex.options.some((o) => o.id === ex.answerId), ex.variant).toBe(true)
       expect(new Set(ex.options.map((o) => o.label)).size, `${ex.variant}: doppelte Antworten`).toBe(ex.options.length)

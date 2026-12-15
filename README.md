@@ -2,14 +2,14 @@
 
 Lern-App für Deutschsprachige: Russisch **lesen, schreiben und hören verstehen** – als Spiel auf einer Reise mit der Transsibirischen Eisenbahn von Moskau nach Wladiwostok. Installierbare Web-App (PWA), nach dem ersten Laden komplett offline, ohne Konto und ohne Server.
 
-**Stand: Etappe 1** – Station Moskau (Buchstaben-Gruppen 1 und 2, 7 Lektionen), Audio mit Stumm-Modus, XP/Level/Ränge, Combo, Tages-Streak mit Freeze, Revanche, Sicherung/Import.
+**Stand: Etappe 1–4** – Moskau bis Jekaterinburg (5 Stationen, 31 Lektionen, alle 33 Buchstaben, 162 Wörter, 43 Sätze/Mini-Dialoge). Lesen, Schreiben (Nachspuren in Druck- und Schreibschrift, Wörter bauen, Tippen mit eingebauter Tastatur, Diktat) und Hören, Wiederholung nach FSRS, kleine Grammatik-Häppchen, Spickzettel. Spiel-Schicht: XP/Level/Ränge, Combo, Streak mit Freeze, Revanche, Tages- und Wochenaufgaben, Rubel, Laden (Kleidung, Farben, Wagen), Truhen (nur als Belohnung), Bosse je Station mit Postkarten-Album, Erfolge. Omsk bis Wladiwostok sind als gesperrte Stationen angedeutet und folgen später.
 
 ## Entwickeln
 
 ```powershell
 npm install
 npm run dev        # lokal auf http://localhost:5173/
-npm test           # Unit-Tests (XP, Streak, Wiederholung, Inhalte, Sicherung)
+npm test           # Unit-Tests (XP, Streak, Wiederholung, Inhalte, Lehrplan, Nachspur-Wertung, Aufgaben, Laden, Truhen, Boss, Sicherung)
 npm run build      # Produktions-Build nach dist/
 ```
 
@@ -25,12 +25,19 @@ Alle Lerninhalte liegen als JSON in `src/content/`:
 
 | Datei | Inhalt |
 | --- | --- |
-| `letters.json` | Buchstaben mit Laut und Merksatz |
+| `letters.json` | Buchstaben mit Laut, Merksatz und Hörwörtern (`hear`) samt Verwechslungen (`conf`) |
 | `words.json` | Wörter mit Betonung (U+0301), Lautschrift, Übersetzung, Prüfstatus |
-| `stations.json` | Stationen und Lektionen |
+| `phrases.json` | Sätze und Mini-Dialoge (Fahrkartenschalter, Durchsagen) |
+| `stations.json` | Stationen, Lektionen, Grammatik-Häppchen, Bosse |
+| `postcards.json` | Postkarten fürs Album (eine je Boss) |
+| `shop.json` | Laden: Kleidung, Farben, Wagen mit Preisen |
 | `bear-lines.json` | Sprüche des Bären |
 
-`npm test` prüft u. a., dass jedes Wort nur Buchstaben enthält, die bis zu seiner Lektion eingeführt sind, und dass mehrsilbige Wörter ein Betonungszeichen haben. Unsichere Einträge bekommen `"geprueft": false`.
+`npm test` prüft u. a., dass jedes Wort nur Buchstaben enthält, die bis zu seiner Lektion eingeführt sind, und dass mehrsilbige Wörter ein Betonungszeichen haben. Außerdem: rein kyrillische Schreibweise (keine lateinischen Doppelgänger wie ó), Hörübungen mit gültigen Verwechslungen, Bosse und Postkarten für jede freigeschaltete Station. Unsichere Einträge bekommen `"geprueft": false` (in der App mit ⚠️). **Alle neuen Wörter und Sätze wurden von der KI erstellt – bitte stichprobenartig in einem Wörterbuch gegenprüfen.**
+
+## Schreiben: was geprüft wird – und was nicht
+
+Beim Nachspuren wertet die App aus, ob dein Strich die Buchstabenform trifft (Abdeckung und Genauigkeit gegen eine aufgeweitete Vorlage, großzügig für Finger). **Strichrichtung und -reihenfolge werden nicht geprüft.** Aus dem Gedächtnis (ohne Vorlage) bewertest du dich nach dem Vergleich selbst.
 
 ## Veröffentlichen mit GitHub Pages
 

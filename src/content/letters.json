@@ -1,18 +1,42 @@
 {
-  "_info": "Buchstaben. 'sound' ist die Lautschrift fürs Deutsche, 'hint' ein Merksatz. 'geprueft': true = von Hand kontrolliert.",
+  "_info": "Buchstaben. 'sound' ist die Lautschrift fürs Deutsche, 'hint' ein Merksatz. 'hear' = Wörter für die Hör-Übung (der Buchstabe kommt im Wort vor), 'conf' = leicht verwechselbare Buchstaben, die in diesen Wörtern NICHT vorkommen. 'geprueft': true = von Hand kontrolliert.",
   "letters": [
-    { "id": "а", "upper": "А", "lower": "а", "sound": "a", "kind": "vertraut", "hint": "klingt wie das a in „Vater“", "group": 1, "geprueft": true },
-    { "id": "к", "upper": "К", "lower": "к", "sound": "k", "kind": "vertraut", "hint": "wie das k in „Kater“", "group": 1, "geprueft": true },
-    { "id": "м", "upper": "М", "lower": "м", "sound": "m", "kind": "vertraut", "hint": "wie das m in „Mama“", "group": 1, "geprueft": true },
-    { "id": "о", "upper": "О", "lower": "о", "sound": "o", "kind": "vertraut", "hint": "wie das o in „Boot“ – nur betont! Unbetont klingt es wie ein kurzes a.", "group": 1, "geprueft": true },
-    { "id": "т", "upper": "Т", "lower": "т", "sound": "t", "kind": "vertraut", "hint": "wie das t in „Tag“.", "group": 1, "geprueft": true },
+    { "id": "а", "upper": "А", "lower": "а", "sound": "a", "kind": "vertraut", "hint": "klingt wie das a in „Vater“", "group": 1, "geprueft": true, "hear": ["там", "как"], "conf": ["о", "у", "э"] },
+    { "id": "к", "upper": "К", "lower": "к", "sound": "k", "kind": "vertraut", "hint": "wie das k in „Kater“", "group": 1, "geprueft": true, "hear": ["кот"], "conf": ["г", "х", "п"] },
+    { "id": "м", "upper": "М", "lower": "м", "sound": "m", "kind": "vertraut", "hint": "wie das m in „Mama“", "group": 1, "geprueft": true, "hear": ["мак"], "conf": ["н", "б", "в"] },
+    { "id": "о", "upper": "О", "lower": "о", "sound": "o", "kind": "vertraut", "hint": "wie das o in „Boot“ – nur betont! Unbetont klingt es wie ein kurzes a.", "group": 1, "geprueft": true, "hear": ["кот", "том"], "conf": ["а", "у", "ы"] },
+    { "id": "т", "upper": "Т", "lower": "т", "sound": "t", "kind": "vertraut", "hint": "wie das t in „Tag“.", "group": 1, "geprueft": true, "hear": ["там", "тут"], "conf": ["д", "п", "к"] },
 
-    { "id": "в", "upper": "В", "lower": "в", "sound": "w", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie B, klingt wie dein deutsches W (Wasser).", "group": 2, "geprueft": true },
-    { "id": "н", "upper": "Н", "lower": "н", "sound": "n", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie H, klingt wie N (Nase).", "group": 2, "geprueft": true },
-    { "id": "р", "upper": "Р", "lower": "р", "sound": "r", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie P, klingt wie ein gerolltes R (Zungenspitze).", "group": 2, "geprueft": true },
-    { "id": "с", "upper": "С", "lower": "с", "sound": "s", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie C, klingt immer wie ein scharfes S (wie in „Hass“).", "group": 2, "geprueft": true },
-    { "id": "у", "upper": "У", "lower": "у", "sound": "u", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie Y, klingt wie U (Uhr).", "group": 2, "geprueft": true },
-    { "id": "х", "upper": "Х", "lower": "х", "sound": "ch", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie X, klingt wie das ch in „Bach“.", "group": 2, "geprueft": true },
-    { "id": "е", "upper": "Е", "lower": "е", "sound": "je", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie E, klingt betont wie „je“ in „jetzt“ (unbetont eher wie ein kurzes „ji“).", "group": 2, "geprueft": true }
+    { "id": "в", "upper": "В", "lower": "в", "sound": "w", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie B, klingt wie dein deutsches W (Wasser).", "group": 2, "geprueft": true, "hear": ["вот", "вода"], "conf": ["ф", "б", "п"] },
+    { "id": "н", "upper": "Н", "lower": "н", "sound": "n", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie H, klingt wie N (Nase).", "group": 2, "geprueft": true, "hear": ["нос", "нет"], "conf": ["м", "л", "р"] },
+    { "id": "р", "upper": "Р", "lower": "р", "sound": "r", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie P, klingt wie ein gerolltes R (Zungenspitze).", "group": 2, "geprueft": true, "hear": ["рот"], "conf": ["л", "д", "н"] },
+    { "id": "с", "upper": "С", "lower": "с", "sound": "s", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie C, klingt immer wie ein scharfes S (wie in „Hass“).", "group": 2, "geprueft": true, "hear": ["сок", "суп"], "conf": ["ш", "з", "ц"] },
+    { "id": "у", "upper": "У", "lower": "у", "sound": "u", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie Y, klingt wie U (Uhr).", "group": 2, "geprueft": true, "hear": ["суп", "тут"], "conf": ["о", "ы", "ю"] },
+    { "id": "х", "upper": "Х", "lower": "х", "sound": "ch", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie X, klingt wie das ch in „Bach“.", "group": 2, "geprueft": true, "hear": ["хор", "хлеб"], "conf": ["к", "г", "ш"] },
+    { "id": "е", "upper": "Е", "lower": "е", "sound": "je", "kind": "falscher-freund", "hint": "Falscher Freund! Sieht aus wie E, klingt betont wie „je“ in „jetzt“ (unbetont eher wie ein kurzes „ji“).", "group": 2, "geprueft": true, "hear": ["нет", "где"], "conf": ["э", "и", "я"] },
+
+    { "id": "б", "upper": "Б", "lower": "б", "sound": "b", "kind": "neu", "hint": "wie das b in „Ball“. Das Б sieht aus wie eine 6 mit Dach.", "group": 3, "geprueft": true, "hear": ["бар", "банк"], "conf": ["п", "в", "д"] },
+    { "id": "г", "upper": "Г", "lower": "г", "sound": "g", "kind": "neu", "hint": "wie das g in „Garten“. Das Г sieht aus wie ein Galgen.", "group": 3, "geprueft": true, "hear": ["гора", "газ"], "conf": ["к", "х", "д"] },
+    { "id": "д", "upper": "Д", "lower": "д", "sound": "d", "kind": "neu", "hint": "wie das d in „Dach“. Das Д sieht aus wie ein kleines Haus (russisch „дом“) mit Füßen.", "group": 3, "geprueft": true, "hear": ["дом", "два"], "conf": ["т", "б", "г"] },
+    { "id": "п", "upper": "П", "lower": "п", "sound": "p", "kind": "neu", "hint": "wie das p in „Park“. Das П ist ein Tor – wie eine Pforte.", "group": 3, "geprueft": true, "hear": ["парк", "поезд"], "conf": ["б", "т", "ф"] },
+    { "id": "л", "upper": "Л", "lower": "л", "sound": "l", "kind": "neu", "hint": "wie das l in „Lampe“. Das Л sieht aus wie ein Zelt.", "group": 3, "geprueft": true, "hear": ["лук", "лифт"], "conf": ["р", "н", "м"] },
+    { "id": "ф", "upper": "Ф", "lower": "ф", "sound": "f", "kind": "neu", "hint": "wie das f in „Fisch“. Das Ф sieht aus wie ein Kopf mit Antenne.", "group": 3, "geprueft": true, "hear": ["фото", "флаг"], "conf": ["в", "п", "х"] },
+    { "id": "з", "upper": "З", "lower": "з", "sound": "z", "kind": "neu", "hint": "ein summendes s wie in „Sonne“ – nicht wie deutsches z (ts)! Das З sieht aus wie eine 3.", "group": 3, "geprueft": true, "hear": ["зона", "зима"], "conf": ["с", "ж", "ц"] },
+    { "id": "и", "upper": "И", "lower": "и", "sound": "i", "kind": "neu", "hint": "wie das i in „Igel“. Das И sieht aus wie ein gespiegeltes N.", "group": 3, "geprueft": true, "hear": ["мир", "лифт"], "conf": ["ы", "е", "у"] },
+
+    { "id": "ж", "upper": "Ж", "lower": "ж", "sound": "zh", "kind": "neu", "hint": "ein stimmhaftes „sch“, wie das g in „Garage“ oder das j in „Journal“. Das Ж sieht aus wie ein Käfer.", "group": 4, "geprueft": true, "hear": ["жена", "журнал"], "conf": ["ш", "з", "щ"] },
+    { "id": "ш", "upper": "Ш", "lower": "ш", "sound": "sch", "kind": "neu", "hint": "wie das sch in „Schule“ – dick und hart gesprochen. Das Ш sieht aus wie drei Zinken.", "group": 4, "geprueft": true, "hear": ["шарф", "шкаф"], "conf": ["щ", "с", "ж"] },
+    { "id": "ч", "upper": "Ч", "lower": "ч", "sound": "tsch", "kind": "neu", "hint": "wie das tsch in „Tschüss“, nur etwas weicher. Das Ч sieht ein bisschen aus wie eine 4 (четыре = vier).", "group": 4, "geprueft": true, "hear": ["час", "чек"], "conf": ["щ", "ц", "ш"] },
+    { "id": "щ", "upper": "Щ", "lower": "щ", "sound": "schtsch", "kind": "neu", "hint": "ein langes, weiches „sch“ – oft als „schtsch“ geschrieben. Das Щ ist ein Ш mit Schwänzchen. Beispiel: щи (Kohlsuppe).", "group": 4, "geprueft": true, "hear": ["щи", "плащ"], "conf": ["ш", "ч", "с"] },
+    { "id": "й", "upper": "Й", "lower": "й", "sound": "j", "kind": "neu", "hint": "ein kurzes „i“ am Silbenende, wie das j in „Jahr“ oder das i in „Mai“. Das Й ist ein И mit Häkchen.", "group": 4, "geprueft": true, "hear": ["чай", "май"], "conf": ["и", "ы", "у"] },
+    { "id": "ц", "upper": "Ц", "lower": "ц", "sound": "ts", "kind": "neu", "hint": "wie das z in „Zeit“ (also „ts“). Das Ц ist ein Ч-ähnliches Zeichen mit Schwänzchen.", "group": 4, "geprueft": true, "hear": ["цена", "центр"], "conf": ["с", "ч", "з"] },
+    { "id": "ы", "upper": "Ы", "lower": "ы", "sound": "ï", "kind": "neu", "hint": "ein dunkles „i“: Sprich i, aber mit der Zunge weit hinten. Das Ы steht nie am Wortanfang.", "group": 4, "geprueft": true, "hear": ["сыр", "мы"], "conf": ["и", "у", "э"] },
+    { "id": "э", "upper": "Э", "lower": "э", "sound": "e", "kind": "neu", "hint": "ein offenes e wie in „Bett“. Das Э sieht aus wie ein gespiegeltes E (Beispiel: это = das).", "group": 4, "geprueft": true, "hear": ["это", "эхо"], "conf": ["е", "и", "я"] },
+    { "id": "ю", "upper": "Ю", "lower": "ю", "sound": "ju", "kind": "neu", "hint": "wie „ju“ in „Juli“. Das Ю sieht aus wie ein Schlüsselloch mit Kreis.", "group": 4, "geprueft": true, "hear": ["юг", "юбка"], "conf": ["у", "я", "ё"] },
+    { "id": "я", "upper": "Я", "lower": "я", "sound": "ja", "kind": "neu", "hint": "wie „ja“. Das Я sieht aus wie ein gespiegeltes R. Und „я“ heißt „ich“!", "group": 4, "geprueft": true, "hear": ["яблоко"], "conf": ["а", "ю", "е"] },
+    { "id": "ё", "upper": "Ё", "lower": "ё", "sound": "jo", "kind": "neu", "hint": "wie „jo“ in „Joghurt“. Das Ё ist immer betont. In Texten werden die zwei Punkte oft weggelassen.", "group": 4, "geprueft": true, "hear": ["ёлка", "мёд"], "conf": ["о", "е", "ю"] },
+
+    { "id": "ь", "upper": "Ь", "lower": "ь", "sound": "macht weich", "kind": "zeichen", "hint": "Das Weichheitszeichen hat keinen eigenen Laut. Es macht den Konsonanten davor weich – in der Lautschrift schreiben wir dafür ’ (z. B. мать = mat’).", "group": 5, "geprueft": true },
+    { "id": "ъ", "upper": "Ъ", "lower": "ъ", "sound": "trennt", "kind": "zeichen", "hint": "Das harte Zeichen hat keinen Laut. Es trennt Konsonant und Vokal: Man spricht eine kleine Pause. Sehr selten!", "group": 5, "geprueft": true }
   ]
 }
