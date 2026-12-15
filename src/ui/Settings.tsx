@@ -132,19 +132,12 @@ export function Settings() {
 
       <section className="card">
         <h3 className="section-h">Schreiben</h3>
-        <div className="muted small">Tastatur-Anordnung</div>
+        <div className="muted small">Anordnung der Tastatur beim Tippen</div>
         <div className="segmented" role="radiogroup" aria-label="Tastatur">
           {([['abc', 'Raster (ABC)'], ['jcuken', 'Wie am Computer']] as const).map(([id, label]) => (
             <button key={id} role="radio" aria-checked={settings.keyboard === id} className={settings.keyboard === id ? 'on' : ''} onClick={() => updateSettings({ keyboard: id })}>{label}</button>
           ))}
         </div>
-        <div className="muted small">Nachspuren</div>
-        <div className="segmented" role="radiogroup" aria-label="Schriftart zum Nachspuren">
-          {([['beide', 'Beides'], ['druck', 'Druckschrift'], ['schreib', 'Schreibschrift']] as const).map(([id, label]) => (
-            <button key={id} role="radio" aria-checked={settings.writeStyle === id} className={settings.writeStyle === id ? 'on' : ''} onClick={() => updateSettings({ writeStyle: id })}>{label}</button>
-          ))}
-        </div>
-        <p className="muted small">Beim Nachspuren wird geprüft, ob dein Strich die Form trifft. Die Strichrichtung und -reihenfolge prüft die App nicht.</p>
       </section>
 
       <section className="card">

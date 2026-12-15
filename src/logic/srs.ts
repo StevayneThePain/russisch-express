@@ -74,3 +74,9 @@ export function masteryOf(rec: CardRecord | undefined): Mastery {
   if (isNew(rec)) return 'neu'
   return rec!.stability >= 7 && rec!.lapses < 3 ? 'sitzt' : 'wackelt'
 }
+
+/**
+ * Karten, die es nicht mehr gibt (Buchstaben-Nachspuren wurde entfernt). Alte Einträge bleiben
+ * in der Datenbank, werden aber nicht mehr abgefragt, gezählt oder als Revanche geführt.
+ */
+export const isRetiredKey = (key: string) => key.startsWith('write:letter:')

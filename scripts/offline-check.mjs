@@ -52,21 +52,7 @@ for (let i = 0; i < 120; i++) {
   if (await page.$('.tile-pool')) {
     // Wort bauen: alle Kacheln der Reihe nach antippen (richtig oder falsch ist egal)
     for (const t of await page.$$('.tile-pool .tile-btn:not([disabled])')) await t.click()
-    await page.click('.trace-actions .btn.primary')
-    continue
-  }
-  if (await page.$('.trace-box')) {
-    // Nachspuren: ein Strich über die Fläche
-    const canvas = await page.$('.trace-canvas.pen')
-    const box = await canvas.boundingBox()
-    await page.mouse.move(box.x + box.width * 0.3, box.y + box.height * 0.7)
-    await page.mouse.down()
-    await page.mouse.move(box.x + box.width * 0.5, box.y + box.height * 0.3, { steps: 8 })
-    await page.mouse.move(box.x + box.width * 0.7, box.y + box.height * 0.7, { steps: 8 })
-    await page.mouse.up()
-    await page.click('.trace-actions .btn.primary')
-    const rate = await page.waitForSelector('.rate-box .btn, .sheet .btn', { timeout: 3000 }).catch(() => null)
-    if (rate && (await rate.evaluate((n) => n.closest('.rate-box')))) await rate.click()
+    await page.click('.action-row .btn.primary')
     continue
   }
   if (await page.$('.typed')) {

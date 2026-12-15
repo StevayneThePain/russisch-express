@@ -12,7 +12,7 @@ import {
   type Word,
 } from '../content'
 import { cardKey } from './srs'
-import type { ItemKind, Settings, Skill } from './types'
+import type { ItemKind, Skill } from './types'
 
 export type Rng = () => number
 
@@ -69,23 +69,6 @@ export type MatchEx = {
   seconds: number
 }
 
-/** Buchstaben nachspuren (mit Vorlage) oder aus dem Gedächtnis schreiben. */
-export type TraceEx = {
-  type: 'trace'
-  id: string
-  skill: 'write'
-  kind: 'letter'
-  itemId: string
-  cardKey: string
-  question: string
-  /** Der zu schreibende Buchstabe (groß oder klein). */
-  glyph: string
-  style: 'print' | 'cursive'
-  assist: 'guide' | 'memory'
-  sound: string
-  feedback: string
-}
-
 export type Tile = { id: string; label: string }
 
 /** Wort aus Buchstaben-Kacheln oder Satz aus Wort-Kacheln bauen. */
@@ -125,7 +108,7 @@ export type TypeEx = {
   feedback: string
 }
 
-export type Exercise = ChoiceEx | MatchEx | TraceEx | BuildEx | TypeEx
+export type Exercise = ChoiceEx | MatchEx | BuildEx | TypeEx
 
 /** Lateinische Doppelgänger: werden als Falle unter die Antworten gemischt. */
 const TRAPS: Record<string, string> = { в: 'b', н: 'h', р: 'p', у: 'y', х: 'x', е: 'e' }
@@ -466,34 +449,6 @@ export function match(ls: Letter[]): MatchEx {
 
 /* ───────────────────────── Schreiben ───────────────────────── */
 
-/** Schriftart und Hilfe fürs Nachspuren: erst mit Vorlage, später aus dem Gedächtnis. */
-export function traceMode(writeStyle: Settings['writeStyle'], reps: number): { style: 'print' | 'cursive'; assist: 'guide' | 'memory' } {
-  const style = writeStyle === 'druck' ? 'print' : writeStyle === 'schreib' ? 'cursive' : reps % 2 === 0 ? 'print' : 'cursive'
-  return { style, assist: reps < 2 ? 'guide' : 'memory' }
-}
-
-export function trace(l: Letter, mode: { style: 'print' | 'cursive'; assist: 'guide' | 'memory' }, rng: Rng): TraceEx {
-  const ck = cardKey('write', 'letter', l.id)
-  const upper = rng() < 0.35
-  const glyph = upper ? l.upper : l.lower
-  const styleName = mode.style === 'print' ? 'Druckschrift' : 'Schreibschrift'
-  const caseName = upper ? 'Großbuchstabe' : 'Kleinbuchstabe'
-  return {
-    type: 'trace',
-    id: nextId(ck),
-    skill: 'write',
-    kind: 'letter',
-    itemId: l.id,
-    cardKey: ck,
-    question: mode.assist === 'guide' ? `Fahre nach · ${styleName}, ${caseName}` : `Schreibe aus dem Kopf · ${styleName}, ${caseName}`,
-    glyph,
-    style: mode.style,
-    assist: mode.assist,
-    sound: l.sound,
-    feedback: `${letterLabel(l)} = „${l.sound}“`,
-  }
-}
-
 const tokensOf = (p: Phrase) => p.ru.split(/\s+/).filter(Boolean)
 
 /** Ein Wort (oder ein Ein-Wort-Satz) als Buchstabenfolge. */
@@ -576,7 +531,6 @@ export function typeWord(item: Word | Phrase, kind: 'word' | 'phrase', known: Kn
 
 export type ExOpts = {
   preferVariant?: ChoiceVariant | 'build'
-  style?: Settings['writeStyle']
   /** Sprachausgabe verfügbar? Nur dann gibt es Diktate. */
   audioOk?: boolean
 }
@@ -598,7 +552,8 @@ export function exerciseForCard(
     const l = letterById.get(itemId)
     if (!l) return null
     if (skill === 'listen') return listenLetter(l, known, rng)
-    if (skill === 'write') return trace(l, traceMode(opts.style ?? 'beide', reps), rng)
+    // Buchstaben werden nicht geschrieben (Nachspuren entfiel); geschrieben wird mit Wörtern und Sätzen.
+    if (skill === 'write') return null
     if (l.kind === 'zeichen') return letterRole(l, known, rng)
     const active = opts.preferVariant ? opts.preferVariant === 'sound-letter' : reps >= 2
     // Mit nur zwei bekannten Buchstaben gibt es keine sinnvolle Auswahl für „Laut → Buchstabe".
@@ -643,10 +598,6 @@ export function retryExercise(ex: Exercise, known: Known, rng: Rng, opts: ExOpts
   switch (ex.type) {
     case 'match':
       return null
-    case 'trace': {
-      const l = letterById.get(ex.itemId)
-      return l ? trace(l, { style: ex.style === 'print' ? 'cursive' : 'print', assist: 'guide' }, rng) : null
-    }
     case 'type':
     case 'build':
       return exerciseForCard('write', ex.kind, ex.itemId, 0, known, rng, { ...opts, preferVariant: 'build' })

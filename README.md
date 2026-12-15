@@ -2,14 +2,14 @@
 
 Lern-App für Deutschsprachige: Russisch **lesen, schreiben und hören verstehen** – als Spiel auf einer Reise mit der Transsibirischen Eisenbahn von Moskau nach Wladiwostok. Installierbare Web-App (PWA), nach dem ersten Laden komplett offline, ohne Konto und ohne Server.
 
-**Stand: Etappe 1–4** – Moskau bis Jekaterinburg (5 Stationen, 31 Lektionen, alle 33 Buchstaben, 162 Wörter, 43 Sätze/Mini-Dialoge). Lesen, Schreiben (Nachspuren in Druck- und Schreibschrift, Wörter bauen, Tippen mit eingebauter Tastatur, Diktat) und Hören, Wiederholung nach FSRS, kleine Grammatik-Häppchen, Spickzettel. Spiel-Schicht: XP/Level/Ränge, Combo, Streak mit Freeze, Revanche, Tages- und Wochenaufgaben, Rubel, Laden (Kleidung, Farben, Wagen), Truhen (nur als Belohnung), Bosse je Station mit Postkarten-Album, Erfolge. Omsk bis Wladiwostok sind als gesperrte Stationen angedeutet und folgen später.
+**Stand: Etappe 1–4** – Moskau bis Jekaterinburg (5 Stationen, 31 Lektionen, alle 33 Buchstaben, 162 Wörter, 43 Sätze/Mini-Dialoge). Lesen, Schreiben (Wörter bauen, Tippen mit eingebauter Tastatur, Diktat) und Hören, Wiederholung nach FSRS, kleine Grammatik-Häppchen, Spickzettel. Spiel-Schicht: XP/Level/Ränge, Combo, Streak mit Freeze, Revanche, Tages- und Wochenaufgaben, Rubel, Laden (Kleidung, Farben, Wagen), Truhen (nur als Belohnung), Bosse je Station mit Postkarten-Album, Erfolge. Omsk bis Wladiwostok sind als gesperrte Stationen angedeutet und folgen später.
 
 ## Entwickeln
 
 ```powershell
 npm install
 npm run dev        # lokal auf http://localhost:5173/
-npm test           # Unit-Tests (XP, Streak, Wiederholung, Inhalte, Lehrplan, Nachspur-Wertung, Aufgaben, Laden, Truhen, Boss, Sicherung)
+npm test           # Unit-Tests (XP, Streak, Wiederholung, Inhalte, Lehrplan, Aufgaben, Laden, Truhen, Boss, Sicherung)
 npm run build      # Produktions-Build nach dist/
 ```
 
@@ -35,9 +35,9 @@ Alle Lerninhalte liegen als JSON in `src/content/`:
 
 `npm test` prüft u. a., dass jedes Wort nur Buchstaben enthält, die bis zu seiner Lektion eingeführt sind, und dass mehrsilbige Wörter ein Betonungszeichen haben. Außerdem: rein kyrillische Schreibweise (keine lateinischen Doppelgänger wie ó), Hörübungen mit gültigen Verwechslungen, Bosse und Postkarten für jede freigeschaltete Station. Unsichere Einträge bekommen `"geprueft": false` (in der App mit ⚠️). **Alle neuen Wörter und Sätze wurden von der KI erstellt – bitte stichprobenartig in einem Wörterbuch gegenprüfen.**
 
-## Schreiben: was geprüft wird – und was nicht
+## Schreiben
 
-Beim Nachspuren wertet die App aus, ob dein Strich die Buchstabenform trifft (Abdeckung und Genauigkeit gegen eine aufgeweitete Vorlage, großzügig für Finger). **Strichrichtung und -reihenfolge werden nicht geprüft.** Aus dem Gedächtnis (ohne Vorlage) bewertest du dich nach dem Vergleich selbst.
+Geschrieben wird mit Wörtern und Sätzen: Wörter aus Buchstaben-Kacheln bauen, Sätze aus Wort-Kacheln, später mit der eingebauten Tastatur tippen (Raster oder echtes Russisch-Layout) und als Diktat. Ein Nachspuren von Buchstaben mit dem Finger gab es kurz, es wurde nach dem ersten Test auf dem iPhone wieder entfernt (brachte nichts). Schreibschrift siehst du weiter bei den Buchstaben und im Spickzettel, um Handschrift lesen zu können. Alte Schreibkarten einzelner Buchstaben bleiben in der Datenbank, werden aber nicht mehr abgefragt oder gezählt.
 
 ## Veröffentlichen mit GitHub Pages
 

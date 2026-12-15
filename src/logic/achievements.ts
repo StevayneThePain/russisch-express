@@ -1,5 +1,5 @@
 import { letters, phrases, stations, words } from '../content'
-import { masteryOf } from './srs'
+import { isRetiredKey, masteryOf } from './srs'
 import type { ChestKind, CardRecord, Profile } from './types'
 import { levelFor } from './xp'
 
@@ -23,7 +23,7 @@ export function metricsOf(p: Profile, cards: Map<string, CardRecord>): Metrics {
   const days = Object.values(p.daily)
   const sum = (f: (d: (typeof days)[number]) => number) => days.reduce((n, d) => n + f(d), 0)
   let sitzt = 0
-  for (const c of cards.values()) if (masteryOf(c) === 'sitzt') sitzt++
+  for (const c of cards.values()) if (!isRetiredKey(c.key) && masteryOf(c) === 'sitzt') sitzt++
   return {
     rounds: sum((d) => d.rounds),
     letters: p.introduced.filter((k) => k.startsWith('letter:')).length,

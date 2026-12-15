@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { letters, phrases, words } from '../content'
 import { useApp } from '../db/store'
-import { cardKey, masteryOf, type Mastery } from '../logic/srs'
+import { cardKey, isRetiredKey, masteryOf, type Mastery } from '../logic/srs'
 import { addDays } from '../logic/time'
 import type { Skill } from '../logic/types'
 import { itemLabel } from './Round'
@@ -18,14 +18,14 @@ export function Stats() {
   const perSkill = useMemo(() => {
     const out: Record<string, Record<Mastery, number>> = {}
     for (const s of SKILLS) out[s.id] = { neu: 0, wackelt: 0, sitzt: 0 }
-    for (const c of cards.values()) out[c.skill][masteryOf(c)]++
+    for (const c of cards.values()) if (!isRetiredKey(c.key)) out[c.skill][masteryOf(c)]++
     return out
   }, [cards])
 
   const weak = useMemo(
     () =>
       [...cards.values()]
-        .filter((c) => masteryOf(c) === 'wackelt')
+        .filter((c) => masteryOf(c) === 'wackelt' && !isRetiredKey(c.key))
         .sort((a, b) => b.lapses - a.lapses || a.stability - b.stability)
         .slice(0, 8),
     [cards],

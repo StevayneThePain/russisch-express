@@ -1,4 +1,4 @@
-import { classify, gradeFrom, newCardRecord, reviewCard } from './srs'
+import { classify, gradeFrom, isRetiredKey, newCardRecord, reviewCard } from './srs'
 import { initialStreak, recordDayDone } from './streak'
 import { dayKey } from './time'
 import { SCHEMA_VERSION, type CardRecord, type ChestKind, type DayStat, type ItemKind, type Profile, type Skill } from './types'
@@ -40,7 +40,7 @@ export function migrateProfile(raw: Partial<Profile> | null | undefined, now = D
     ...raw,
     streak: { ...base.streak, ...(raw.streak ?? {}) },
     introduced: Array.isArray(raw.introduced) ? raw.introduced : [],
-    revanche: Array.isArray(raw.revanche) ? raw.revanche : [],
+    revanche: Array.isArray(raw.revanche) ? raw.revanche.filter((k) => !isRetiredKey(k)) : [],
     lessons: raw.lessons ?? {},
     daily: raw.daily ?? {},
     achievements: Array.isArray(raw.achievements) ? raw.achievements : [],

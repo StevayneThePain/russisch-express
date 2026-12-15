@@ -158,7 +158,6 @@ export function roundCtx(listenOk: boolean, now = Date.now()): RoundCtx {
     cards: state.cards,
     revanche: new Set(state.profile.revanche),
     listenOk,
-    writeStyle: state.settings.writeStyle,
   }
 }
 

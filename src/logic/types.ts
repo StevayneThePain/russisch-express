@@ -85,8 +85,6 @@ export type Settings = {
   anim: boolean
   /** Anordnung der eingebauten Tastatur: Raster (ABC-Reihenfolge) oder echtes Russisch-Layout. */
   keyboard: 'abc' | 'jcuken'
-  /** Welche Schrift beim Nachspuren dran ist. */
-  writeStyle: 'beide' | 'druck' | 'schreib'
 }
 
 export const defaultSettings = (): Settings => ({
@@ -97,5 +95,4 @@ export const defaultSettings = (): Settings => ({
   lastBackupAt: null,
   anim: true,
   keyboard: 'abc',
-  writeStyle: 'beide',
 })

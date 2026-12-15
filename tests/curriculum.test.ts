@@ -1,7 +1,7 @@
 import { Rating } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { allLessons, letterById, lettersOf, stationById, stripStress } from '../src/content'
-import type { BuildEx, ChoiceEx, Exercise, TraceEx, TypeEx } from '../src/logic/exercises'
+import type { BuildEx, ChoiceEx, Exercise, TypeEx } from '../src/logic/exercises'
 import { applyIntroduced, newProfile } from '../src/logic/progress'
 import { buildBossRound, buildLessonRound, buildPracticeRound, type RoundCtx, type RoundPlan } from '../src/logic/session'
 import { cardKey, newCardRecord, reviewCard } from '../src/logic/srs'
@@ -26,12 +26,6 @@ function checkExercise(ex: Exercise, known: Set<string>, where: string) {
       if (e.kind !== 'letter') expect(unknown(e.main), `${where}: ${e.variant} „${e.main}“`).toEqual([])
       if (['meaning-word', 'listen-word', 'meaning-phrase', 'listen-phrase'].includes(e.variant))
         for (const o of e.options) expect(unknown(o.label), `${where}: ${e.variant} Option ${o.label}`).toEqual([])
-      return
-    }
-    case 'trace': {
-      const e = ex as TraceEx
-      expect(known.has(e.glyph.toLowerCase()), `${where}: Spur-Buchstabe ${e.glyph} unbekannt`).toBe(true)
-      expect(letterById.has(e.itemId)).toBe(true)
       return
     }
     case 'build': {
@@ -76,7 +70,7 @@ function playThrough(listenOk: boolean, seed: number) {
   let profile = newProfile(now)
   const knownLetters = new Set<string>()
   for (const lesson of allLessons) {
-    const ctx: RoundCtx = { now: t, rng: seeded(seed), introduced, cards, revanche: new Set(), listenOk, writeStyle: 'beide' }
+    const ctx: RoundCtx = { now: t, rng: seeded(seed), introduced, cards, revanche: new Set(), listenOk }
     lesson.letters.forEach((c) => knownLetters.add(c))
     const plan = buildLessonRound(lesson.id, ctx)
     checkPlan(plan, knownLetters, `${lesson.id}/${seed}`)
@@ -131,27 +125,12 @@ describe('Lehrplan komplett durchgespielt', () => {
     }
   })
 
-  it('erste Lektion enthält Nachspuren und Wortbauen', () => {
+  it('erste Lektion enthält Wortbauen und Hören, aber kein Buchstaben-Schreiben', () => {
     const plan = buildLessonRound('m1', { now, rng: seeded(5), introduced: new Set(), cards: new Map(), revanche: new Set(), listenOk: true })
-    expect(plan.exercises.some((e) => e.type === 'trace')).toBe(true)
+    expect(plan.exercises.some((e) => e.type === 'choice' && e.skill === 'listen' && e.kind === 'letter')).toBe(true)
+    expect(plan.exercises.every((e) => e.type === 'match' || e.skill !== 'write' || e.kind !== 'letter')).toBe(true)
     expect(plan.exercises.some((e) => e.type === 'build')).toBe(true)
     expect(plan.exercises.some((e) => e.type === 'choice' && e.skill === 'listen')).toBe(true)
-  })
-
-  it('Spur-Übung wechselt mit dem Lernstand von Vorlage zu Gedächtnis', () => {
-    const mk = (reps: number) => {
-      const cards = new Map<string, CardRecord>()
-      let c = newCardRecord('write', 'letter', 'а', now)
-      for (let i = 0; i < reps; i++) c = reviewCard(c, Rating.Good, now + i)
-      cards.set(c.key, c)
-      const introduced = new Set(['letter:а', 'letter:м', 'letter:к'])
-      return buildLessonRound('m1', { now, rng: seeded(11), introduced, cards, revanche: new Set(), listenOk: false, writeStyle: 'druck' })
-    }
-    const fresh = mk(0).exercises.find((e): e is TraceEx => e.type === 'trace' && e.itemId === 'а')
-    const trained = mk(3).exercises.find((e): e is TraceEx => e.type === 'trace' && e.itemId === 'а')
-    expect(fresh?.assist).toBe('guide')
-    expect(trained?.assist).toBe('memory')
-    expect(fresh?.style).toBe('print')
   })
 })
 

@@ -1,7 +1,7 @@
 import { letterById, lessonById, phraseById, stationById, wordById, type Letter, type Phrase, type Word } from '../content'
 import { exerciseForCard, knownFrom, match, shuffle, type Exercise, type Known, type Rng } from './exercises'
-import { cardKey, isDue } from './srs'
-import type { CardRecord, ItemKind, Settings, Skill } from './types'
+import { cardKey, isDue, isRetiredKey } from './srs'
+import type { CardRecord, ItemKind, Skill } from './types'
 
 export type RoundCtx = {
   now: number
@@ -13,7 +13,6 @@ export type RoundCtx = {
   revanche: Set<string>
   /** Hörübungen und Diktate erlaubt? (nicht stumm und russische Stimme vorhanden) */
   listenOk: boolean
-  writeStyle?: Settings['writeStyle']
 }
 
 export type RoundPlan = {
@@ -55,16 +54,15 @@ function forCard(c: CardRecord | undefined, key: string, known: Known, ctx: Roun
     if (!p || !known.phrasesReadable.some((x) => x.id === p.id)) return null
   } else if (!known.letters.some((l) => l.id === itemId)) return null
   return exerciseForCard(skill, kind, itemId, Math.max(c?.reps ?? 0, minReps), known, ctx.rng, {
-    style: ctx.writeStyle,
     audioOk: ctx.listenOk,
   })
 }
 
 /** Fällige Karten und Revanche-Karten, die nicht schon in `skip` stecken. */
 function reviewKeys(ctx: RoundCtx, skip: Set<string>): string[] {
-  const revanche = [...ctx.revanche].filter((k) => !skip.has(k))
+  const revanche = [...ctx.revanche].filter((k) => !skip.has(k) && !isRetiredKey(k))
   const due = [...ctx.cards.values()]
-    .filter((c) => isDue(c, ctx.now) && !skip.has(c.key) && !ctx.revanche.has(c.key))
+    .filter((c) => isDue(c, ctx.now) && !skip.has(c.key) && !ctx.revanche.has(c.key) && !isRetiredKey(c.key))
     .sort((a, b) => a.due - b.due)
     .map((c) => c.key)
   return [...shuffle(revanche, ctx.rng), ...due]
@@ -83,7 +81,7 @@ function pendingKeys(ctx: RoundCtx, skip: Set<string>): string[] {
     const id = k.slice(at + 1)
     for (const skill of skills) {
       const key = cardKey(skill, kind, id)
-      if (ctx.cards.has(key) || skip.has(key)) continue
+      if (ctx.cards.has(key) || skip.has(key) || isRetiredKey(key)) continue
       if (skill === 'listen' && kind === 'letter' && !letterById.get(id)?.hear?.length) continue
       byKind[skill].push(key)
     }
@@ -110,7 +108,6 @@ export function buildLessonRound(lessonId: string, ctx: RoundCtx): RoundPlan {
 
   const lessonKeys = new Set<string>()
   const core: Exercise[] = []
-  const writeLetters: Exercise[] = []
   const writeOthers: Exercise[] = []
   const listenLetters: Exercise[] = []
   const listenOthers: Exercise[] = []
@@ -124,8 +121,8 @@ export function buildLessonRound(lessonId: string, ctx: RoundCtx): RoundPlan {
   for (const { kind, id } of items) {
     const read = make('read', kind, id)
     if (read) core.push(read)
-    const write = make('write', kind, id)
-    if (write) (kind === 'letter' ? writeLetters : writeOthers).push(write)
+    const write = kind === 'letter' ? null : make('write', kind, id)
+    if (write) writeOthers.push(write)
     if (ctx.listenOk) {
       const listen = make('listen', kind, id)
       if (listen) (kind === 'letter' ? listenLetters : listenOthers).push(listen)
@@ -134,7 +131,7 @@ export function buildLessonRound(lessonId: string, ctx: RoundCtx): RoundPlan {
     }
   }
 
-  const write = [...writeLetters, ...shuffle(writeOthers, ctx.rng)].slice(0, 4)
+  const write = shuffle(writeOthers, ctx.rng).slice(0, 4)
   const listen = [...shuffle(listenLetters, ctx.rng).slice(0, 1), ...shuffle(listenOthers, ctx.rng)].slice(0, 3)
 
   let matchEx: Exercise | null = null
@@ -259,7 +256,7 @@ export function buildBossRound(stationId: string, ctx: RoundCtx): RoundPlan {
 
 /** Wie viele Karten sind fällig oder in Revanche? Für die Anzeige auf der Startseite. */
 export function dueCount(cards: Map<string, CardRecord>, revanche: Set<string>, now: number): number {
-  let n = revanche.size
-  for (const c of cards.values()) if (isDue(c, now) && !revanche.has(c.key)) n++
+  let n = [...revanche].filter((k) => !isRetiredKey(k)).length
+  for (const c of cards.values()) if (isDue(c, now) && !revanche.has(c.key) && !isRetiredKey(c.key)) n++
   return n
 }

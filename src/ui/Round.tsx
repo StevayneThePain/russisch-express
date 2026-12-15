@@ -3,17 +3,15 @@ import { speak, stopSpeaking, useVoiceStatus } from '../audio/tts'
 import { sfx } from '../audio/sfx'
 import { letterById, lessonById, phraseById, postcardByStation, stationById, stripStress, wordById, type Phrase } from '../content'
 import { answerCard, finishBoss, finishRound, introduce, roundCtx, useApp } from '../db/store'
-import { retryExercise, shuffle, type BuildEx, type ChoiceEx, type Exercise, type MatchEx, type TraceEx, type TypeEx } from '../logic/exercises'
+import { retryExercise, shuffle, type BuildEx, type ChoiceEx, type Exercise, type MatchEx, type TypeEx } from '../logic/exercises'
 import type { AnswerResult, BossReward, RoundEndResult } from '../logic/progress'
 import { buildBossRound, buildLessonRound, buildPracticeRound, type RoundPlan } from '../logic/session'
-import type { TraceScore } from '../logic/trace'
 import { comboMultiplier, levelFor, rankFor } from '../logic/xp'
 import { Bear, type Mood } from './Bear'
 import { Confetti } from './Confetti'
 import { Keyboard } from './Keyboard'
 import { say } from './lines'
 import { Postcard } from './Postcard'
-import { TraceCanvas, type TraceHandle } from './TraceCanvas'
 
 export type RoundMode = { type: 'lesson'; lessonId: string } | { type: 'practice' } | { type: 'boss'; stationId: string }
 
@@ -290,7 +288,7 @@ function Play({ plan, voiceOk, boss, onFinish, onExit }: { plan: RoundPlan; voic
 
   function requeue(ex: Exercise) {
     if (boss) return // im Boss-Kampf gibt es keine zweite Chance
-    const retry = retryExercise(ex, plan.known, Math.random, { style: app.settings.writeStyle, audioOk: voiceOk })
+    const retry = retryExercise(ex, plan.known, Math.random, { audioOk: voiceOk })
     if (!retry) return
     setQueue((q) => {
       const at = Math.min(idxRef.current + 3, q.length)
@@ -336,7 +334,6 @@ function Play({ plan, voiceOk, boss, onFinish, onExit }: { plan: RoundPlan; voic
 
       {ex.type === 'choice' && <ChoiceView key={ex.id} ex={ex} {...common} />}
       {ex.type === 'match' && <MatchView key={ex.id} ex={ex} record={record} next={next} />}
-      {ex.type === 'trace' && <TraceView key={ex.id} ex={ex} {...common} />}
       {ex.type === 'build' && <BuildView key={ex.id} ex={ex} {...common} />}
       {ex.type === 'type' && <TypeView key={ex.id} ex={ex} {...common} />}
 
@@ -459,86 +456,6 @@ function ChoiceView(props: ViewProps<ChoiceEx>) {
   )
 }
 
-/* ───────────────────────── Schreiben: Nachspuren ───────────────────────── */
-
-function TraceView(props: ViewProps<TraceEx>) {
-  const { ex } = props
-  const handle = useRef<TraceHandle>(null)
-  const [ink, setInk] = useState(false)
-  const [phase, setPhase] = useState<'draw' | 'rate' | 'done'>('draw')
-  const [res, setRes] = useState<Recorded | null>(null)
-  const [score, setScore] = useState<TraceScore | null>(null)
-  const [line, setLine] = useState('')
-  const t0 = useRef(performance.now())
-
-  function settle(correct: boolean) {
-    const r = props.record(ex.cardKey, correct, performance.now() - t0.current)
-    setRes(r)
-    setLine(lineFor(r))
-    setPhase('done')
-    if (!correct && r.firstTry) props.requeue(ex)
-  }
-
-  function check() {
-    const h = handle.current
-    if (!h) return
-    if (ex.assist === 'guide') {
-      const s = h.evaluate()
-      setScore(s)
-      settle(s.passed)
-    } else {
-      h.reveal()
-      setPhase('rate')
-    }
-  }
-
-  const hint =
-    score && res && !res.correct
-      ? score.precision < 0.6
-        ? 'Der Strich ging oft neben die Vorlage. Fahre die graue Linie langsam nach.'
-        : 'Es fehlten noch Teile des Buchstabens. Fahre die ganze Form nach.'
-      : null
-
-  return (
-    <>
-      <div className="scroll exercise">
-        <div className="question">{ex.question}</div>
-        <div className="trace-sound">„{ex.sound}“</div>
-        <TraceCanvas ref={handle} glyph={ex.glyph} style={ex.style} assist={ex.assist} disabled={phase !== 'draw'} onInk={setInk} />
-        {phase === 'draw' && (
-          <div className="row-gap trace-actions">
-            <button className="btn" onClick={() => handle.current?.clear()} disabled={!ink}>↺ Neu</button>
-            <button className="btn primary grow" onClick={check} disabled={!ink}>{ex.assist === 'guide' ? 'Fertig' : 'Vergleichen'}</button>
-          </div>
-        )}
-        {phase === 'draw' && <p className="muted small center">{ex.assist === 'guide' ? 'Mit dem Finger über die graue Form fahren. Die Strichfolge wird nicht geprüft.' : 'Schreibe den Buchstaben ohne Vorlage. Danach siehst du sie zum Vergleichen.'}</p>}
-        {phase === 'rate' && (
-          <div className="rate-box">
-            <p className="center"><b>Sieht dein Buchstabe so ähnlich aus?</b></p>
-            <div className="row-gap">
-              <button className="btn grow good-btn" onClick={() => settle(true)}>✓ Ja, passt</button>
-              <button className="btn grow bad-btn" onClick={() => settle(false)}>✗ Nicht ganz</button>
-            </div>
-          </div>
-        )}
-      </div>
-      {res && (
-        <Sheet
-          res={res}
-          line={line}
-          feedback={ex.feedback}
-          extra={
-            <>
-              {score && <div className="muted small">Genauigkeit: {Math.round(Math.min(score.coverage, score.precision) * 100)} %{hint ? ` · ${hint}` : ''}</div>}
-            </>
-          }
-          onNext={props.next}
-        />
-      )}
-    </>
-  )
-}
-
 /* ───────────────────────── Schreiben: Kacheln ───────────────────────── */
 
 function BuildView(props: ViewProps<BuildEx>) {
@@ -591,7 +508,7 @@ function BuildView(props: ViewProps<BuildEx>) {
           ))}
         </div>
         {!done && (
-          <div className="row-gap trace-actions">
+          <div className="row-gap action-row">
             <button className="btn" onClick={() => setPlaced([])} disabled={placed.length === 0}>↺ Neu</button>
             <button className="btn primary grow" onClick={check} disabled={placed.length === 0}>Prüfen</button>
           </div>
